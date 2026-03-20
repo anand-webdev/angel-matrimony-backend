@@ -1,0 +1,150 @@
+// Prisma 7 — connection URL lives in prisma.config.ts, NOT here
+datasource db {
+  provider = "postgresql"
+}
+
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+enum Gender {
+  MALE
+  FEMALE
+}
+
+enum Religion {
+  HINDU
+  CHRISTIAN
+}
+
+enum ChristianDenomination {
+  BORN_AGAIN
+  BRETHREN
+  CHURCH_OF_SOUTH_INDIA
+  EVANGELIST
+  JACOBITE
+  KNANAYA
+  KNANAYA_CATHOLIC
+  KNANAYA_JACOBITE
+  LATIN_CATHOLIC
+  MALANKARA
+  MARTHOMA
+  PENTECOST
+  ROMAN_CATHOLIC
+  SYRIAN_CATHOLIC
+  SYRIAN_JACOBITE
+  SYRIAN_ORTHODOX
+  SYRO_MALABAR
+  CHURCH_OF_NORTH_INDIA
+  ONLY_JESUS
+  UNSPECIFIED
+  DO_NOT_WISH_TO_SPECIFY
+  OTHERS
+}
+
+enum Language {
+  // 22 Scheduled Languages (8th Schedule of the Constitution)
+  ASSAMESE
+  BENGALI
+  BODO
+  DOGRI
+  GUJARATI
+  HINDI
+  KANNADA
+  KASHMIRI
+  KONKANI
+  MAITHILI
+  MALAYALAM
+  MANIPURI
+  MARATHI
+  NEPALI
+  ODIA
+  PUNJABI
+  SANSKRIT
+  SANTALI
+  SINDHI
+  TAMIL
+  TELUGU
+  URDU
+  // Other widely spoken languages
+  AWADHI
+  BHOJPURI
+  CHHATTISGARHI
+  HARYANVI
+  RAJASTHANI
+  TULU
+  KODAVA
+  BADAGA
+  BEARY
+  LAMBADI
+  SOURASHTRA
+  BHILI
+  GONDI
+  KURUKH
+  MUNDARI
+  KHASI
+  MIZO
+  IRULA
+  TODA
+  KOTA
+  OTHERS
+}
+
+model User {
+  id        String   @id @default(cuid())
+  email     String   @unique
+  password  String
+  name      String
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  profile   Profile?
+}
+
+model Profile {
+  id           String                 @id @default(cuid())
+  userId       String                 @unique
+  user         User                   @relation(fields: [userId], references: [id], onDelete: Cascade)
+  age          Int?
+  gender       Gender?
+  religion     Religion?
+  denomination ChristianDenomination?
+  caste        String?
+  motherTongue Language?
+  education    String?
+  occupation   String?
+  annualIncome String?
+  city         String?
+  state        String?
+  country      String                 @default("India")
+  bio          String?
+  photos       String[]
+  primaryPhoto String?
+  createdAt    DateTime               @default(now())
+  updatedAt    DateTime               @updatedAt
+
+  preference   Preference?
+}
+
+model Preference {
+  id               String   @id @default(uuid())
+  profileId        String   @unique
+  profile          Profile  @relation(fields: [profileId], references: [id], onDelete: Cascade)
+
+  minAge           Int
+  maxAge           Int
+
+  preferredCity    String?
+  preferredState   String?
+  preferredCountry String?
+
+  religion         String?
+  subCaste         String?
+
+  education        String?
+  profession       String?
+
+  createdAt        DateTime @default(now())
+  updatedAt        DateTime @updatedAt
+}
