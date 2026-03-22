@@ -7,10 +7,10 @@ export declare class LocalStrategy extends LocalStrategy_base {
     private readonly authService;
     constructor(authService: AuthService);
     validate(email: string, password: string): Promise<{
+        id: string;
+        name: string;
         email: string;
         password: string;
-        name: string;
-        id: string;
         createdAt: Date;
         updatedAt: Date;
     }>;

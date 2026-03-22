@@ -14,27 +14,88 @@ const common_1 = require("@nestjs/common");
 const path_1 = require("path");
 const fs = require("fs");
 const prisma_service_1 = require("../prisma/prisma.service");
+const PROFILE_INCLUDES = {
+    religion: true,
+    denomination: true,
+    motherTongue: true,
+    knownLanguages: { include: { language: true } },
+    caste: true,
+    country: true,
+    state: true,
+    city: true,
+    nakshatra: true,
+    rasi: true,
+};
 let ProfilesService = class ProfilesService {
     constructor(prisma) {
         this.prisma = prisma;
     }
     async upsert(userId, dto) {
+        const { knownLanguageIds, ...data } = dto;
         return this.prisma.profile.upsert({
             where: { userId },
-            create: { userId, ...dto },
-            update: { ...dto },
+            create: {
+                userId,
+                ...data,
+                knownLanguages: knownLanguageIds
+                    ? { create: knownLanguageIds.map((id) => ({ languageId: id })) }
+                    : undefined,
+            },
+            update: {
+                ...data,
+                knownLanguages: knownLanguageIds
+                    ? {
+                        deleteMany: {},
+                        create: knownLanguageIds.map((id) => ({ languageId: id })),
+                    }
+                    : undefined,
+            },
+            include: PROFILE_INCLUDES,
         });
     }
     async findByUserId(userId) {
-        const profile = await this.prisma.profile.findUnique({ where: { userId } });
+        const profile = await this.prisma.profile.findUnique({
+            where: { userId },
+            include: PROFILE_INCLUDES,
+        });
         if (!profile)
             throw new common_1.NotFoundException('Profile not found');
         return profile;
     }
     findAll() {
         return this.prisma.profile.findMany({
-            include: { user: { select: { name: true, email: true } } },
+            include: {
+                user: { select: { name: true, email: true } },
+                ...PROFILE_INCLUDES,
+            },
         });
+    }
+    async search(page, limit) {
+        const skip = (page - 1) * limit;
+        const [data, total] = await Promise.all([
+            this.prisma.profile.findMany({
+                where: { firstName: { not: null } },
+                skip,
+                take: limit,
+                orderBy: { createdAt: 'desc' },
+                include: {
+                    user: { select: { name: true, email: true } },
+                    ...PROFILE_INCLUDES,
+                },
+            }),
+            this.prisma.profile.count({
+                where: { firstName: { not: null } },
+            }),
+        ]);
+        return {
+            data,
+            meta: {
+                total,
+                page,
+                limit,
+                totalPages: Math.ceil(total / limit),
+            },
+        };
     }
     async addPhoto(userId, filename) {
         const profile = await this.findByUserId(userId);

@@ -27,28 +27,118 @@ export type AggregateProfile = {
 }
 
 export type ProfileAvgAggregateOutputType = {
-  age: number | null
+  numberOfChildren: number | null
+  religionId: number | null
+  casteId: number | null
+  denominationId: number | null
+  motherTongueId: number | null
+  rasiId: number | null
+  nakshatraId: number | null
+  numberOfBrothers: number | null
+  numberOfSisters: number | null
+  marriedSiblings: number | null
+  height: number | null
+  countryId: number | null
+  stateId: number | null
+  cityId: number | null
 }
 
 export type ProfileSumAggregateOutputType = {
-  age: number | null
+  numberOfChildren: number | null
+  religionId: number | null
+  casteId: number | null
+  denominationId: number | null
+  motherTongueId: number | null
+  rasiId: number | null
+  nakshatraId: number | null
+  numberOfBrothers: number | null
+  numberOfSisters: number | null
+  marriedSiblings: number | null
+  height: number | null
+  countryId: number | null
+  stateId: number | null
+  cityId: number | null
 }
 
 export type ProfileMinAggregateOutputType = {
   id: string | null
   userId: string | null
-  age: number | null
+  profileCreatedFor: $Enums.ProfileCreatedFor | null
+  firstName: string | null
+  lastName: string | null
   gender: $Enums.Gender | null
-  religion: $Enums.Religion | null
-  denomination: $Enums.ChristianDenomination | null
-  caste: string | null
-  motherTongue: $Enums.Language | null
+  dateOfBirth: Date | null
+  maritalStatus: $Enums.MaritalStatus | null
+  numberOfChildren: number | null
+  childrenLivingWithYou: boolean | null
+  religionId: number | null
+  casteId: number | null
+  communityName: string | null
+  gothram: string | null
+  denominationId: number | null
+  sect: string | null
+  motherTongueId: number | null
+  communityPreference: string | null
+  timeOfBirth: string | null
+  placeOfBirth: string | null
+  rasiId: number | null
+  nakshatraId: number | null
+  lagna: string | null
+  dasaBhukti: string | null
+  horoscopeChart: string | null
+  chevvaiDosham: boolean | null
+  starCompatibility: string | null
   education: string | null
+  degree: string | null
+  fieldOfStudy: string | null
+  collegeUniversity: string | null
   occupation: string | null
+  jobTitle: string | null
+  companyName: string | null
+  industry: string | null
+  employmentType: $Enums.EmploymentType | null
   annualIncome: string | null
-  city: string | null
-  state: string | null
-  country: string | null
+  workLocation: string | null
+  familyType: $Enums.FamilyType | null
+  familyStatus: $Enums.FamilyStatus | null
+  familyValues: $Enums.FamilyValues | null
+  fatherName: string | null
+  fatherOccupation: string | null
+  motherName: string | null
+  motherOccupation: string | null
+  numberOfBrothers: number | null
+  numberOfSisters: number | null
+  marriedSiblings: number | null
+  nativePlace: string | null
+  familyBackground: string | null
+  familyLocation: string | null
+  aboutFamily: string | null
+  ancestralOrigin: string | null
+  height: number | null
+  weight: string | null
+  bodyType: $Enums.BodyType | null
+  complexion: $Enums.Complexion | null
+  bloodGroup: string | null
+  physicalDisability: boolean | null
+  physicalDisabilityDetails: string | null
+  diet: $Enums.Diet | null
+  smoking: $Enums.SmokingHabit | null
+  drinking: $Enums.DrinkingHabit | null
+  fitnessLevel: string | null
+  hobbiesAndInterests: string | null
+  hobbies: string | null
+  interests: string | null
+  favouriteMusic: string | null
+  favouriteSports: string | null
+  favouriteReads: string | null
+  favouriteMovies: string | null
+  favouriteCuisine: string | null
+  countryId: number | null
+  stateId: number | null
+  cityId: number | null
+  currentAddress: string | null
+  citizenship: string | null
+  residencyStatus: string | null
   bio: string | null
   primaryPhoto: string | null
   createdAt: Date | null
@@ -58,18 +148,82 @@ export type ProfileMinAggregateOutputType = {
 export type ProfileMaxAggregateOutputType = {
   id: string | null
   userId: string | null
-  age: number | null
+  profileCreatedFor: $Enums.ProfileCreatedFor | null
+  firstName: string | null
+  lastName: string | null
   gender: $Enums.Gender | null
-  religion: $Enums.Religion | null
-  denomination: $Enums.ChristianDenomination | null
-  caste: string | null
-  motherTongue: $Enums.Language | null
+  dateOfBirth: Date | null
+  maritalStatus: $Enums.MaritalStatus | null
+  numberOfChildren: number | null
+  childrenLivingWithYou: boolean | null
+  religionId: number | null
+  casteId: number | null
+  communityName: string | null
+  gothram: string | null
+  denominationId: number | null
+  sect: string | null
+  motherTongueId: number | null
+  communityPreference: string | null
+  timeOfBirth: string | null
+  placeOfBirth: string | null
+  rasiId: number | null
+  nakshatraId: number | null
+  lagna: string | null
+  dasaBhukti: string | null
+  horoscopeChart: string | null
+  chevvaiDosham: boolean | null
+  starCompatibility: string | null
   education: string | null
+  degree: string | null
+  fieldOfStudy: string | null
+  collegeUniversity: string | null
   occupation: string | null
+  jobTitle: string | null
+  companyName: string | null
+  industry: string | null
+  employmentType: $Enums.EmploymentType | null
   annualIncome: string | null
-  city: string | null
-  state: string | null
-  country: string | null
+  workLocation: string | null
+  familyType: $Enums.FamilyType | null
+  familyStatus: $Enums.FamilyStatus | null
+  familyValues: $Enums.FamilyValues | null
+  fatherName: string | null
+  fatherOccupation: string | null
+  motherName: string | null
+  motherOccupation: string | null
+  numberOfBrothers: number | null
+  numberOfSisters: number | null
+  marriedSiblings: number | null
+  nativePlace: string | null
+  familyBackground: string | null
+  familyLocation: string | null
+  aboutFamily: string | null
+  ancestralOrigin: string | null
+  height: number | null
+  weight: string | null
+  bodyType: $Enums.BodyType | null
+  complexion: $Enums.Complexion | null
+  bloodGroup: string | null
+  physicalDisability: boolean | null
+  physicalDisabilityDetails: string | null
+  diet: $Enums.Diet | null
+  smoking: $Enums.SmokingHabit | null
+  drinking: $Enums.DrinkingHabit | null
+  fitnessLevel: string | null
+  hobbiesAndInterests: string | null
+  hobbies: string | null
+  interests: string | null
+  favouriteMusic: string | null
+  favouriteSports: string | null
+  favouriteReads: string | null
+  favouriteMovies: string | null
+  favouriteCuisine: string | null
+  countryId: number | null
+  stateId: number | null
+  cityId: number | null
+  currentAddress: string | null
+  citizenship: string | null
+  residencyStatus: string | null
   bio: string | null
   primaryPhoto: string | null
   createdAt: Date | null
@@ -79,18 +233,82 @@ export type ProfileMaxAggregateOutputType = {
 export type ProfileCountAggregateOutputType = {
   id: number
   userId: number
-  age: number
+  profileCreatedFor: number
+  firstName: number
+  lastName: number
   gender: number
-  religion: number
-  denomination: number
-  caste: number
-  motherTongue: number
+  dateOfBirth: number
+  maritalStatus: number
+  numberOfChildren: number
+  childrenLivingWithYou: number
+  religionId: number
+  casteId: number
+  communityName: number
+  gothram: number
+  denominationId: number
+  sect: number
+  motherTongueId: number
+  communityPreference: number
+  timeOfBirth: number
+  placeOfBirth: number
+  rasiId: number
+  nakshatraId: number
+  lagna: number
+  dasaBhukti: number
+  horoscopeChart: number
+  chevvaiDosham: number
+  starCompatibility: number
   education: number
+  degree: number
+  fieldOfStudy: number
+  collegeUniversity: number
   occupation: number
+  jobTitle: number
+  companyName: number
+  industry: number
+  employmentType: number
   annualIncome: number
-  city: number
-  state: number
-  country: number
+  workLocation: number
+  familyType: number
+  familyStatus: number
+  familyValues: number
+  fatherName: number
+  fatherOccupation: number
+  motherName: number
+  motherOccupation: number
+  numberOfBrothers: number
+  numberOfSisters: number
+  marriedSiblings: number
+  nativePlace: number
+  familyBackground: number
+  familyLocation: number
+  aboutFamily: number
+  ancestralOrigin: number
+  height: number
+  weight: number
+  bodyType: number
+  complexion: number
+  bloodGroup: number
+  physicalDisability: number
+  physicalDisabilityDetails: number
+  diet: number
+  smoking: number
+  drinking: number
+  fitnessLevel: number
+  hobbiesAndInterests: number
+  hobbies: number
+  interests: number
+  favouriteMusic: number
+  favouriteSports: number
+  favouriteReads: number
+  favouriteMovies: number
+  favouriteCuisine: number
+  countryId: number
+  stateId: number
+  cityId: number
+  currentAddress: number
+  citizenship: number
+  residencyStatus: number
   bio: number
   photos: number
   primaryPhoto: number
@@ -101,28 +319,118 @@ export type ProfileCountAggregateOutputType = {
 
 
 export type ProfileAvgAggregateInputType = {
-  age?: true
+  numberOfChildren?: true
+  religionId?: true
+  casteId?: true
+  denominationId?: true
+  motherTongueId?: true
+  rasiId?: true
+  nakshatraId?: true
+  numberOfBrothers?: true
+  numberOfSisters?: true
+  marriedSiblings?: true
+  height?: true
+  countryId?: true
+  stateId?: true
+  cityId?: true
 }
 
 export type ProfileSumAggregateInputType = {
-  age?: true
+  numberOfChildren?: true
+  religionId?: true
+  casteId?: true
+  denominationId?: true
+  motherTongueId?: true
+  rasiId?: true
+  nakshatraId?: true
+  numberOfBrothers?: true
+  numberOfSisters?: true
+  marriedSiblings?: true
+  height?: true
+  countryId?: true
+  stateId?: true
+  cityId?: true
 }
 
 export type ProfileMinAggregateInputType = {
   id?: true
   userId?: true
-  age?: true
+  profileCreatedFor?: true
+  firstName?: true
+  lastName?: true
   gender?: true
-  religion?: true
-  denomination?: true
-  caste?: true
-  motherTongue?: true
+  dateOfBirth?: true
+  maritalStatus?: true
+  numberOfChildren?: true
+  childrenLivingWithYou?: true
+  religionId?: true
+  casteId?: true
+  communityName?: true
+  gothram?: true
+  denominationId?: true
+  sect?: true
+  motherTongueId?: true
+  communityPreference?: true
+  timeOfBirth?: true
+  placeOfBirth?: true
+  rasiId?: true
+  nakshatraId?: true
+  lagna?: true
+  dasaBhukti?: true
+  horoscopeChart?: true
+  chevvaiDosham?: true
+  starCompatibility?: true
   education?: true
+  degree?: true
+  fieldOfStudy?: true
+  collegeUniversity?: true
   occupation?: true
+  jobTitle?: true
+  companyName?: true
+  industry?: true
+  employmentType?: true
   annualIncome?: true
-  city?: true
-  state?: true
-  country?: true
+  workLocation?: true
+  familyType?: true
+  familyStatus?: true
+  familyValues?: true
+  fatherName?: true
+  fatherOccupation?: true
+  motherName?: true
+  motherOccupation?: true
+  numberOfBrothers?: true
+  numberOfSisters?: true
+  marriedSiblings?: true
+  nativePlace?: true
+  familyBackground?: true
+  familyLocation?: true
+  aboutFamily?: true
+  ancestralOrigin?: true
+  height?: true
+  weight?: true
+  bodyType?: true
+  complexion?: true
+  bloodGroup?: true
+  physicalDisability?: true
+  physicalDisabilityDetails?: true
+  diet?: true
+  smoking?: true
+  drinking?: true
+  fitnessLevel?: true
+  hobbiesAndInterests?: true
+  hobbies?: true
+  interests?: true
+  favouriteMusic?: true
+  favouriteSports?: true
+  favouriteReads?: true
+  favouriteMovies?: true
+  favouriteCuisine?: true
+  countryId?: true
+  stateId?: true
+  cityId?: true
+  currentAddress?: true
+  citizenship?: true
+  residencyStatus?: true
   bio?: true
   primaryPhoto?: true
   createdAt?: true
@@ -132,18 +440,82 @@ export type ProfileMinAggregateInputType = {
 export type ProfileMaxAggregateInputType = {
   id?: true
   userId?: true
-  age?: true
+  profileCreatedFor?: true
+  firstName?: true
+  lastName?: true
   gender?: true
-  religion?: true
-  denomination?: true
-  caste?: true
-  motherTongue?: true
+  dateOfBirth?: true
+  maritalStatus?: true
+  numberOfChildren?: true
+  childrenLivingWithYou?: true
+  religionId?: true
+  casteId?: true
+  communityName?: true
+  gothram?: true
+  denominationId?: true
+  sect?: true
+  motherTongueId?: true
+  communityPreference?: true
+  timeOfBirth?: true
+  placeOfBirth?: true
+  rasiId?: true
+  nakshatraId?: true
+  lagna?: true
+  dasaBhukti?: true
+  horoscopeChart?: true
+  chevvaiDosham?: true
+  starCompatibility?: true
   education?: true
+  degree?: true
+  fieldOfStudy?: true
+  collegeUniversity?: true
   occupation?: true
+  jobTitle?: true
+  companyName?: true
+  industry?: true
+  employmentType?: true
   annualIncome?: true
-  city?: true
-  state?: true
-  country?: true
+  workLocation?: true
+  familyType?: true
+  familyStatus?: true
+  familyValues?: true
+  fatherName?: true
+  fatherOccupation?: true
+  motherName?: true
+  motherOccupation?: true
+  numberOfBrothers?: true
+  numberOfSisters?: true
+  marriedSiblings?: true
+  nativePlace?: true
+  familyBackground?: true
+  familyLocation?: true
+  aboutFamily?: true
+  ancestralOrigin?: true
+  height?: true
+  weight?: true
+  bodyType?: true
+  complexion?: true
+  bloodGroup?: true
+  physicalDisability?: true
+  physicalDisabilityDetails?: true
+  diet?: true
+  smoking?: true
+  drinking?: true
+  fitnessLevel?: true
+  hobbiesAndInterests?: true
+  hobbies?: true
+  interests?: true
+  favouriteMusic?: true
+  favouriteSports?: true
+  favouriteReads?: true
+  favouriteMovies?: true
+  favouriteCuisine?: true
+  countryId?: true
+  stateId?: true
+  cityId?: true
+  currentAddress?: true
+  citizenship?: true
+  residencyStatus?: true
   bio?: true
   primaryPhoto?: true
   createdAt?: true
@@ -153,18 +525,82 @@ export type ProfileMaxAggregateInputType = {
 export type ProfileCountAggregateInputType = {
   id?: true
   userId?: true
-  age?: true
+  profileCreatedFor?: true
+  firstName?: true
+  lastName?: true
   gender?: true
-  religion?: true
-  denomination?: true
-  caste?: true
-  motherTongue?: true
+  dateOfBirth?: true
+  maritalStatus?: true
+  numberOfChildren?: true
+  childrenLivingWithYou?: true
+  religionId?: true
+  casteId?: true
+  communityName?: true
+  gothram?: true
+  denominationId?: true
+  sect?: true
+  motherTongueId?: true
+  communityPreference?: true
+  timeOfBirth?: true
+  placeOfBirth?: true
+  rasiId?: true
+  nakshatraId?: true
+  lagna?: true
+  dasaBhukti?: true
+  horoscopeChart?: true
+  chevvaiDosham?: true
+  starCompatibility?: true
   education?: true
+  degree?: true
+  fieldOfStudy?: true
+  collegeUniversity?: true
   occupation?: true
+  jobTitle?: true
+  companyName?: true
+  industry?: true
+  employmentType?: true
   annualIncome?: true
-  city?: true
-  state?: true
-  country?: true
+  workLocation?: true
+  familyType?: true
+  familyStatus?: true
+  familyValues?: true
+  fatherName?: true
+  fatherOccupation?: true
+  motherName?: true
+  motherOccupation?: true
+  numberOfBrothers?: true
+  numberOfSisters?: true
+  marriedSiblings?: true
+  nativePlace?: true
+  familyBackground?: true
+  familyLocation?: true
+  aboutFamily?: true
+  ancestralOrigin?: true
+  height?: true
+  weight?: true
+  bodyType?: true
+  complexion?: true
+  bloodGroup?: true
+  physicalDisability?: true
+  physicalDisabilityDetails?: true
+  diet?: true
+  smoking?: true
+  drinking?: true
+  fitnessLevel?: true
+  hobbiesAndInterests?: true
+  hobbies?: true
+  interests?: true
+  favouriteMusic?: true
+  favouriteSports?: true
+  favouriteReads?: true
+  favouriteMovies?: true
+  favouriteCuisine?: true
+  countryId?: true
+  stateId?: true
+  cityId?: true
+  currentAddress?: true
+  citizenship?: true
+  residencyStatus?: true
   bio?: true
   photos?: true
   primaryPhoto?: true
@@ -262,18 +698,82 @@ export type ProfileGroupByArgs<ExtArgs extends runtime.Types.Extensions.Internal
 export type ProfileGroupByOutputType = {
   id: string
   userId: string
-  age: number | null
+  profileCreatedFor: $Enums.ProfileCreatedFor | null
+  firstName: string | null
+  lastName: string | null
   gender: $Enums.Gender | null
-  religion: $Enums.Religion | null
-  denomination: $Enums.ChristianDenomination | null
-  caste: string | null
-  motherTongue: $Enums.Language | null
+  dateOfBirth: Date | null
+  maritalStatus: $Enums.MaritalStatus | null
+  numberOfChildren: number | null
+  childrenLivingWithYou: boolean | null
+  religionId: number | null
+  casteId: number | null
+  communityName: string | null
+  gothram: string | null
+  denominationId: number | null
+  sect: string | null
+  motherTongueId: number | null
+  communityPreference: string | null
+  timeOfBirth: string | null
+  placeOfBirth: string | null
+  rasiId: number | null
+  nakshatraId: number | null
+  lagna: string | null
+  dasaBhukti: string | null
+  horoscopeChart: string | null
+  chevvaiDosham: boolean | null
+  starCompatibility: string | null
   education: string | null
+  degree: string | null
+  fieldOfStudy: string | null
+  collegeUniversity: string | null
   occupation: string | null
+  jobTitle: string | null
+  companyName: string | null
+  industry: string | null
+  employmentType: $Enums.EmploymentType | null
   annualIncome: string | null
-  city: string | null
-  state: string | null
-  country: string
+  workLocation: string | null
+  familyType: $Enums.FamilyType | null
+  familyStatus: $Enums.FamilyStatus | null
+  familyValues: $Enums.FamilyValues | null
+  fatherName: string | null
+  fatherOccupation: string | null
+  motherName: string | null
+  motherOccupation: string | null
+  numberOfBrothers: number | null
+  numberOfSisters: number | null
+  marriedSiblings: number | null
+  nativePlace: string | null
+  familyBackground: string | null
+  familyLocation: string | null
+  aboutFamily: string | null
+  ancestralOrigin: string | null
+  height: number | null
+  weight: string | null
+  bodyType: $Enums.BodyType | null
+  complexion: $Enums.Complexion | null
+  bloodGroup: string | null
+  physicalDisability: boolean | null
+  physicalDisabilityDetails: string | null
+  diet: $Enums.Diet | null
+  smoking: $Enums.SmokingHabit | null
+  drinking: $Enums.DrinkingHabit | null
+  fitnessLevel: string | null
+  hobbiesAndInterests: string | null
+  hobbies: string | null
+  interests: string | null
+  favouriteMusic: string | null
+  favouriteSports: string | null
+  favouriteReads: string | null
+  favouriteMovies: string | null
+  favouriteCuisine: string | null
+  countryId: number | null
+  stateId: number | null
+  cityId: number | null
+  currentAddress: string | null
+  citizenship: string | null
+  residencyStatus: string | null
   bio: string | null
   photos: string[]
   primaryPhoto: string | null
@@ -307,48 +807,196 @@ export type ProfileWhereInput = {
   NOT?: Prisma.ProfileWhereInput | Prisma.ProfileWhereInput[]
   id?: Prisma.StringFilter<"Profile"> | string
   userId?: Prisma.StringFilter<"Profile"> | string
-  age?: Prisma.IntNullableFilter<"Profile"> | number | null
+  profileCreatedFor?: Prisma.EnumProfileCreatedForNullableFilter<"Profile"> | $Enums.ProfileCreatedFor | null
+  firstName?: Prisma.StringNullableFilter<"Profile"> | string | null
+  lastName?: Prisma.StringNullableFilter<"Profile"> | string | null
   gender?: Prisma.EnumGenderNullableFilter<"Profile"> | $Enums.Gender | null
-  religion?: Prisma.EnumReligionNullableFilter<"Profile"> | $Enums.Religion | null
-  denomination?: Prisma.EnumChristianDenominationNullableFilter<"Profile"> | $Enums.ChristianDenomination | null
-  caste?: Prisma.StringNullableFilter<"Profile"> | string | null
-  motherTongue?: Prisma.EnumLanguageNullableFilter<"Profile"> | $Enums.Language | null
+  dateOfBirth?: Prisma.DateTimeNullableFilter<"Profile"> | Date | string | null
+  maritalStatus?: Prisma.EnumMaritalStatusNullableFilter<"Profile"> | $Enums.MaritalStatus | null
+  numberOfChildren?: Prisma.IntNullableFilter<"Profile"> | number | null
+  childrenLivingWithYou?: Prisma.BoolNullableFilter<"Profile"> | boolean | null
+  religionId?: Prisma.IntNullableFilter<"Profile"> | number | null
+  casteId?: Prisma.IntNullableFilter<"Profile"> | number | null
+  communityName?: Prisma.StringNullableFilter<"Profile"> | string | null
+  gothram?: Prisma.StringNullableFilter<"Profile"> | string | null
+  denominationId?: Prisma.IntNullableFilter<"Profile"> | number | null
+  sect?: Prisma.StringNullableFilter<"Profile"> | string | null
+  motherTongueId?: Prisma.IntNullableFilter<"Profile"> | number | null
+  communityPreference?: Prisma.StringNullableFilter<"Profile"> | string | null
+  timeOfBirth?: Prisma.StringNullableFilter<"Profile"> | string | null
+  placeOfBirth?: Prisma.StringNullableFilter<"Profile"> | string | null
+  rasiId?: Prisma.IntNullableFilter<"Profile"> | number | null
+  nakshatraId?: Prisma.IntNullableFilter<"Profile"> | number | null
+  lagna?: Prisma.StringNullableFilter<"Profile"> | string | null
+  dasaBhukti?: Prisma.StringNullableFilter<"Profile"> | string | null
+  horoscopeChart?: Prisma.StringNullableFilter<"Profile"> | string | null
+  chevvaiDosham?: Prisma.BoolNullableFilter<"Profile"> | boolean | null
+  starCompatibility?: Prisma.StringNullableFilter<"Profile"> | string | null
   education?: Prisma.StringNullableFilter<"Profile"> | string | null
+  degree?: Prisma.StringNullableFilter<"Profile"> | string | null
+  fieldOfStudy?: Prisma.StringNullableFilter<"Profile"> | string | null
+  collegeUniversity?: Prisma.StringNullableFilter<"Profile"> | string | null
   occupation?: Prisma.StringNullableFilter<"Profile"> | string | null
+  jobTitle?: Prisma.StringNullableFilter<"Profile"> | string | null
+  companyName?: Prisma.StringNullableFilter<"Profile"> | string | null
+  industry?: Prisma.StringNullableFilter<"Profile"> | string | null
+  employmentType?: Prisma.EnumEmploymentTypeNullableFilter<"Profile"> | $Enums.EmploymentType | null
   annualIncome?: Prisma.StringNullableFilter<"Profile"> | string | null
-  city?: Prisma.StringNullableFilter<"Profile"> | string | null
-  state?: Prisma.StringNullableFilter<"Profile"> | string | null
-  country?: Prisma.StringFilter<"Profile"> | string
+  workLocation?: Prisma.StringNullableFilter<"Profile"> | string | null
+  familyType?: Prisma.EnumFamilyTypeNullableFilter<"Profile"> | $Enums.FamilyType | null
+  familyStatus?: Prisma.EnumFamilyStatusNullableFilter<"Profile"> | $Enums.FamilyStatus | null
+  familyValues?: Prisma.EnumFamilyValuesNullableFilter<"Profile"> | $Enums.FamilyValues | null
+  fatherName?: Prisma.StringNullableFilter<"Profile"> | string | null
+  fatherOccupation?: Prisma.StringNullableFilter<"Profile"> | string | null
+  motherName?: Prisma.StringNullableFilter<"Profile"> | string | null
+  motherOccupation?: Prisma.StringNullableFilter<"Profile"> | string | null
+  numberOfBrothers?: Prisma.IntNullableFilter<"Profile"> | number | null
+  numberOfSisters?: Prisma.IntNullableFilter<"Profile"> | number | null
+  marriedSiblings?: Prisma.IntNullableFilter<"Profile"> | number | null
+  nativePlace?: Prisma.StringNullableFilter<"Profile"> | string | null
+  familyBackground?: Prisma.StringNullableFilter<"Profile"> | string | null
+  familyLocation?: Prisma.StringNullableFilter<"Profile"> | string | null
+  aboutFamily?: Prisma.StringNullableFilter<"Profile"> | string | null
+  ancestralOrigin?: Prisma.StringNullableFilter<"Profile"> | string | null
+  height?: Prisma.IntNullableFilter<"Profile"> | number | null
+  weight?: Prisma.StringNullableFilter<"Profile"> | string | null
+  bodyType?: Prisma.EnumBodyTypeNullableFilter<"Profile"> | $Enums.BodyType | null
+  complexion?: Prisma.EnumComplexionNullableFilter<"Profile"> | $Enums.Complexion | null
+  bloodGroup?: Prisma.StringNullableFilter<"Profile"> | string | null
+  physicalDisability?: Prisma.BoolNullableFilter<"Profile"> | boolean | null
+  physicalDisabilityDetails?: Prisma.StringNullableFilter<"Profile"> | string | null
+  diet?: Prisma.EnumDietNullableFilter<"Profile"> | $Enums.Diet | null
+  smoking?: Prisma.EnumSmokingHabitNullableFilter<"Profile"> | $Enums.SmokingHabit | null
+  drinking?: Prisma.EnumDrinkingHabitNullableFilter<"Profile"> | $Enums.DrinkingHabit | null
+  fitnessLevel?: Prisma.StringNullableFilter<"Profile"> | string | null
+  hobbiesAndInterests?: Prisma.StringNullableFilter<"Profile"> | string | null
+  hobbies?: Prisma.StringNullableFilter<"Profile"> | string | null
+  interests?: Prisma.StringNullableFilter<"Profile"> | string | null
+  favouriteMusic?: Prisma.StringNullableFilter<"Profile"> | string | null
+  favouriteSports?: Prisma.StringNullableFilter<"Profile"> | string | null
+  favouriteReads?: Prisma.StringNullableFilter<"Profile"> | string | null
+  favouriteMovies?: Prisma.StringNullableFilter<"Profile"> | string | null
+  favouriteCuisine?: Prisma.StringNullableFilter<"Profile"> | string | null
+  countryId?: Prisma.IntNullableFilter<"Profile"> | number | null
+  stateId?: Prisma.IntNullableFilter<"Profile"> | number | null
+  cityId?: Prisma.IntNullableFilter<"Profile"> | number | null
+  currentAddress?: Prisma.StringNullableFilter<"Profile"> | string | null
+  citizenship?: Prisma.StringNullableFilter<"Profile"> | string | null
+  residencyStatus?: Prisma.StringNullableFilter<"Profile"> | string | null
   bio?: Prisma.StringNullableFilter<"Profile"> | string | null
   photos?: Prisma.StringNullableListFilter<"Profile">
   primaryPhoto?: Prisma.StringNullableFilter<"Profile"> | string | null
   createdAt?: Prisma.DateTimeFilter<"Profile"> | Date | string
   updatedAt?: Prisma.DateTimeFilter<"Profile"> | Date | string
   user?: Prisma.XOR<Prisma.UserScalarRelationFilter, Prisma.UserWhereInput>
+  religion?: Prisma.XOR<Prisma.ReligionNullableScalarRelationFilter, Prisma.ReligionWhereInput> | null
+  caste?: Prisma.XOR<Prisma.CasteNullableScalarRelationFilter, Prisma.CasteWhereInput> | null
+  denomination?: Prisma.XOR<Prisma.DenominationNullableScalarRelationFilter, Prisma.DenominationWhereInput> | null
+  motherTongue?: Prisma.XOR<Prisma.LanguageNullableScalarRelationFilter, Prisma.LanguageWhereInput> | null
+  knownLanguages?: Prisma.ProfileLanguageListRelationFilter
+  rasi?: Prisma.XOR<Prisma.RasiNullableScalarRelationFilter, Prisma.RasiWhereInput> | null
+  nakshatra?: Prisma.XOR<Prisma.NakshatraNullableScalarRelationFilter, Prisma.NakshatraWhereInput> | null
+  country?: Prisma.XOR<Prisma.CountryNullableScalarRelationFilter, Prisma.CountryWhereInput> | null
+  state?: Prisma.XOR<Prisma.StateNullableScalarRelationFilter, Prisma.StateWhereInput> | null
+  city?: Prisma.XOR<Prisma.CityNullableScalarRelationFilter, Prisma.CityWhereInput> | null
   preference?: Prisma.XOR<Prisma.PreferenceNullableScalarRelationFilter, Prisma.PreferenceWhereInput> | null
 }
 
 export type ProfileOrderByWithRelationInput = {
   id?: Prisma.SortOrder
   userId?: Prisma.SortOrder
-  age?: Prisma.SortOrderInput | Prisma.SortOrder
+  profileCreatedFor?: Prisma.SortOrderInput | Prisma.SortOrder
+  firstName?: Prisma.SortOrderInput | Prisma.SortOrder
+  lastName?: Prisma.SortOrderInput | Prisma.SortOrder
   gender?: Prisma.SortOrderInput | Prisma.SortOrder
-  religion?: Prisma.SortOrderInput | Prisma.SortOrder
-  denomination?: Prisma.SortOrderInput | Prisma.SortOrder
-  caste?: Prisma.SortOrderInput | Prisma.SortOrder
-  motherTongue?: Prisma.SortOrderInput | Prisma.SortOrder
+  dateOfBirth?: Prisma.SortOrderInput | Prisma.SortOrder
+  maritalStatus?: Prisma.SortOrderInput | Prisma.SortOrder
+  numberOfChildren?: Prisma.SortOrderInput | Prisma.SortOrder
+  childrenLivingWithYou?: Prisma.SortOrderInput | Prisma.SortOrder
+  religionId?: Prisma.SortOrderInput | Prisma.SortOrder
+  casteId?: Prisma.SortOrderInput | Prisma.SortOrder
+  communityName?: Prisma.SortOrderInput | Prisma.SortOrder
+  gothram?: Prisma.SortOrderInput | Prisma.SortOrder
+  denominationId?: Prisma.SortOrderInput | Prisma.SortOrder
+  sect?: Prisma.SortOrderInput | Prisma.SortOrder
+  motherTongueId?: Prisma.SortOrderInput | Prisma.SortOrder
+  communityPreference?: Prisma.SortOrderInput | Prisma.SortOrder
+  timeOfBirth?: Prisma.SortOrderInput | Prisma.SortOrder
+  placeOfBirth?: Prisma.SortOrderInput | Prisma.SortOrder
+  rasiId?: Prisma.SortOrderInput | Prisma.SortOrder
+  nakshatraId?: Prisma.SortOrderInput | Prisma.SortOrder
+  lagna?: Prisma.SortOrderInput | Prisma.SortOrder
+  dasaBhukti?: Prisma.SortOrderInput | Prisma.SortOrder
+  horoscopeChart?: Prisma.SortOrderInput | Prisma.SortOrder
+  chevvaiDosham?: Prisma.SortOrderInput | Prisma.SortOrder
+  starCompatibility?: Prisma.SortOrderInput | Prisma.SortOrder
   education?: Prisma.SortOrderInput | Prisma.SortOrder
+  degree?: Prisma.SortOrderInput | Prisma.SortOrder
+  fieldOfStudy?: Prisma.SortOrderInput | Prisma.SortOrder
+  collegeUniversity?: Prisma.SortOrderInput | Prisma.SortOrder
   occupation?: Prisma.SortOrderInput | Prisma.SortOrder
+  jobTitle?: Prisma.SortOrderInput | Prisma.SortOrder
+  companyName?: Prisma.SortOrderInput | Prisma.SortOrder
+  industry?: Prisma.SortOrderInput | Prisma.SortOrder
+  employmentType?: Prisma.SortOrderInput | Prisma.SortOrder
   annualIncome?: Prisma.SortOrderInput | Prisma.SortOrder
-  city?: Prisma.SortOrderInput | Prisma.SortOrder
-  state?: Prisma.SortOrderInput | Prisma.SortOrder
-  country?: Prisma.SortOrder
+  workLocation?: Prisma.SortOrderInput | Prisma.SortOrder
+  familyType?: Prisma.SortOrderInput | Prisma.SortOrder
+  familyStatus?: Prisma.SortOrderInput | Prisma.SortOrder
+  familyValues?: Prisma.SortOrderInput | Prisma.SortOrder
+  fatherName?: Prisma.SortOrderInput | Prisma.SortOrder
+  fatherOccupation?: Prisma.SortOrderInput | Prisma.SortOrder
+  motherName?: Prisma.SortOrderInput | Prisma.SortOrder
+  motherOccupation?: Prisma.SortOrderInput | Prisma.SortOrder
+  numberOfBrothers?: Prisma.SortOrderInput | Prisma.SortOrder
+  numberOfSisters?: Prisma.SortOrderInput | Prisma.SortOrder
+  marriedSiblings?: Prisma.SortOrderInput | Prisma.SortOrder
+  nativePlace?: Prisma.SortOrderInput | Prisma.SortOrder
+  familyBackground?: Prisma.SortOrderInput | Prisma.SortOrder
+  familyLocation?: Prisma.SortOrderInput | Prisma.SortOrder
+  aboutFamily?: Prisma.SortOrderInput | Prisma.SortOrder
+  ancestralOrigin?: Prisma.SortOrderInput | Prisma.SortOrder
+  height?: Prisma.SortOrderInput | Prisma.SortOrder
+  weight?: Prisma.SortOrderInput | Prisma.SortOrder
+  bodyType?: Prisma.SortOrderInput | Prisma.SortOrder
+  complexion?: Prisma.SortOrderInput | Prisma.SortOrder
+  bloodGroup?: Prisma.SortOrderInput | Prisma.SortOrder
+  physicalDisability?: Prisma.SortOrderInput | Prisma.SortOrder
+  physicalDisabilityDetails?: Prisma.SortOrderInput | Prisma.SortOrder
+  diet?: Prisma.SortOrderInput | Prisma.SortOrder
+  smoking?: Prisma.SortOrderInput | Prisma.SortOrder
+  drinking?: Prisma.SortOrderInput | Prisma.SortOrder
+  fitnessLevel?: Prisma.SortOrderInput | Prisma.SortOrder
+  hobbiesAndInterests?: Prisma.SortOrderInput | Prisma.SortOrder
+  hobbies?: Prisma.SortOrderInput | Prisma.SortOrder
+  interests?: Prisma.SortOrderInput | Prisma.SortOrder
+  favouriteMusic?: Prisma.SortOrderInput | Prisma.SortOrder
+  favouriteSports?: Prisma.SortOrderInput | Prisma.SortOrder
+  favouriteReads?: Prisma.SortOrderInput | Prisma.SortOrder
+  favouriteMovies?: Prisma.SortOrderInput | Prisma.SortOrder
+  favouriteCuisine?: Prisma.SortOrderInput | Prisma.SortOrder
+  countryId?: Prisma.SortOrderInput | Prisma.SortOrder
+  stateId?: Prisma.SortOrderInput | Prisma.SortOrder
+  cityId?: Prisma.SortOrderInput | Prisma.SortOrder
+  currentAddress?: Prisma.SortOrderInput | Prisma.SortOrder
+  citizenship?: Prisma.SortOrderInput | Prisma.SortOrder
+  residencyStatus?: Prisma.SortOrderInput | Prisma.SortOrder
   bio?: Prisma.SortOrderInput | Prisma.SortOrder
   photos?: Prisma.SortOrder
   primaryPhoto?: Prisma.SortOrderInput | Prisma.SortOrder
   createdAt?: Prisma.SortOrder
   updatedAt?: Prisma.SortOrder
   user?: Prisma.UserOrderByWithRelationInput
+  religion?: Prisma.ReligionOrderByWithRelationInput
+  caste?: Prisma.CasteOrderByWithRelationInput
+  denomination?: Prisma.DenominationOrderByWithRelationInput
+  motherTongue?: Prisma.LanguageOrderByWithRelationInput
+  knownLanguages?: Prisma.ProfileLanguageOrderByRelationAggregateInput
+  rasi?: Prisma.RasiOrderByWithRelationInput
+  nakshatra?: Prisma.NakshatraOrderByWithRelationInput
+  country?: Prisma.CountryOrderByWithRelationInput
+  state?: Prisma.StateOrderByWithRelationInput
+  city?: Prisma.CityOrderByWithRelationInput
   preference?: Prisma.PreferenceOrderByWithRelationInput
 }
 
@@ -358,42 +1006,180 @@ export type ProfileWhereUniqueInput = Prisma.AtLeast<{
   AND?: Prisma.ProfileWhereInput | Prisma.ProfileWhereInput[]
   OR?: Prisma.ProfileWhereInput[]
   NOT?: Prisma.ProfileWhereInput | Prisma.ProfileWhereInput[]
-  age?: Prisma.IntNullableFilter<"Profile"> | number | null
+  profileCreatedFor?: Prisma.EnumProfileCreatedForNullableFilter<"Profile"> | $Enums.ProfileCreatedFor | null
+  firstName?: Prisma.StringNullableFilter<"Profile"> | string | null
+  lastName?: Prisma.StringNullableFilter<"Profile"> | string | null
   gender?: Prisma.EnumGenderNullableFilter<"Profile"> | $Enums.Gender | null
-  religion?: Prisma.EnumReligionNullableFilter<"Profile"> | $Enums.Religion | null
-  denomination?: Prisma.EnumChristianDenominationNullableFilter<"Profile"> | $Enums.ChristianDenomination | null
-  caste?: Prisma.StringNullableFilter<"Profile"> | string | null
-  motherTongue?: Prisma.EnumLanguageNullableFilter<"Profile"> | $Enums.Language | null
+  dateOfBirth?: Prisma.DateTimeNullableFilter<"Profile"> | Date | string | null
+  maritalStatus?: Prisma.EnumMaritalStatusNullableFilter<"Profile"> | $Enums.MaritalStatus | null
+  numberOfChildren?: Prisma.IntNullableFilter<"Profile"> | number | null
+  childrenLivingWithYou?: Prisma.BoolNullableFilter<"Profile"> | boolean | null
+  religionId?: Prisma.IntNullableFilter<"Profile"> | number | null
+  casteId?: Prisma.IntNullableFilter<"Profile"> | number | null
+  communityName?: Prisma.StringNullableFilter<"Profile"> | string | null
+  gothram?: Prisma.StringNullableFilter<"Profile"> | string | null
+  denominationId?: Prisma.IntNullableFilter<"Profile"> | number | null
+  sect?: Prisma.StringNullableFilter<"Profile"> | string | null
+  motherTongueId?: Prisma.IntNullableFilter<"Profile"> | number | null
+  communityPreference?: Prisma.StringNullableFilter<"Profile"> | string | null
+  timeOfBirth?: Prisma.StringNullableFilter<"Profile"> | string | null
+  placeOfBirth?: Prisma.StringNullableFilter<"Profile"> | string | null
+  rasiId?: Prisma.IntNullableFilter<"Profile"> | number | null
+  nakshatraId?: Prisma.IntNullableFilter<"Profile"> | number | null
+  lagna?: Prisma.StringNullableFilter<"Profile"> | string | null
+  dasaBhukti?: Prisma.StringNullableFilter<"Profile"> | string | null
+  horoscopeChart?: Prisma.StringNullableFilter<"Profile"> | string | null
+  chevvaiDosham?: Prisma.BoolNullableFilter<"Profile"> | boolean | null
+  starCompatibility?: Prisma.StringNullableFilter<"Profile"> | string | null
   education?: Prisma.StringNullableFilter<"Profile"> | string | null
+  degree?: Prisma.StringNullableFilter<"Profile"> | string | null
+  fieldOfStudy?: Prisma.StringNullableFilter<"Profile"> | string | null
+  collegeUniversity?: Prisma.StringNullableFilter<"Profile"> | string | null
   occupation?: Prisma.StringNullableFilter<"Profile"> | string | null
+  jobTitle?: Prisma.StringNullableFilter<"Profile"> | string | null
+  companyName?: Prisma.StringNullableFilter<"Profile"> | string | null
+  industry?: Prisma.StringNullableFilter<"Profile"> | string | null
+  employmentType?: Prisma.EnumEmploymentTypeNullableFilter<"Profile"> | $Enums.EmploymentType | null
   annualIncome?: Prisma.StringNullableFilter<"Profile"> | string | null
-  city?: Prisma.StringNullableFilter<"Profile"> | string | null
-  state?: Prisma.StringNullableFilter<"Profile"> | string | null
-  country?: Prisma.StringFilter<"Profile"> | string
+  workLocation?: Prisma.StringNullableFilter<"Profile"> | string | null
+  familyType?: Prisma.EnumFamilyTypeNullableFilter<"Profile"> | $Enums.FamilyType | null
+  familyStatus?: Prisma.EnumFamilyStatusNullableFilter<"Profile"> | $Enums.FamilyStatus | null
+  familyValues?: Prisma.EnumFamilyValuesNullableFilter<"Profile"> | $Enums.FamilyValues | null
+  fatherName?: Prisma.StringNullableFilter<"Profile"> | string | null
+  fatherOccupation?: Prisma.StringNullableFilter<"Profile"> | string | null
+  motherName?: Prisma.StringNullableFilter<"Profile"> | string | null
+  motherOccupation?: Prisma.StringNullableFilter<"Profile"> | string | null
+  numberOfBrothers?: Prisma.IntNullableFilter<"Profile"> | number | null
+  numberOfSisters?: Prisma.IntNullableFilter<"Profile"> | number | null
+  marriedSiblings?: Prisma.IntNullableFilter<"Profile"> | number | null
+  nativePlace?: Prisma.StringNullableFilter<"Profile"> | string | null
+  familyBackground?: Prisma.StringNullableFilter<"Profile"> | string | null
+  familyLocation?: Prisma.StringNullableFilter<"Profile"> | string | null
+  aboutFamily?: Prisma.StringNullableFilter<"Profile"> | string | null
+  ancestralOrigin?: Prisma.StringNullableFilter<"Profile"> | string | null
+  height?: Prisma.IntNullableFilter<"Profile"> | number | null
+  weight?: Prisma.StringNullableFilter<"Profile"> | string | null
+  bodyType?: Prisma.EnumBodyTypeNullableFilter<"Profile"> | $Enums.BodyType | null
+  complexion?: Prisma.EnumComplexionNullableFilter<"Profile"> | $Enums.Complexion | null
+  bloodGroup?: Prisma.StringNullableFilter<"Profile"> | string | null
+  physicalDisability?: Prisma.BoolNullableFilter<"Profile"> | boolean | null
+  physicalDisabilityDetails?: Prisma.StringNullableFilter<"Profile"> | string | null
+  diet?: Prisma.EnumDietNullableFilter<"Profile"> | $Enums.Diet | null
+  smoking?: Prisma.EnumSmokingHabitNullableFilter<"Profile"> | $Enums.SmokingHabit | null
+  drinking?: Prisma.EnumDrinkingHabitNullableFilter<"Profile"> | $Enums.DrinkingHabit | null
+  fitnessLevel?: Prisma.StringNullableFilter<"Profile"> | string | null
+  hobbiesAndInterests?: Prisma.StringNullableFilter<"Profile"> | string | null
+  hobbies?: Prisma.StringNullableFilter<"Profile"> | string | null
+  interests?: Prisma.StringNullableFilter<"Profile"> | string | null
+  favouriteMusic?: Prisma.StringNullableFilter<"Profile"> | string | null
+  favouriteSports?: Prisma.StringNullableFilter<"Profile"> | string | null
+  favouriteReads?: Prisma.StringNullableFilter<"Profile"> | string | null
+  favouriteMovies?: Prisma.StringNullableFilter<"Profile"> | string | null
+  favouriteCuisine?: Prisma.StringNullableFilter<"Profile"> | string | null
+  countryId?: Prisma.IntNullableFilter<"Profile"> | number | null
+  stateId?: Prisma.IntNullableFilter<"Profile"> | number | null
+  cityId?: Prisma.IntNullableFilter<"Profile"> | number | null
+  currentAddress?: Prisma.StringNullableFilter<"Profile"> | string | null
+  citizenship?: Prisma.StringNullableFilter<"Profile"> | string | null
+  residencyStatus?: Prisma.StringNullableFilter<"Profile"> | string | null
   bio?: Prisma.StringNullableFilter<"Profile"> | string | null
   photos?: Prisma.StringNullableListFilter<"Profile">
   primaryPhoto?: Prisma.StringNullableFilter<"Profile"> | string | null
   createdAt?: Prisma.DateTimeFilter<"Profile"> | Date | string
   updatedAt?: Prisma.DateTimeFilter<"Profile"> | Date | string
   user?: Prisma.XOR<Prisma.UserScalarRelationFilter, Prisma.UserWhereInput>
+  religion?: Prisma.XOR<Prisma.ReligionNullableScalarRelationFilter, Prisma.ReligionWhereInput> | null
+  caste?: Prisma.XOR<Prisma.CasteNullableScalarRelationFilter, Prisma.CasteWhereInput> | null
+  denomination?: Prisma.XOR<Prisma.DenominationNullableScalarRelationFilter, Prisma.DenominationWhereInput> | null
+  motherTongue?: Prisma.XOR<Prisma.LanguageNullableScalarRelationFilter, Prisma.LanguageWhereInput> | null
+  knownLanguages?: Prisma.ProfileLanguageListRelationFilter
+  rasi?: Prisma.XOR<Prisma.RasiNullableScalarRelationFilter, Prisma.RasiWhereInput> | null
+  nakshatra?: Prisma.XOR<Prisma.NakshatraNullableScalarRelationFilter, Prisma.NakshatraWhereInput> | null
+  country?: Prisma.XOR<Prisma.CountryNullableScalarRelationFilter, Prisma.CountryWhereInput> | null
+  state?: Prisma.XOR<Prisma.StateNullableScalarRelationFilter, Prisma.StateWhereInput> | null
+  city?: Prisma.XOR<Prisma.CityNullableScalarRelationFilter, Prisma.CityWhereInput> | null
   preference?: Prisma.XOR<Prisma.PreferenceNullableScalarRelationFilter, Prisma.PreferenceWhereInput> | null
 }, "id" | "userId">
 
 export type ProfileOrderByWithAggregationInput = {
   id?: Prisma.SortOrder
   userId?: Prisma.SortOrder
-  age?: Prisma.SortOrderInput | Prisma.SortOrder
+  profileCreatedFor?: Prisma.SortOrderInput | Prisma.SortOrder
+  firstName?: Prisma.SortOrderInput | Prisma.SortOrder
+  lastName?: Prisma.SortOrderInput | Prisma.SortOrder
   gender?: Prisma.SortOrderInput | Prisma.SortOrder
-  religion?: Prisma.SortOrderInput | Prisma.SortOrder
-  denomination?: Prisma.SortOrderInput | Prisma.SortOrder
-  caste?: Prisma.SortOrderInput | Prisma.SortOrder
-  motherTongue?: Prisma.SortOrderInput | Prisma.SortOrder
+  dateOfBirth?: Prisma.SortOrderInput | Prisma.SortOrder
+  maritalStatus?: Prisma.SortOrderInput | Prisma.SortOrder
+  numberOfChildren?: Prisma.SortOrderInput | Prisma.SortOrder
+  childrenLivingWithYou?: Prisma.SortOrderInput | Prisma.SortOrder
+  religionId?: Prisma.SortOrderInput | Prisma.SortOrder
+  casteId?: Prisma.SortOrderInput | Prisma.SortOrder
+  communityName?: Prisma.SortOrderInput | Prisma.SortOrder
+  gothram?: Prisma.SortOrderInput | Prisma.SortOrder
+  denominationId?: Prisma.SortOrderInput | Prisma.SortOrder
+  sect?: Prisma.SortOrderInput | Prisma.SortOrder
+  motherTongueId?: Prisma.SortOrderInput | Prisma.SortOrder
+  communityPreference?: Prisma.SortOrderInput | Prisma.SortOrder
+  timeOfBirth?: Prisma.SortOrderInput | Prisma.SortOrder
+  placeOfBirth?: Prisma.SortOrderInput | Prisma.SortOrder
+  rasiId?: Prisma.SortOrderInput | Prisma.SortOrder
+  nakshatraId?: Prisma.SortOrderInput | Prisma.SortOrder
+  lagna?: Prisma.SortOrderInput | Prisma.SortOrder
+  dasaBhukti?: Prisma.SortOrderInput | Prisma.SortOrder
+  horoscopeChart?: Prisma.SortOrderInput | Prisma.SortOrder
+  chevvaiDosham?: Prisma.SortOrderInput | Prisma.SortOrder
+  starCompatibility?: Prisma.SortOrderInput | Prisma.SortOrder
   education?: Prisma.SortOrderInput | Prisma.SortOrder
+  degree?: Prisma.SortOrderInput | Prisma.SortOrder
+  fieldOfStudy?: Prisma.SortOrderInput | Prisma.SortOrder
+  collegeUniversity?: Prisma.SortOrderInput | Prisma.SortOrder
   occupation?: Prisma.SortOrderInput | Prisma.SortOrder
+  jobTitle?: Prisma.SortOrderInput | Prisma.SortOrder
+  companyName?: Prisma.SortOrderInput | Prisma.SortOrder
+  industry?: Prisma.SortOrderInput | Prisma.SortOrder
+  employmentType?: Prisma.SortOrderInput | Prisma.SortOrder
   annualIncome?: Prisma.SortOrderInput | Prisma.SortOrder
-  city?: Prisma.SortOrderInput | Prisma.SortOrder
-  state?: Prisma.SortOrderInput | Prisma.SortOrder
-  country?: Prisma.SortOrder
+  workLocation?: Prisma.SortOrderInput | Prisma.SortOrder
+  familyType?: Prisma.SortOrderInput | Prisma.SortOrder
+  familyStatus?: Prisma.SortOrderInput | Prisma.SortOrder
+  familyValues?: Prisma.SortOrderInput | Prisma.SortOrder
+  fatherName?: Prisma.SortOrderInput | Prisma.SortOrder
+  fatherOccupation?: Prisma.SortOrderInput | Prisma.SortOrder
+  motherName?: Prisma.SortOrderInput | Prisma.SortOrder
+  motherOccupation?: Prisma.SortOrderInput | Prisma.SortOrder
+  numberOfBrothers?: Prisma.SortOrderInput | Prisma.SortOrder
+  numberOfSisters?: Prisma.SortOrderInput | Prisma.SortOrder
+  marriedSiblings?: Prisma.SortOrderInput | Prisma.SortOrder
+  nativePlace?: Prisma.SortOrderInput | Prisma.SortOrder
+  familyBackground?: Prisma.SortOrderInput | Prisma.SortOrder
+  familyLocation?: Prisma.SortOrderInput | Prisma.SortOrder
+  aboutFamily?: Prisma.SortOrderInput | Prisma.SortOrder
+  ancestralOrigin?: Prisma.SortOrderInput | Prisma.SortOrder
+  height?: Prisma.SortOrderInput | Prisma.SortOrder
+  weight?: Prisma.SortOrderInput | Prisma.SortOrder
+  bodyType?: Prisma.SortOrderInput | Prisma.SortOrder
+  complexion?: Prisma.SortOrderInput | Prisma.SortOrder
+  bloodGroup?: Prisma.SortOrderInput | Prisma.SortOrder
+  physicalDisability?: Prisma.SortOrderInput | Prisma.SortOrder
+  physicalDisabilityDetails?: Prisma.SortOrderInput | Prisma.SortOrder
+  diet?: Prisma.SortOrderInput | Prisma.SortOrder
+  smoking?: Prisma.SortOrderInput | Prisma.SortOrder
+  drinking?: Prisma.SortOrderInput | Prisma.SortOrder
+  fitnessLevel?: Prisma.SortOrderInput | Prisma.SortOrder
+  hobbiesAndInterests?: Prisma.SortOrderInput | Prisma.SortOrder
+  hobbies?: Prisma.SortOrderInput | Prisma.SortOrder
+  interests?: Prisma.SortOrderInput | Prisma.SortOrder
+  favouriteMusic?: Prisma.SortOrderInput | Prisma.SortOrder
+  favouriteSports?: Prisma.SortOrderInput | Prisma.SortOrder
+  favouriteReads?: Prisma.SortOrderInput | Prisma.SortOrder
+  favouriteMovies?: Prisma.SortOrderInput | Prisma.SortOrder
+  favouriteCuisine?: Prisma.SortOrderInput | Prisma.SortOrder
+  countryId?: Prisma.SortOrderInput | Prisma.SortOrder
+  stateId?: Prisma.SortOrderInput | Prisma.SortOrder
+  cityId?: Prisma.SortOrderInput | Prisma.SortOrder
+  currentAddress?: Prisma.SortOrderInput | Prisma.SortOrder
+  citizenship?: Prisma.SortOrderInput | Prisma.SortOrder
+  residencyStatus?: Prisma.SortOrderInput | Prisma.SortOrder
   bio?: Prisma.SortOrderInput | Prisma.SortOrder
   photos?: Prisma.SortOrder
   primaryPhoto?: Prisma.SortOrderInput | Prisma.SortOrder
@@ -412,18 +1198,82 @@ export type ProfileScalarWhereWithAggregatesInput = {
   NOT?: Prisma.ProfileScalarWhereWithAggregatesInput | Prisma.ProfileScalarWhereWithAggregatesInput[]
   id?: Prisma.StringWithAggregatesFilter<"Profile"> | string
   userId?: Prisma.StringWithAggregatesFilter<"Profile"> | string
-  age?: Prisma.IntNullableWithAggregatesFilter<"Profile"> | number | null
+  profileCreatedFor?: Prisma.EnumProfileCreatedForNullableWithAggregatesFilter<"Profile"> | $Enums.ProfileCreatedFor | null
+  firstName?: Prisma.StringNullableWithAggregatesFilter<"Profile"> | string | null
+  lastName?: Prisma.StringNullableWithAggregatesFilter<"Profile"> | string | null
   gender?: Prisma.EnumGenderNullableWithAggregatesFilter<"Profile"> | $Enums.Gender | null
-  religion?: Prisma.EnumReligionNullableWithAggregatesFilter<"Profile"> | $Enums.Religion | null
-  denomination?: Prisma.EnumChristianDenominationNullableWithAggregatesFilter<"Profile"> | $Enums.ChristianDenomination | null
-  caste?: Prisma.StringNullableWithAggregatesFilter<"Profile"> | string | null
-  motherTongue?: Prisma.EnumLanguageNullableWithAggregatesFilter<"Profile"> | $Enums.Language | null
+  dateOfBirth?: Prisma.DateTimeNullableWithAggregatesFilter<"Profile"> | Date | string | null
+  maritalStatus?: Prisma.EnumMaritalStatusNullableWithAggregatesFilter<"Profile"> | $Enums.MaritalStatus | null
+  numberOfChildren?: Prisma.IntNullableWithAggregatesFilter<"Profile"> | number | null
+  childrenLivingWithYou?: Prisma.BoolNullableWithAggregatesFilter<"Profile"> | boolean | null
+  religionId?: Prisma.IntNullableWithAggregatesFilter<"Profile"> | number | null
+  casteId?: Prisma.IntNullableWithAggregatesFilter<"Profile"> | number | null
+  communityName?: Prisma.StringNullableWithAggregatesFilter<"Profile"> | string | null
+  gothram?: Prisma.StringNullableWithAggregatesFilter<"Profile"> | string | null
+  denominationId?: Prisma.IntNullableWithAggregatesFilter<"Profile"> | number | null
+  sect?: Prisma.StringNullableWithAggregatesFilter<"Profile"> | string | null
+  motherTongueId?: Prisma.IntNullableWithAggregatesFilter<"Profile"> | number | null
+  communityPreference?: Prisma.StringNullableWithAggregatesFilter<"Profile"> | string | null
+  timeOfBirth?: Prisma.StringNullableWithAggregatesFilter<"Profile"> | string | null
+  placeOfBirth?: Prisma.StringNullableWithAggregatesFilter<"Profile"> | string | null
+  rasiId?: Prisma.IntNullableWithAggregatesFilter<"Profile"> | number | null
+  nakshatraId?: Prisma.IntNullableWithAggregatesFilter<"Profile"> | number | null
+  lagna?: Prisma.StringNullableWithAggregatesFilter<"Profile"> | string | null
+  dasaBhukti?: Prisma.StringNullableWithAggregatesFilter<"Profile"> | string | null
+  horoscopeChart?: Prisma.StringNullableWithAggregatesFilter<"Profile"> | string | null
+  chevvaiDosham?: Prisma.BoolNullableWithAggregatesFilter<"Profile"> | boolean | null
+  starCompatibility?: Prisma.StringNullableWithAggregatesFilter<"Profile"> | string | null
   education?: Prisma.StringNullableWithAggregatesFilter<"Profile"> | string | null
+  degree?: Prisma.StringNullableWithAggregatesFilter<"Profile"> | string | null
+  fieldOfStudy?: Prisma.StringNullableWithAggregatesFilter<"Profile"> | string | null
+  collegeUniversity?: Prisma.StringNullableWithAggregatesFilter<"Profile"> | string | null
   occupation?: Prisma.StringNullableWithAggregatesFilter<"Profile"> | string | null
+  jobTitle?: Prisma.StringNullableWithAggregatesFilter<"Profile"> | string | null
+  companyName?: Prisma.StringNullableWithAggregatesFilter<"Profile"> | string | null
+  industry?: Prisma.StringNullableWithAggregatesFilter<"Profile"> | string | null
+  employmentType?: Prisma.EnumEmploymentTypeNullableWithAggregatesFilter<"Profile"> | $Enums.EmploymentType | null
   annualIncome?: Prisma.StringNullableWithAggregatesFilter<"Profile"> | string | null
-  city?: Prisma.StringNullableWithAggregatesFilter<"Profile"> | string | null
-  state?: Prisma.StringNullableWithAggregatesFilter<"Profile"> | string | null
-  country?: Prisma.StringWithAggregatesFilter<"Profile"> | string
+  workLocation?: Prisma.StringNullableWithAggregatesFilter<"Profile"> | string | null
+  familyType?: Prisma.EnumFamilyTypeNullableWithAggregatesFilter<"Profile"> | $Enums.FamilyType | null
+  familyStatus?: Prisma.EnumFamilyStatusNullableWithAggregatesFilter<"Profile"> | $Enums.FamilyStatus | null
+  familyValues?: Prisma.EnumFamilyValuesNullableWithAggregatesFilter<"Profile"> | $Enums.FamilyValues | null
+  fatherName?: Prisma.StringNullableWithAggregatesFilter<"Profile"> | string | null
+  fatherOccupation?: Prisma.StringNullableWithAggregatesFilter<"Profile"> | string | null
+  motherName?: Prisma.StringNullableWithAggregatesFilter<"Profile"> | string | null
+  motherOccupation?: Prisma.StringNullableWithAggregatesFilter<"Profile"> | string | null
+  numberOfBrothers?: Prisma.IntNullableWithAggregatesFilter<"Profile"> | number | null
+  numberOfSisters?: Prisma.IntNullableWithAggregatesFilter<"Profile"> | number | null
+  marriedSiblings?: Prisma.IntNullableWithAggregatesFilter<"Profile"> | number | null
+  nativePlace?: Prisma.StringNullableWithAggregatesFilter<"Profile"> | string | null
+  familyBackground?: Prisma.StringNullableWithAggregatesFilter<"Profile"> | string | null
+  familyLocation?: Prisma.StringNullableWithAggregatesFilter<"Profile"> | string | null
+  aboutFamily?: Prisma.StringNullableWithAggregatesFilter<"Profile"> | string | null
+  ancestralOrigin?: Prisma.StringNullableWithAggregatesFilter<"Profile"> | string | null
+  height?: Prisma.IntNullableWithAggregatesFilter<"Profile"> | number | null
+  weight?: Prisma.StringNullableWithAggregatesFilter<"Profile"> | string | null
+  bodyType?: Prisma.EnumBodyTypeNullableWithAggregatesFilter<"Profile"> | $Enums.BodyType | null
+  complexion?: Prisma.EnumComplexionNullableWithAggregatesFilter<"Profile"> | $Enums.Complexion | null
+  bloodGroup?: Prisma.StringNullableWithAggregatesFilter<"Profile"> | string | null
+  physicalDisability?: Prisma.BoolNullableWithAggregatesFilter<"Profile"> | boolean | null
+  physicalDisabilityDetails?: Prisma.StringNullableWithAggregatesFilter<"Profile"> | string | null
+  diet?: Prisma.EnumDietNullableWithAggregatesFilter<"Profile"> | $Enums.Diet | null
+  smoking?: Prisma.EnumSmokingHabitNullableWithAggregatesFilter<"Profile"> | $Enums.SmokingHabit | null
+  drinking?: Prisma.EnumDrinkingHabitNullableWithAggregatesFilter<"Profile"> | $Enums.DrinkingHabit | null
+  fitnessLevel?: Prisma.StringNullableWithAggregatesFilter<"Profile"> | string | null
+  hobbiesAndInterests?: Prisma.StringNullableWithAggregatesFilter<"Profile"> | string | null
+  hobbies?: Prisma.StringNullableWithAggregatesFilter<"Profile"> | string | null
+  interests?: Prisma.StringNullableWithAggregatesFilter<"Profile"> | string | null
+  favouriteMusic?: Prisma.StringNullableWithAggregatesFilter<"Profile"> | string | null
+  favouriteSports?: Prisma.StringNullableWithAggregatesFilter<"Profile"> | string | null
+  favouriteReads?: Prisma.StringNullableWithAggregatesFilter<"Profile"> | string | null
+  favouriteMovies?: Prisma.StringNullableWithAggregatesFilter<"Profile"> | string | null
+  favouriteCuisine?: Prisma.StringNullableWithAggregatesFilter<"Profile"> | string | null
+  countryId?: Prisma.IntNullableWithAggregatesFilter<"Profile"> | number | null
+  stateId?: Prisma.IntNullableWithAggregatesFilter<"Profile"> | number | null
+  cityId?: Prisma.IntNullableWithAggregatesFilter<"Profile"> | number | null
+  currentAddress?: Prisma.StringNullableWithAggregatesFilter<"Profile"> | string | null
+  citizenship?: Prisma.StringNullableWithAggregatesFilter<"Profile"> | string | null
+  residencyStatus?: Prisma.StringNullableWithAggregatesFilter<"Profile"> | string | null
   bio?: Prisma.StringNullableWithAggregatesFilter<"Profile"> | string | null
   photos?: Prisma.StringNullableListFilter<"Profile">
   primaryPhoto?: Prisma.StringNullableWithAggregatesFilter<"Profile"> | string | null
@@ -433,111 +1283,435 @@ export type ProfileScalarWhereWithAggregatesInput = {
 
 export type ProfileCreateInput = {
   id?: string
-  age?: number | null
+  profileCreatedFor?: $Enums.ProfileCreatedFor | null
+  firstName?: string | null
+  lastName?: string | null
   gender?: $Enums.Gender | null
-  religion?: $Enums.Religion | null
-  denomination?: $Enums.ChristianDenomination | null
-  caste?: string | null
-  motherTongue?: $Enums.Language | null
+  dateOfBirth?: Date | string | null
+  maritalStatus?: $Enums.MaritalStatus | null
+  numberOfChildren?: number | null
+  childrenLivingWithYou?: boolean | null
+  communityName?: string | null
+  gothram?: string | null
+  sect?: string | null
+  communityPreference?: string | null
+  timeOfBirth?: string | null
+  placeOfBirth?: string | null
+  lagna?: string | null
+  dasaBhukti?: string | null
+  horoscopeChart?: string | null
+  chevvaiDosham?: boolean | null
+  starCompatibility?: string | null
   education?: string | null
+  degree?: string | null
+  fieldOfStudy?: string | null
+  collegeUniversity?: string | null
   occupation?: string | null
+  jobTitle?: string | null
+  companyName?: string | null
+  industry?: string | null
+  employmentType?: $Enums.EmploymentType | null
   annualIncome?: string | null
-  city?: string | null
-  state?: string | null
-  country?: string
+  workLocation?: string | null
+  familyType?: $Enums.FamilyType | null
+  familyStatus?: $Enums.FamilyStatus | null
+  familyValues?: $Enums.FamilyValues | null
+  fatherName?: string | null
+  fatherOccupation?: string | null
+  motherName?: string | null
+  motherOccupation?: string | null
+  numberOfBrothers?: number | null
+  numberOfSisters?: number | null
+  marriedSiblings?: number | null
+  nativePlace?: string | null
+  familyBackground?: string | null
+  familyLocation?: string | null
+  aboutFamily?: string | null
+  ancestralOrigin?: string | null
+  height?: number | null
+  weight?: string | null
+  bodyType?: $Enums.BodyType | null
+  complexion?: $Enums.Complexion | null
+  bloodGroup?: string | null
+  physicalDisability?: boolean | null
+  physicalDisabilityDetails?: string | null
+  diet?: $Enums.Diet | null
+  smoking?: $Enums.SmokingHabit | null
+  drinking?: $Enums.DrinkingHabit | null
+  fitnessLevel?: string | null
+  hobbiesAndInterests?: string | null
+  hobbies?: string | null
+  interests?: string | null
+  favouriteMusic?: string | null
+  favouriteSports?: string | null
+  favouriteReads?: string | null
+  favouriteMovies?: string | null
+  favouriteCuisine?: string | null
+  currentAddress?: string | null
+  citizenship?: string | null
+  residencyStatus?: string | null
   bio?: string | null
   photos?: Prisma.ProfileCreatephotosInput | string[]
   primaryPhoto?: string | null
   createdAt?: Date | string
   updatedAt?: Date | string
   user: Prisma.UserCreateNestedOneWithoutProfileInput
+  religion?: Prisma.ReligionCreateNestedOneWithoutProfilesInput
+  caste?: Prisma.CasteCreateNestedOneWithoutProfilesInput
+  denomination?: Prisma.DenominationCreateNestedOneWithoutProfilesInput
+  motherTongue?: Prisma.LanguageCreateNestedOneWithoutProfilesMotherTongueInput
+  knownLanguages?: Prisma.ProfileLanguageCreateNestedManyWithoutProfileInput
+  rasi?: Prisma.RasiCreateNestedOneWithoutProfilesInput
+  nakshatra?: Prisma.NakshatraCreateNestedOneWithoutProfilesInput
+  country?: Prisma.CountryCreateNestedOneWithoutProfilesInput
+  state?: Prisma.StateCreateNestedOneWithoutProfilesInput
+  city?: Prisma.CityCreateNestedOneWithoutProfilesInput
   preference?: Prisma.PreferenceCreateNestedOneWithoutProfileInput
 }
 
 export type ProfileUncheckedCreateInput = {
   id?: string
   userId: string
-  age?: number | null
+  profileCreatedFor?: $Enums.ProfileCreatedFor | null
+  firstName?: string | null
+  lastName?: string | null
   gender?: $Enums.Gender | null
-  religion?: $Enums.Religion | null
-  denomination?: $Enums.ChristianDenomination | null
-  caste?: string | null
-  motherTongue?: $Enums.Language | null
+  dateOfBirth?: Date | string | null
+  maritalStatus?: $Enums.MaritalStatus | null
+  numberOfChildren?: number | null
+  childrenLivingWithYou?: boolean | null
+  religionId?: number | null
+  casteId?: number | null
+  communityName?: string | null
+  gothram?: string | null
+  denominationId?: number | null
+  sect?: string | null
+  motherTongueId?: number | null
+  communityPreference?: string | null
+  timeOfBirth?: string | null
+  placeOfBirth?: string | null
+  rasiId?: number | null
+  nakshatraId?: number | null
+  lagna?: string | null
+  dasaBhukti?: string | null
+  horoscopeChart?: string | null
+  chevvaiDosham?: boolean | null
+  starCompatibility?: string | null
   education?: string | null
+  degree?: string | null
+  fieldOfStudy?: string | null
+  collegeUniversity?: string | null
   occupation?: string | null
+  jobTitle?: string | null
+  companyName?: string | null
+  industry?: string | null
+  employmentType?: $Enums.EmploymentType | null
   annualIncome?: string | null
-  city?: string | null
-  state?: string | null
-  country?: string
+  workLocation?: string | null
+  familyType?: $Enums.FamilyType | null
+  familyStatus?: $Enums.FamilyStatus | null
+  familyValues?: $Enums.FamilyValues | null
+  fatherName?: string | null
+  fatherOccupation?: string | null
+  motherName?: string | null
+  motherOccupation?: string | null
+  numberOfBrothers?: number | null
+  numberOfSisters?: number | null
+  marriedSiblings?: number | null
+  nativePlace?: string | null
+  familyBackground?: string | null
+  familyLocation?: string | null
+  aboutFamily?: string | null
+  ancestralOrigin?: string | null
+  height?: number | null
+  weight?: string | null
+  bodyType?: $Enums.BodyType | null
+  complexion?: $Enums.Complexion | null
+  bloodGroup?: string | null
+  physicalDisability?: boolean | null
+  physicalDisabilityDetails?: string | null
+  diet?: $Enums.Diet | null
+  smoking?: $Enums.SmokingHabit | null
+  drinking?: $Enums.DrinkingHabit | null
+  fitnessLevel?: string | null
+  hobbiesAndInterests?: string | null
+  hobbies?: string | null
+  interests?: string | null
+  favouriteMusic?: string | null
+  favouriteSports?: string | null
+  favouriteReads?: string | null
+  favouriteMovies?: string | null
+  favouriteCuisine?: string | null
+  countryId?: number | null
+  stateId?: number | null
+  cityId?: number | null
+  currentAddress?: string | null
+  citizenship?: string | null
+  residencyStatus?: string | null
   bio?: string | null
   photos?: Prisma.ProfileCreatephotosInput | string[]
   primaryPhoto?: string | null
   createdAt?: Date | string
   updatedAt?: Date | string
+  knownLanguages?: Prisma.ProfileLanguageUncheckedCreateNestedManyWithoutProfileInput
   preference?: Prisma.PreferenceUncheckedCreateNestedOneWithoutProfileInput
 }
 
 export type ProfileUpdateInput = {
   id?: Prisma.StringFieldUpdateOperationsInput | string
-  age?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  profileCreatedFor?: Prisma.NullableEnumProfileCreatedForFieldUpdateOperationsInput | $Enums.ProfileCreatedFor | null
+  firstName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  lastName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   gender?: Prisma.NullableEnumGenderFieldUpdateOperationsInput | $Enums.Gender | null
-  religion?: Prisma.NullableEnumReligionFieldUpdateOperationsInput | $Enums.Religion | null
-  denomination?: Prisma.NullableEnumChristianDenominationFieldUpdateOperationsInput | $Enums.ChristianDenomination | null
-  caste?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  motherTongue?: Prisma.NullableEnumLanguageFieldUpdateOperationsInput | $Enums.Language | null
+  dateOfBirth?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  maritalStatus?: Prisma.NullableEnumMaritalStatusFieldUpdateOperationsInput | $Enums.MaritalStatus | null
+  numberOfChildren?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  childrenLivingWithYou?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  communityName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  gothram?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  sect?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  communityPreference?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  timeOfBirth?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  placeOfBirth?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  lagna?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  dasaBhukti?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  horoscopeChart?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  chevvaiDosham?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  starCompatibility?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   education?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  degree?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  fieldOfStudy?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  collegeUniversity?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   occupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  jobTitle?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  companyName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  industry?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  employmentType?: Prisma.NullableEnumEmploymentTypeFieldUpdateOperationsInput | $Enums.EmploymentType | null
   annualIncome?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  city?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  state?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  country?: Prisma.StringFieldUpdateOperationsInput | string
+  workLocation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyType?: Prisma.NullableEnumFamilyTypeFieldUpdateOperationsInput | $Enums.FamilyType | null
+  familyStatus?: Prisma.NullableEnumFamilyStatusFieldUpdateOperationsInput | $Enums.FamilyStatus | null
+  familyValues?: Prisma.NullableEnumFamilyValuesFieldUpdateOperationsInput | $Enums.FamilyValues | null
+  fatherName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  fatherOccupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  motherName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  motherOccupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  numberOfBrothers?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  numberOfSisters?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  marriedSiblings?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  nativePlace?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyBackground?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyLocation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  aboutFamily?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  ancestralOrigin?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  height?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  weight?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  bodyType?: Prisma.NullableEnumBodyTypeFieldUpdateOperationsInput | $Enums.BodyType | null
+  complexion?: Prisma.NullableEnumComplexionFieldUpdateOperationsInput | $Enums.Complexion | null
+  bloodGroup?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  physicalDisability?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  physicalDisabilityDetails?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  diet?: Prisma.NullableEnumDietFieldUpdateOperationsInput | $Enums.Diet | null
+  smoking?: Prisma.NullableEnumSmokingHabitFieldUpdateOperationsInput | $Enums.SmokingHabit | null
+  drinking?: Prisma.NullableEnumDrinkingHabitFieldUpdateOperationsInput | $Enums.DrinkingHabit | null
+  fitnessLevel?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  hobbiesAndInterests?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  hobbies?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  interests?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteMusic?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteSports?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteReads?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteMovies?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteCuisine?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  currentAddress?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  citizenship?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  residencyStatus?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   bio?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   photos?: Prisma.ProfileUpdatephotosInput | string[]
   primaryPhoto?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   user?: Prisma.UserUpdateOneRequiredWithoutProfileNestedInput
+  religion?: Prisma.ReligionUpdateOneWithoutProfilesNestedInput
+  caste?: Prisma.CasteUpdateOneWithoutProfilesNestedInput
+  denomination?: Prisma.DenominationUpdateOneWithoutProfilesNestedInput
+  motherTongue?: Prisma.LanguageUpdateOneWithoutProfilesMotherTongueNestedInput
+  knownLanguages?: Prisma.ProfileLanguageUpdateManyWithoutProfileNestedInput
+  rasi?: Prisma.RasiUpdateOneWithoutProfilesNestedInput
+  nakshatra?: Prisma.NakshatraUpdateOneWithoutProfilesNestedInput
+  country?: Prisma.CountryUpdateOneWithoutProfilesNestedInput
+  state?: Prisma.StateUpdateOneWithoutProfilesNestedInput
+  city?: Prisma.CityUpdateOneWithoutProfilesNestedInput
   preference?: Prisma.PreferenceUpdateOneWithoutProfileNestedInput
 }
 
 export type ProfileUncheckedUpdateInput = {
   id?: Prisma.StringFieldUpdateOperationsInput | string
   userId?: Prisma.StringFieldUpdateOperationsInput | string
-  age?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  profileCreatedFor?: Prisma.NullableEnumProfileCreatedForFieldUpdateOperationsInput | $Enums.ProfileCreatedFor | null
+  firstName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  lastName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   gender?: Prisma.NullableEnumGenderFieldUpdateOperationsInput | $Enums.Gender | null
-  religion?: Prisma.NullableEnumReligionFieldUpdateOperationsInput | $Enums.Religion | null
-  denomination?: Prisma.NullableEnumChristianDenominationFieldUpdateOperationsInput | $Enums.ChristianDenomination | null
-  caste?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  motherTongue?: Prisma.NullableEnumLanguageFieldUpdateOperationsInput | $Enums.Language | null
+  dateOfBirth?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  maritalStatus?: Prisma.NullableEnumMaritalStatusFieldUpdateOperationsInput | $Enums.MaritalStatus | null
+  numberOfChildren?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  childrenLivingWithYou?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  religionId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  casteId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  communityName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  gothram?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  denominationId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  sect?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  motherTongueId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  communityPreference?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  timeOfBirth?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  placeOfBirth?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  rasiId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  nakshatraId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  lagna?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  dasaBhukti?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  horoscopeChart?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  chevvaiDosham?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  starCompatibility?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   education?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  degree?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  fieldOfStudy?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  collegeUniversity?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   occupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  jobTitle?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  companyName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  industry?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  employmentType?: Prisma.NullableEnumEmploymentTypeFieldUpdateOperationsInput | $Enums.EmploymentType | null
   annualIncome?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  city?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  state?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  country?: Prisma.StringFieldUpdateOperationsInput | string
+  workLocation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyType?: Prisma.NullableEnumFamilyTypeFieldUpdateOperationsInput | $Enums.FamilyType | null
+  familyStatus?: Prisma.NullableEnumFamilyStatusFieldUpdateOperationsInput | $Enums.FamilyStatus | null
+  familyValues?: Prisma.NullableEnumFamilyValuesFieldUpdateOperationsInput | $Enums.FamilyValues | null
+  fatherName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  fatherOccupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  motherName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  motherOccupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  numberOfBrothers?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  numberOfSisters?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  marriedSiblings?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  nativePlace?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyBackground?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyLocation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  aboutFamily?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  ancestralOrigin?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  height?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  weight?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  bodyType?: Prisma.NullableEnumBodyTypeFieldUpdateOperationsInput | $Enums.BodyType | null
+  complexion?: Prisma.NullableEnumComplexionFieldUpdateOperationsInput | $Enums.Complexion | null
+  bloodGroup?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  physicalDisability?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  physicalDisabilityDetails?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  diet?: Prisma.NullableEnumDietFieldUpdateOperationsInput | $Enums.Diet | null
+  smoking?: Prisma.NullableEnumSmokingHabitFieldUpdateOperationsInput | $Enums.SmokingHabit | null
+  drinking?: Prisma.NullableEnumDrinkingHabitFieldUpdateOperationsInput | $Enums.DrinkingHabit | null
+  fitnessLevel?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  hobbiesAndInterests?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  hobbies?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  interests?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteMusic?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteSports?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteReads?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteMovies?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteCuisine?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  countryId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  stateId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  cityId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  currentAddress?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  citizenship?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  residencyStatus?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   bio?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   photos?: Prisma.ProfileUpdatephotosInput | string[]
   primaryPhoto?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  knownLanguages?: Prisma.ProfileLanguageUncheckedUpdateManyWithoutProfileNestedInput
   preference?: Prisma.PreferenceUncheckedUpdateOneWithoutProfileNestedInput
 }
 
 export type ProfileCreateManyInput = {
   id?: string
   userId: string
-  age?: number | null
+  profileCreatedFor?: $Enums.ProfileCreatedFor | null
+  firstName?: string | null
+  lastName?: string | null
   gender?: $Enums.Gender | null
-  religion?: $Enums.Religion | null
-  denomination?: $Enums.ChristianDenomination | null
-  caste?: string | null
-  motherTongue?: $Enums.Language | null
+  dateOfBirth?: Date | string | null
+  maritalStatus?: $Enums.MaritalStatus | null
+  numberOfChildren?: number | null
+  childrenLivingWithYou?: boolean | null
+  religionId?: number | null
+  casteId?: number | null
+  communityName?: string | null
+  gothram?: string | null
+  denominationId?: number | null
+  sect?: string | null
+  motherTongueId?: number | null
+  communityPreference?: string | null
+  timeOfBirth?: string | null
+  placeOfBirth?: string | null
+  rasiId?: number | null
+  nakshatraId?: number | null
+  lagna?: string | null
+  dasaBhukti?: string | null
+  horoscopeChart?: string | null
+  chevvaiDosham?: boolean | null
+  starCompatibility?: string | null
   education?: string | null
+  degree?: string | null
+  fieldOfStudy?: string | null
+  collegeUniversity?: string | null
   occupation?: string | null
+  jobTitle?: string | null
+  companyName?: string | null
+  industry?: string | null
+  employmentType?: $Enums.EmploymentType | null
   annualIncome?: string | null
-  city?: string | null
-  state?: string | null
-  country?: string
+  workLocation?: string | null
+  familyType?: $Enums.FamilyType | null
+  familyStatus?: $Enums.FamilyStatus | null
+  familyValues?: $Enums.FamilyValues | null
+  fatherName?: string | null
+  fatherOccupation?: string | null
+  motherName?: string | null
+  motherOccupation?: string | null
+  numberOfBrothers?: number | null
+  numberOfSisters?: number | null
+  marriedSiblings?: number | null
+  nativePlace?: string | null
+  familyBackground?: string | null
+  familyLocation?: string | null
+  aboutFamily?: string | null
+  ancestralOrigin?: string | null
+  height?: number | null
+  weight?: string | null
+  bodyType?: $Enums.BodyType | null
+  complexion?: $Enums.Complexion | null
+  bloodGroup?: string | null
+  physicalDisability?: boolean | null
+  physicalDisabilityDetails?: string | null
+  diet?: $Enums.Diet | null
+  smoking?: $Enums.SmokingHabit | null
+  drinking?: $Enums.DrinkingHabit | null
+  fitnessLevel?: string | null
+  hobbiesAndInterests?: string | null
+  hobbies?: string | null
+  interests?: string | null
+  favouriteMusic?: string | null
+  favouriteSports?: string | null
+  favouriteReads?: string | null
+  favouriteMovies?: string | null
+  favouriteCuisine?: string | null
+  countryId?: number | null
+  stateId?: number | null
+  cityId?: number | null
+  currentAddress?: string | null
+  citizenship?: string | null
+  residencyStatus?: string | null
   bio?: string | null
   photos?: Prisma.ProfileCreatephotosInput | string[]
   primaryPhoto?: string | null
@@ -547,18 +1721,73 @@ export type ProfileCreateManyInput = {
 
 export type ProfileUpdateManyMutationInput = {
   id?: Prisma.StringFieldUpdateOperationsInput | string
-  age?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  profileCreatedFor?: Prisma.NullableEnumProfileCreatedForFieldUpdateOperationsInput | $Enums.ProfileCreatedFor | null
+  firstName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  lastName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   gender?: Prisma.NullableEnumGenderFieldUpdateOperationsInput | $Enums.Gender | null
-  religion?: Prisma.NullableEnumReligionFieldUpdateOperationsInput | $Enums.Religion | null
-  denomination?: Prisma.NullableEnumChristianDenominationFieldUpdateOperationsInput | $Enums.ChristianDenomination | null
-  caste?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  motherTongue?: Prisma.NullableEnumLanguageFieldUpdateOperationsInput | $Enums.Language | null
+  dateOfBirth?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  maritalStatus?: Prisma.NullableEnumMaritalStatusFieldUpdateOperationsInput | $Enums.MaritalStatus | null
+  numberOfChildren?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  childrenLivingWithYou?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  communityName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  gothram?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  sect?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  communityPreference?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  timeOfBirth?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  placeOfBirth?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  lagna?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  dasaBhukti?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  horoscopeChart?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  chevvaiDosham?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  starCompatibility?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   education?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  degree?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  fieldOfStudy?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  collegeUniversity?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   occupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  jobTitle?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  companyName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  industry?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  employmentType?: Prisma.NullableEnumEmploymentTypeFieldUpdateOperationsInput | $Enums.EmploymentType | null
   annualIncome?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  city?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  state?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  country?: Prisma.StringFieldUpdateOperationsInput | string
+  workLocation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyType?: Prisma.NullableEnumFamilyTypeFieldUpdateOperationsInput | $Enums.FamilyType | null
+  familyStatus?: Prisma.NullableEnumFamilyStatusFieldUpdateOperationsInput | $Enums.FamilyStatus | null
+  familyValues?: Prisma.NullableEnumFamilyValuesFieldUpdateOperationsInput | $Enums.FamilyValues | null
+  fatherName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  fatherOccupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  motherName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  motherOccupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  numberOfBrothers?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  numberOfSisters?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  marriedSiblings?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  nativePlace?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyBackground?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyLocation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  aboutFamily?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  ancestralOrigin?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  height?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  weight?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  bodyType?: Prisma.NullableEnumBodyTypeFieldUpdateOperationsInput | $Enums.BodyType | null
+  complexion?: Prisma.NullableEnumComplexionFieldUpdateOperationsInput | $Enums.Complexion | null
+  bloodGroup?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  physicalDisability?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  physicalDisabilityDetails?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  diet?: Prisma.NullableEnumDietFieldUpdateOperationsInput | $Enums.Diet | null
+  smoking?: Prisma.NullableEnumSmokingHabitFieldUpdateOperationsInput | $Enums.SmokingHabit | null
+  drinking?: Prisma.NullableEnumDrinkingHabitFieldUpdateOperationsInput | $Enums.DrinkingHabit | null
+  fitnessLevel?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  hobbiesAndInterests?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  hobbies?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  interests?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteMusic?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteSports?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteReads?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteMovies?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteCuisine?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  currentAddress?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  citizenship?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  residencyStatus?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   bio?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   photos?: Prisma.ProfileUpdatephotosInput | string[]
   primaryPhoto?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
@@ -569,23 +1798,97 @@ export type ProfileUpdateManyMutationInput = {
 export type ProfileUncheckedUpdateManyInput = {
   id?: Prisma.StringFieldUpdateOperationsInput | string
   userId?: Prisma.StringFieldUpdateOperationsInput | string
-  age?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  profileCreatedFor?: Prisma.NullableEnumProfileCreatedForFieldUpdateOperationsInput | $Enums.ProfileCreatedFor | null
+  firstName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  lastName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   gender?: Prisma.NullableEnumGenderFieldUpdateOperationsInput | $Enums.Gender | null
-  religion?: Prisma.NullableEnumReligionFieldUpdateOperationsInput | $Enums.Religion | null
-  denomination?: Prisma.NullableEnumChristianDenominationFieldUpdateOperationsInput | $Enums.ChristianDenomination | null
-  caste?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  motherTongue?: Prisma.NullableEnumLanguageFieldUpdateOperationsInput | $Enums.Language | null
+  dateOfBirth?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  maritalStatus?: Prisma.NullableEnumMaritalStatusFieldUpdateOperationsInput | $Enums.MaritalStatus | null
+  numberOfChildren?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  childrenLivingWithYou?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  religionId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  casteId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  communityName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  gothram?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  denominationId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  sect?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  motherTongueId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  communityPreference?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  timeOfBirth?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  placeOfBirth?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  rasiId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  nakshatraId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  lagna?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  dasaBhukti?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  horoscopeChart?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  chevvaiDosham?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  starCompatibility?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   education?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  degree?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  fieldOfStudy?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  collegeUniversity?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   occupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  jobTitle?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  companyName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  industry?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  employmentType?: Prisma.NullableEnumEmploymentTypeFieldUpdateOperationsInput | $Enums.EmploymentType | null
   annualIncome?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  city?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  state?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  country?: Prisma.StringFieldUpdateOperationsInput | string
+  workLocation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyType?: Prisma.NullableEnumFamilyTypeFieldUpdateOperationsInput | $Enums.FamilyType | null
+  familyStatus?: Prisma.NullableEnumFamilyStatusFieldUpdateOperationsInput | $Enums.FamilyStatus | null
+  familyValues?: Prisma.NullableEnumFamilyValuesFieldUpdateOperationsInput | $Enums.FamilyValues | null
+  fatherName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  fatherOccupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  motherName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  motherOccupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  numberOfBrothers?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  numberOfSisters?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  marriedSiblings?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  nativePlace?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyBackground?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyLocation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  aboutFamily?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  ancestralOrigin?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  height?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  weight?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  bodyType?: Prisma.NullableEnumBodyTypeFieldUpdateOperationsInput | $Enums.BodyType | null
+  complexion?: Prisma.NullableEnumComplexionFieldUpdateOperationsInput | $Enums.Complexion | null
+  bloodGroup?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  physicalDisability?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  physicalDisabilityDetails?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  diet?: Prisma.NullableEnumDietFieldUpdateOperationsInput | $Enums.Diet | null
+  smoking?: Prisma.NullableEnumSmokingHabitFieldUpdateOperationsInput | $Enums.SmokingHabit | null
+  drinking?: Prisma.NullableEnumDrinkingHabitFieldUpdateOperationsInput | $Enums.DrinkingHabit | null
+  fitnessLevel?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  hobbiesAndInterests?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  hobbies?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  interests?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteMusic?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteSports?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteReads?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteMovies?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteCuisine?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  countryId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  stateId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  cityId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  currentAddress?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  citizenship?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  residencyStatus?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   bio?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   photos?: Prisma.ProfileUpdatephotosInput | string[]
   primaryPhoto?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+}
+
+export type ProfileListRelationFilter = {
+  every?: Prisma.ProfileWhereInput
+  some?: Prisma.ProfileWhereInput
+  none?: Prisma.ProfileWhereInput
+}
+
+export type ProfileOrderByRelationAggregateInput = {
+  _count?: Prisma.SortOrder
 }
 
 export type ProfileNullableScalarRelationFilter = {
@@ -604,18 +1907,82 @@ export type StringNullableListFilter<$PrismaModel = never> = {
 export type ProfileCountOrderByAggregateInput = {
   id?: Prisma.SortOrder
   userId?: Prisma.SortOrder
-  age?: Prisma.SortOrder
+  profileCreatedFor?: Prisma.SortOrder
+  firstName?: Prisma.SortOrder
+  lastName?: Prisma.SortOrder
   gender?: Prisma.SortOrder
-  religion?: Prisma.SortOrder
-  denomination?: Prisma.SortOrder
-  caste?: Prisma.SortOrder
-  motherTongue?: Prisma.SortOrder
+  dateOfBirth?: Prisma.SortOrder
+  maritalStatus?: Prisma.SortOrder
+  numberOfChildren?: Prisma.SortOrder
+  childrenLivingWithYou?: Prisma.SortOrder
+  religionId?: Prisma.SortOrder
+  casteId?: Prisma.SortOrder
+  communityName?: Prisma.SortOrder
+  gothram?: Prisma.SortOrder
+  denominationId?: Prisma.SortOrder
+  sect?: Prisma.SortOrder
+  motherTongueId?: Prisma.SortOrder
+  communityPreference?: Prisma.SortOrder
+  timeOfBirth?: Prisma.SortOrder
+  placeOfBirth?: Prisma.SortOrder
+  rasiId?: Prisma.SortOrder
+  nakshatraId?: Prisma.SortOrder
+  lagna?: Prisma.SortOrder
+  dasaBhukti?: Prisma.SortOrder
+  horoscopeChart?: Prisma.SortOrder
+  chevvaiDosham?: Prisma.SortOrder
+  starCompatibility?: Prisma.SortOrder
   education?: Prisma.SortOrder
+  degree?: Prisma.SortOrder
+  fieldOfStudy?: Prisma.SortOrder
+  collegeUniversity?: Prisma.SortOrder
   occupation?: Prisma.SortOrder
+  jobTitle?: Prisma.SortOrder
+  companyName?: Prisma.SortOrder
+  industry?: Prisma.SortOrder
+  employmentType?: Prisma.SortOrder
   annualIncome?: Prisma.SortOrder
-  city?: Prisma.SortOrder
-  state?: Prisma.SortOrder
-  country?: Prisma.SortOrder
+  workLocation?: Prisma.SortOrder
+  familyType?: Prisma.SortOrder
+  familyStatus?: Prisma.SortOrder
+  familyValues?: Prisma.SortOrder
+  fatherName?: Prisma.SortOrder
+  fatherOccupation?: Prisma.SortOrder
+  motherName?: Prisma.SortOrder
+  motherOccupation?: Prisma.SortOrder
+  numberOfBrothers?: Prisma.SortOrder
+  numberOfSisters?: Prisma.SortOrder
+  marriedSiblings?: Prisma.SortOrder
+  nativePlace?: Prisma.SortOrder
+  familyBackground?: Prisma.SortOrder
+  familyLocation?: Prisma.SortOrder
+  aboutFamily?: Prisma.SortOrder
+  ancestralOrigin?: Prisma.SortOrder
+  height?: Prisma.SortOrder
+  weight?: Prisma.SortOrder
+  bodyType?: Prisma.SortOrder
+  complexion?: Prisma.SortOrder
+  bloodGroup?: Prisma.SortOrder
+  physicalDisability?: Prisma.SortOrder
+  physicalDisabilityDetails?: Prisma.SortOrder
+  diet?: Prisma.SortOrder
+  smoking?: Prisma.SortOrder
+  drinking?: Prisma.SortOrder
+  fitnessLevel?: Prisma.SortOrder
+  hobbiesAndInterests?: Prisma.SortOrder
+  hobbies?: Prisma.SortOrder
+  interests?: Prisma.SortOrder
+  favouriteMusic?: Prisma.SortOrder
+  favouriteSports?: Prisma.SortOrder
+  favouriteReads?: Prisma.SortOrder
+  favouriteMovies?: Prisma.SortOrder
+  favouriteCuisine?: Prisma.SortOrder
+  countryId?: Prisma.SortOrder
+  stateId?: Prisma.SortOrder
+  cityId?: Prisma.SortOrder
+  currentAddress?: Prisma.SortOrder
+  citizenship?: Prisma.SortOrder
+  residencyStatus?: Prisma.SortOrder
   bio?: Prisma.SortOrder
   photos?: Prisma.SortOrder
   primaryPhoto?: Prisma.SortOrder
@@ -624,24 +1991,101 @@ export type ProfileCountOrderByAggregateInput = {
 }
 
 export type ProfileAvgOrderByAggregateInput = {
-  age?: Prisma.SortOrder
+  numberOfChildren?: Prisma.SortOrder
+  religionId?: Prisma.SortOrder
+  casteId?: Prisma.SortOrder
+  denominationId?: Prisma.SortOrder
+  motherTongueId?: Prisma.SortOrder
+  rasiId?: Prisma.SortOrder
+  nakshatraId?: Prisma.SortOrder
+  numberOfBrothers?: Prisma.SortOrder
+  numberOfSisters?: Prisma.SortOrder
+  marriedSiblings?: Prisma.SortOrder
+  height?: Prisma.SortOrder
+  countryId?: Prisma.SortOrder
+  stateId?: Prisma.SortOrder
+  cityId?: Prisma.SortOrder
 }
 
 export type ProfileMaxOrderByAggregateInput = {
   id?: Prisma.SortOrder
   userId?: Prisma.SortOrder
-  age?: Prisma.SortOrder
+  profileCreatedFor?: Prisma.SortOrder
+  firstName?: Prisma.SortOrder
+  lastName?: Prisma.SortOrder
   gender?: Prisma.SortOrder
-  religion?: Prisma.SortOrder
-  denomination?: Prisma.SortOrder
-  caste?: Prisma.SortOrder
-  motherTongue?: Prisma.SortOrder
+  dateOfBirth?: Prisma.SortOrder
+  maritalStatus?: Prisma.SortOrder
+  numberOfChildren?: Prisma.SortOrder
+  childrenLivingWithYou?: Prisma.SortOrder
+  religionId?: Prisma.SortOrder
+  casteId?: Prisma.SortOrder
+  communityName?: Prisma.SortOrder
+  gothram?: Prisma.SortOrder
+  denominationId?: Prisma.SortOrder
+  sect?: Prisma.SortOrder
+  motherTongueId?: Prisma.SortOrder
+  communityPreference?: Prisma.SortOrder
+  timeOfBirth?: Prisma.SortOrder
+  placeOfBirth?: Prisma.SortOrder
+  rasiId?: Prisma.SortOrder
+  nakshatraId?: Prisma.SortOrder
+  lagna?: Prisma.SortOrder
+  dasaBhukti?: Prisma.SortOrder
+  horoscopeChart?: Prisma.SortOrder
+  chevvaiDosham?: Prisma.SortOrder
+  starCompatibility?: Prisma.SortOrder
   education?: Prisma.SortOrder
+  degree?: Prisma.SortOrder
+  fieldOfStudy?: Prisma.SortOrder
+  collegeUniversity?: Prisma.SortOrder
   occupation?: Prisma.SortOrder
+  jobTitle?: Prisma.SortOrder
+  companyName?: Prisma.SortOrder
+  industry?: Prisma.SortOrder
+  employmentType?: Prisma.SortOrder
   annualIncome?: Prisma.SortOrder
-  city?: Prisma.SortOrder
-  state?: Prisma.SortOrder
-  country?: Prisma.SortOrder
+  workLocation?: Prisma.SortOrder
+  familyType?: Prisma.SortOrder
+  familyStatus?: Prisma.SortOrder
+  familyValues?: Prisma.SortOrder
+  fatherName?: Prisma.SortOrder
+  fatherOccupation?: Prisma.SortOrder
+  motherName?: Prisma.SortOrder
+  motherOccupation?: Prisma.SortOrder
+  numberOfBrothers?: Prisma.SortOrder
+  numberOfSisters?: Prisma.SortOrder
+  marriedSiblings?: Prisma.SortOrder
+  nativePlace?: Prisma.SortOrder
+  familyBackground?: Prisma.SortOrder
+  familyLocation?: Prisma.SortOrder
+  aboutFamily?: Prisma.SortOrder
+  ancestralOrigin?: Prisma.SortOrder
+  height?: Prisma.SortOrder
+  weight?: Prisma.SortOrder
+  bodyType?: Prisma.SortOrder
+  complexion?: Prisma.SortOrder
+  bloodGroup?: Prisma.SortOrder
+  physicalDisability?: Prisma.SortOrder
+  physicalDisabilityDetails?: Prisma.SortOrder
+  diet?: Prisma.SortOrder
+  smoking?: Prisma.SortOrder
+  drinking?: Prisma.SortOrder
+  fitnessLevel?: Prisma.SortOrder
+  hobbiesAndInterests?: Prisma.SortOrder
+  hobbies?: Prisma.SortOrder
+  interests?: Prisma.SortOrder
+  favouriteMusic?: Prisma.SortOrder
+  favouriteSports?: Prisma.SortOrder
+  favouriteReads?: Prisma.SortOrder
+  favouriteMovies?: Prisma.SortOrder
+  favouriteCuisine?: Prisma.SortOrder
+  countryId?: Prisma.SortOrder
+  stateId?: Prisma.SortOrder
+  cityId?: Prisma.SortOrder
+  currentAddress?: Prisma.SortOrder
+  citizenship?: Prisma.SortOrder
+  residencyStatus?: Prisma.SortOrder
   bio?: Prisma.SortOrder
   primaryPhoto?: Prisma.SortOrder
   createdAt?: Prisma.SortOrder
@@ -651,18 +2095,82 @@ export type ProfileMaxOrderByAggregateInput = {
 export type ProfileMinOrderByAggregateInput = {
   id?: Prisma.SortOrder
   userId?: Prisma.SortOrder
-  age?: Prisma.SortOrder
+  profileCreatedFor?: Prisma.SortOrder
+  firstName?: Prisma.SortOrder
+  lastName?: Prisma.SortOrder
   gender?: Prisma.SortOrder
-  religion?: Prisma.SortOrder
-  denomination?: Prisma.SortOrder
-  caste?: Prisma.SortOrder
-  motherTongue?: Prisma.SortOrder
+  dateOfBirth?: Prisma.SortOrder
+  maritalStatus?: Prisma.SortOrder
+  numberOfChildren?: Prisma.SortOrder
+  childrenLivingWithYou?: Prisma.SortOrder
+  religionId?: Prisma.SortOrder
+  casteId?: Prisma.SortOrder
+  communityName?: Prisma.SortOrder
+  gothram?: Prisma.SortOrder
+  denominationId?: Prisma.SortOrder
+  sect?: Prisma.SortOrder
+  motherTongueId?: Prisma.SortOrder
+  communityPreference?: Prisma.SortOrder
+  timeOfBirth?: Prisma.SortOrder
+  placeOfBirth?: Prisma.SortOrder
+  rasiId?: Prisma.SortOrder
+  nakshatraId?: Prisma.SortOrder
+  lagna?: Prisma.SortOrder
+  dasaBhukti?: Prisma.SortOrder
+  horoscopeChart?: Prisma.SortOrder
+  chevvaiDosham?: Prisma.SortOrder
+  starCompatibility?: Prisma.SortOrder
   education?: Prisma.SortOrder
+  degree?: Prisma.SortOrder
+  fieldOfStudy?: Prisma.SortOrder
+  collegeUniversity?: Prisma.SortOrder
   occupation?: Prisma.SortOrder
+  jobTitle?: Prisma.SortOrder
+  companyName?: Prisma.SortOrder
+  industry?: Prisma.SortOrder
+  employmentType?: Prisma.SortOrder
   annualIncome?: Prisma.SortOrder
-  city?: Prisma.SortOrder
-  state?: Prisma.SortOrder
-  country?: Prisma.SortOrder
+  workLocation?: Prisma.SortOrder
+  familyType?: Prisma.SortOrder
+  familyStatus?: Prisma.SortOrder
+  familyValues?: Prisma.SortOrder
+  fatherName?: Prisma.SortOrder
+  fatherOccupation?: Prisma.SortOrder
+  motherName?: Prisma.SortOrder
+  motherOccupation?: Prisma.SortOrder
+  numberOfBrothers?: Prisma.SortOrder
+  numberOfSisters?: Prisma.SortOrder
+  marriedSiblings?: Prisma.SortOrder
+  nativePlace?: Prisma.SortOrder
+  familyBackground?: Prisma.SortOrder
+  familyLocation?: Prisma.SortOrder
+  aboutFamily?: Prisma.SortOrder
+  ancestralOrigin?: Prisma.SortOrder
+  height?: Prisma.SortOrder
+  weight?: Prisma.SortOrder
+  bodyType?: Prisma.SortOrder
+  complexion?: Prisma.SortOrder
+  bloodGroup?: Prisma.SortOrder
+  physicalDisability?: Prisma.SortOrder
+  physicalDisabilityDetails?: Prisma.SortOrder
+  diet?: Prisma.SortOrder
+  smoking?: Prisma.SortOrder
+  drinking?: Prisma.SortOrder
+  fitnessLevel?: Prisma.SortOrder
+  hobbiesAndInterests?: Prisma.SortOrder
+  hobbies?: Prisma.SortOrder
+  interests?: Prisma.SortOrder
+  favouriteMusic?: Prisma.SortOrder
+  favouriteSports?: Prisma.SortOrder
+  favouriteReads?: Prisma.SortOrder
+  favouriteMovies?: Prisma.SortOrder
+  favouriteCuisine?: Prisma.SortOrder
+  countryId?: Prisma.SortOrder
+  stateId?: Prisma.SortOrder
+  cityId?: Prisma.SortOrder
+  currentAddress?: Prisma.SortOrder
+  citizenship?: Prisma.SortOrder
+  residencyStatus?: Prisma.SortOrder
   bio?: Prisma.SortOrder
   primaryPhoto?: Prisma.SortOrder
   createdAt?: Prisma.SortOrder
@@ -670,12 +2178,403 @@ export type ProfileMinOrderByAggregateInput = {
 }
 
 export type ProfileSumOrderByAggregateInput = {
-  age?: Prisma.SortOrder
+  numberOfChildren?: Prisma.SortOrder
+  religionId?: Prisma.SortOrder
+  casteId?: Prisma.SortOrder
+  denominationId?: Prisma.SortOrder
+  motherTongueId?: Prisma.SortOrder
+  rasiId?: Prisma.SortOrder
+  nakshatraId?: Prisma.SortOrder
+  numberOfBrothers?: Prisma.SortOrder
+  numberOfSisters?: Prisma.SortOrder
+  marriedSiblings?: Prisma.SortOrder
+  height?: Prisma.SortOrder
+  countryId?: Prisma.SortOrder
+  stateId?: Prisma.SortOrder
+  cityId?: Prisma.SortOrder
 }
 
 export type ProfileScalarRelationFilter = {
   is?: Prisma.ProfileWhereInput
   isNot?: Prisma.ProfileWhereInput
+}
+
+export type ProfileCreateNestedManyWithoutReligionInput = {
+  create?: Prisma.XOR<Prisma.ProfileCreateWithoutReligionInput, Prisma.ProfileUncheckedCreateWithoutReligionInput> | Prisma.ProfileCreateWithoutReligionInput[] | Prisma.ProfileUncheckedCreateWithoutReligionInput[]
+  connectOrCreate?: Prisma.ProfileCreateOrConnectWithoutReligionInput | Prisma.ProfileCreateOrConnectWithoutReligionInput[]
+  createMany?: Prisma.ProfileCreateManyReligionInputEnvelope
+  connect?: Prisma.ProfileWhereUniqueInput | Prisma.ProfileWhereUniqueInput[]
+}
+
+export type ProfileUncheckedCreateNestedManyWithoutReligionInput = {
+  create?: Prisma.XOR<Prisma.ProfileCreateWithoutReligionInput, Prisma.ProfileUncheckedCreateWithoutReligionInput> | Prisma.ProfileCreateWithoutReligionInput[] | Prisma.ProfileUncheckedCreateWithoutReligionInput[]
+  connectOrCreate?: Prisma.ProfileCreateOrConnectWithoutReligionInput | Prisma.ProfileCreateOrConnectWithoutReligionInput[]
+  createMany?: Prisma.ProfileCreateManyReligionInputEnvelope
+  connect?: Prisma.ProfileWhereUniqueInput | Prisma.ProfileWhereUniqueInput[]
+}
+
+export type ProfileUpdateManyWithoutReligionNestedInput = {
+  create?: Prisma.XOR<Prisma.ProfileCreateWithoutReligionInput, Prisma.ProfileUncheckedCreateWithoutReligionInput> | Prisma.ProfileCreateWithoutReligionInput[] | Prisma.ProfileUncheckedCreateWithoutReligionInput[]
+  connectOrCreate?: Prisma.ProfileCreateOrConnectWithoutReligionInput | Prisma.ProfileCreateOrConnectWithoutReligionInput[]
+  upsert?: Prisma.ProfileUpsertWithWhereUniqueWithoutReligionInput | Prisma.ProfileUpsertWithWhereUniqueWithoutReligionInput[]
+  createMany?: Prisma.ProfileCreateManyReligionInputEnvelope
+  set?: Prisma.ProfileWhereUniqueInput | Prisma.ProfileWhereUniqueInput[]
+  disconnect?: Prisma.ProfileWhereUniqueInput | Prisma.ProfileWhereUniqueInput[]
+  delete?: Prisma.ProfileWhereUniqueInput | Prisma.ProfileWhereUniqueInput[]
+  connect?: Prisma.ProfileWhereUniqueInput | Prisma.ProfileWhereUniqueInput[]
+  update?: Prisma.ProfileUpdateWithWhereUniqueWithoutReligionInput | Prisma.ProfileUpdateWithWhereUniqueWithoutReligionInput[]
+  updateMany?: Prisma.ProfileUpdateManyWithWhereWithoutReligionInput | Prisma.ProfileUpdateManyWithWhereWithoutReligionInput[]
+  deleteMany?: Prisma.ProfileScalarWhereInput | Prisma.ProfileScalarWhereInput[]
+}
+
+export type ProfileUncheckedUpdateManyWithoutReligionNestedInput = {
+  create?: Prisma.XOR<Prisma.ProfileCreateWithoutReligionInput, Prisma.ProfileUncheckedCreateWithoutReligionInput> | Prisma.ProfileCreateWithoutReligionInput[] | Prisma.ProfileUncheckedCreateWithoutReligionInput[]
+  connectOrCreate?: Prisma.ProfileCreateOrConnectWithoutReligionInput | Prisma.ProfileCreateOrConnectWithoutReligionInput[]
+  upsert?: Prisma.ProfileUpsertWithWhereUniqueWithoutReligionInput | Prisma.ProfileUpsertWithWhereUniqueWithoutReligionInput[]
+  createMany?: Prisma.ProfileCreateManyReligionInputEnvelope
+  set?: Prisma.ProfileWhereUniqueInput | Prisma.ProfileWhereUniqueInput[]
+  disconnect?: Prisma.ProfileWhereUniqueInput | Prisma.ProfileWhereUniqueInput[]
+  delete?: Prisma.ProfileWhereUniqueInput | Prisma.ProfileWhereUniqueInput[]
+  connect?: Prisma.ProfileWhereUniqueInput | Prisma.ProfileWhereUniqueInput[]
+  update?: Prisma.ProfileUpdateWithWhereUniqueWithoutReligionInput | Prisma.ProfileUpdateWithWhereUniqueWithoutReligionInput[]
+  updateMany?: Prisma.ProfileUpdateManyWithWhereWithoutReligionInput | Prisma.ProfileUpdateManyWithWhereWithoutReligionInput[]
+  deleteMany?: Prisma.ProfileScalarWhereInput | Prisma.ProfileScalarWhereInput[]
+}
+
+export type ProfileCreateNestedManyWithoutDenominationInput = {
+  create?: Prisma.XOR<Prisma.ProfileCreateWithoutDenominationInput, Prisma.ProfileUncheckedCreateWithoutDenominationInput> | Prisma.ProfileCreateWithoutDenominationInput[] | Prisma.ProfileUncheckedCreateWithoutDenominationInput[]
+  connectOrCreate?: Prisma.ProfileCreateOrConnectWithoutDenominationInput | Prisma.ProfileCreateOrConnectWithoutDenominationInput[]
+  createMany?: Prisma.ProfileCreateManyDenominationInputEnvelope
+  connect?: Prisma.ProfileWhereUniqueInput | Prisma.ProfileWhereUniqueInput[]
+}
+
+export type ProfileUncheckedCreateNestedManyWithoutDenominationInput = {
+  create?: Prisma.XOR<Prisma.ProfileCreateWithoutDenominationInput, Prisma.ProfileUncheckedCreateWithoutDenominationInput> | Prisma.ProfileCreateWithoutDenominationInput[] | Prisma.ProfileUncheckedCreateWithoutDenominationInput[]
+  connectOrCreate?: Prisma.ProfileCreateOrConnectWithoutDenominationInput | Prisma.ProfileCreateOrConnectWithoutDenominationInput[]
+  createMany?: Prisma.ProfileCreateManyDenominationInputEnvelope
+  connect?: Prisma.ProfileWhereUniqueInput | Prisma.ProfileWhereUniqueInput[]
+}
+
+export type ProfileUpdateManyWithoutDenominationNestedInput = {
+  create?: Prisma.XOR<Prisma.ProfileCreateWithoutDenominationInput, Prisma.ProfileUncheckedCreateWithoutDenominationInput> | Prisma.ProfileCreateWithoutDenominationInput[] | Prisma.ProfileUncheckedCreateWithoutDenominationInput[]
+  connectOrCreate?: Prisma.ProfileCreateOrConnectWithoutDenominationInput | Prisma.ProfileCreateOrConnectWithoutDenominationInput[]
+  upsert?: Prisma.ProfileUpsertWithWhereUniqueWithoutDenominationInput | Prisma.ProfileUpsertWithWhereUniqueWithoutDenominationInput[]
+  createMany?: Prisma.ProfileCreateManyDenominationInputEnvelope
+  set?: Prisma.ProfileWhereUniqueInput | Prisma.ProfileWhereUniqueInput[]
+  disconnect?: Prisma.ProfileWhereUniqueInput | Prisma.ProfileWhereUniqueInput[]
+  delete?: Prisma.ProfileWhereUniqueInput | Prisma.ProfileWhereUniqueInput[]
+  connect?: Prisma.ProfileWhereUniqueInput | Prisma.ProfileWhereUniqueInput[]
+  update?: Prisma.ProfileUpdateWithWhereUniqueWithoutDenominationInput | Prisma.ProfileUpdateWithWhereUniqueWithoutDenominationInput[]
+  updateMany?: Prisma.ProfileUpdateManyWithWhereWithoutDenominationInput | Prisma.ProfileUpdateManyWithWhereWithoutDenominationInput[]
+  deleteMany?: Prisma.ProfileScalarWhereInput | Prisma.ProfileScalarWhereInput[]
+}
+
+export type ProfileUncheckedUpdateManyWithoutDenominationNestedInput = {
+  create?: Prisma.XOR<Prisma.ProfileCreateWithoutDenominationInput, Prisma.ProfileUncheckedCreateWithoutDenominationInput> | Prisma.ProfileCreateWithoutDenominationInput[] | Prisma.ProfileUncheckedCreateWithoutDenominationInput[]
+  connectOrCreate?: Prisma.ProfileCreateOrConnectWithoutDenominationInput | Prisma.ProfileCreateOrConnectWithoutDenominationInput[]
+  upsert?: Prisma.ProfileUpsertWithWhereUniqueWithoutDenominationInput | Prisma.ProfileUpsertWithWhereUniqueWithoutDenominationInput[]
+  createMany?: Prisma.ProfileCreateManyDenominationInputEnvelope
+  set?: Prisma.ProfileWhereUniqueInput | Prisma.ProfileWhereUniqueInput[]
+  disconnect?: Prisma.ProfileWhereUniqueInput | Prisma.ProfileWhereUniqueInput[]
+  delete?: Prisma.ProfileWhereUniqueInput | Prisma.ProfileWhereUniqueInput[]
+  connect?: Prisma.ProfileWhereUniqueInput | Prisma.ProfileWhereUniqueInput[]
+  update?: Prisma.ProfileUpdateWithWhereUniqueWithoutDenominationInput | Prisma.ProfileUpdateWithWhereUniqueWithoutDenominationInput[]
+  updateMany?: Prisma.ProfileUpdateManyWithWhereWithoutDenominationInput | Prisma.ProfileUpdateManyWithWhereWithoutDenominationInput[]
+  deleteMany?: Prisma.ProfileScalarWhereInput | Prisma.ProfileScalarWhereInput[]
+}
+
+export type ProfileCreateNestedManyWithoutMotherTongueInput = {
+  create?: Prisma.XOR<Prisma.ProfileCreateWithoutMotherTongueInput, Prisma.ProfileUncheckedCreateWithoutMotherTongueInput> | Prisma.ProfileCreateWithoutMotherTongueInput[] | Prisma.ProfileUncheckedCreateWithoutMotherTongueInput[]
+  connectOrCreate?: Prisma.ProfileCreateOrConnectWithoutMotherTongueInput | Prisma.ProfileCreateOrConnectWithoutMotherTongueInput[]
+  createMany?: Prisma.ProfileCreateManyMotherTongueInputEnvelope
+  connect?: Prisma.ProfileWhereUniqueInput | Prisma.ProfileWhereUniqueInput[]
+}
+
+export type ProfileUncheckedCreateNestedManyWithoutMotherTongueInput = {
+  create?: Prisma.XOR<Prisma.ProfileCreateWithoutMotherTongueInput, Prisma.ProfileUncheckedCreateWithoutMotherTongueInput> | Prisma.ProfileCreateWithoutMotherTongueInput[] | Prisma.ProfileUncheckedCreateWithoutMotherTongueInput[]
+  connectOrCreate?: Prisma.ProfileCreateOrConnectWithoutMotherTongueInput | Prisma.ProfileCreateOrConnectWithoutMotherTongueInput[]
+  createMany?: Prisma.ProfileCreateManyMotherTongueInputEnvelope
+  connect?: Prisma.ProfileWhereUniqueInput | Prisma.ProfileWhereUniqueInput[]
+}
+
+export type ProfileUpdateManyWithoutMotherTongueNestedInput = {
+  create?: Prisma.XOR<Prisma.ProfileCreateWithoutMotherTongueInput, Prisma.ProfileUncheckedCreateWithoutMotherTongueInput> | Prisma.ProfileCreateWithoutMotherTongueInput[] | Prisma.ProfileUncheckedCreateWithoutMotherTongueInput[]
+  connectOrCreate?: Prisma.ProfileCreateOrConnectWithoutMotherTongueInput | Prisma.ProfileCreateOrConnectWithoutMotherTongueInput[]
+  upsert?: Prisma.ProfileUpsertWithWhereUniqueWithoutMotherTongueInput | Prisma.ProfileUpsertWithWhereUniqueWithoutMotherTongueInput[]
+  createMany?: Prisma.ProfileCreateManyMotherTongueInputEnvelope
+  set?: Prisma.ProfileWhereUniqueInput | Prisma.ProfileWhereUniqueInput[]
+  disconnect?: Prisma.ProfileWhereUniqueInput | Prisma.ProfileWhereUniqueInput[]
+  delete?: Prisma.ProfileWhereUniqueInput | Prisma.ProfileWhereUniqueInput[]
+  connect?: Prisma.ProfileWhereUniqueInput | Prisma.ProfileWhereUniqueInput[]
+  update?: Prisma.ProfileUpdateWithWhereUniqueWithoutMotherTongueInput | Prisma.ProfileUpdateWithWhereUniqueWithoutMotherTongueInput[]
+  updateMany?: Prisma.ProfileUpdateManyWithWhereWithoutMotherTongueInput | Prisma.ProfileUpdateManyWithWhereWithoutMotherTongueInput[]
+  deleteMany?: Prisma.ProfileScalarWhereInput | Prisma.ProfileScalarWhereInput[]
+}
+
+export type ProfileUncheckedUpdateManyWithoutMotherTongueNestedInput = {
+  create?: Prisma.XOR<Prisma.ProfileCreateWithoutMotherTongueInput, Prisma.ProfileUncheckedCreateWithoutMotherTongueInput> | Prisma.ProfileCreateWithoutMotherTongueInput[] | Prisma.ProfileUncheckedCreateWithoutMotherTongueInput[]
+  connectOrCreate?: Prisma.ProfileCreateOrConnectWithoutMotherTongueInput | Prisma.ProfileCreateOrConnectWithoutMotherTongueInput[]
+  upsert?: Prisma.ProfileUpsertWithWhereUniqueWithoutMotherTongueInput | Prisma.ProfileUpsertWithWhereUniqueWithoutMotherTongueInput[]
+  createMany?: Prisma.ProfileCreateManyMotherTongueInputEnvelope
+  set?: Prisma.ProfileWhereUniqueInput | Prisma.ProfileWhereUniqueInput[]
+  disconnect?: Prisma.ProfileWhereUniqueInput | Prisma.ProfileWhereUniqueInput[]
+  delete?: Prisma.ProfileWhereUniqueInput | Prisma.ProfileWhereUniqueInput[]
+  connect?: Prisma.ProfileWhereUniqueInput | Prisma.ProfileWhereUniqueInput[]
+  update?: Prisma.ProfileUpdateWithWhereUniqueWithoutMotherTongueInput | Prisma.ProfileUpdateWithWhereUniqueWithoutMotherTongueInput[]
+  updateMany?: Prisma.ProfileUpdateManyWithWhereWithoutMotherTongueInput | Prisma.ProfileUpdateManyWithWhereWithoutMotherTongueInput[]
+  deleteMany?: Prisma.ProfileScalarWhereInput | Prisma.ProfileScalarWhereInput[]
+}
+
+export type ProfileCreateNestedManyWithoutCasteInput = {
+  create?: Prisma.XOR<Prisma.ProfileCreateWithoutCasteInput, Prisma.ProfileUncheckedCreateWithoutCasteInput> | Prisma.ProfileCreateWithoutCasteInput[] | Prisma.ProfileUncheckedCreateWithoutCasteInput[]
+  connectOrCreate?: Prisma.ProfileCreateOrConnectWithoutCasteInput | Prisma.ProfileCreateOrConnectWithoutCasteInput[]
+  createMany?: Prisma.ProfileCreateManyCasteInputEnvelope
+  connect?: Prisma.ProfileWhereUniqueInput | Prisma.ProfileWhereUniqueInput[]
+}
+
+export type ProfileUncheckedCreateNestedManyWithoutCasteInput = {
+  create?: Prisma.XOR<Prisma.ProfileCreateWithoutCasteInput, Prisma.ProfileUncheckedCreateWithoutCasteInput> | Prisma.ProfileCreateWithoutCasteInput[] | Prisma.ProfileUncheckedCreateWithoutCasteInput[]
+  connectOrCreate?: Prisma.ProfileCreateOrConnectWithoutCasteInput | Prisma.ProfileCreateOrConnectWithoutCasteInput[]
+  createMany?: Prisma.ProfileCreateManyCasteInputEnvelope
+  connect?: Prisma.ProfileWhereUniqueInput | Prisma.ProfileWhereUniqueInput[]
+}
+
+export type ProfileUpdateManyWithoutCasteNestedInput = {
+  create?: Prisma.XOR<Prisma.ProfileCreateWithoutCasteInput, Prisma.ProfileUncheckedCreateWithoutCasteInput> | Prisma.ProfileCreateWithoutCasteInput[] | Prisma.ProfileUncheckedCreateWithoutCasteInput[]
+  connectOrCreate?: Prisma.ProfileCreateOrConnectWithoutCasteInput | Prisma.ProfileCreateOrConnectWithoutCasteInput[]
+  upsert?: Prisma.ProfileUpsertWithWhereUniqueWithoutCasteInput | Prisma.ProfileUpsertWithWhereUniqueWithoutCasteInput[]
+  createMany?: Prisma.ProfileCreateManyCasteInputEnvelope
+  set?: Prisma.ProfileWhereUniqueInput | Prisma.ProfileWhereUniqueInput[]
+  disconnect?: Prisma.ProfileWhereUniqueInput | Prisma.ProfileWhereUniqueInput[]
+  delete?: Prisma.ProfileWhereUniqueInput | Prisma.ProfileWhereUniqueInput[]
+  connect?: Prisma.ProfileWhereUniqueInput | Prisma.ProfileWhereUniqueInput[]
+  update?: Prisma.ProfileUpdateWithWhereUniqueWithoutCasteInput | Prisma.ProfileUpdateWithWhereUniqueWithoutCasteInput[]
+  updateMany?: Prisma.ProfileUpdateManyWithWhereWithoutCasteInput | Prisma.ProfileUpdateManyWithWhereWithoutCasteInput[]
+  deleteMany?: Prisma.ProfileScalarWhereInput | Prisma.ProfileScalarWhereInput[]
+}
+
+export type ProfileUncheckedUpdateManyWithoutCasteNestedInput = {
+  create?: Prisma.XOR<Prisma.ProfileCreateWithoutCasteInput, Prisma.ProfileUncheckedCreateWithoutCasteInput> | Prisma.ProfileCreateWithoutCasteInput[] | Prisma.ProfileUncheckedCreateWithoutCasteInput[]
+  connectOrCreate?: Prisma.ProfileCreateOrConnectWithoutCasteInput | Prisma.ProfileCreateOrConnectWithoutCasteInput[]
+  upsert?: Prisma.ProfileUpsertWithWhereUniqueWithoutCasteInput | Prisma.ProfileUpsertWithWhereUniqueWithoutCasteInput[]
+  createMany?: Prisma.ProfileCreateManyCasteInputEnvelope
+  set?: Prisma.ProfileWhereUniqueInput | Prisma.ProfileWhereUniqueInput[]
+  disconnect?: Prisma.ProfileWhereUniqueInput | Prisma.ProfileWhereUniqueInput[]
+  delete?: Prisma.ProfileWhereUniqueInput | Prisma.ProfileWhereUniqueInput[]
+  connect?: Prisma.ProfileWhereUniqueInput | Prisma.ProfileWhereUniqueInput[]
+  update?: Prisma.ProfileUpdateWithWhereUniqueWithoutCasteInput | Prisma.ProfileUpdateWithWhereUniqueWithoutCasteInput[]
+  updateMany?: Prisma.ProfileUpdateManyWithWhereWithoutCasteInput | Prisma.ProfileUpdateManyWithWhereWithoutCasteInput[]
+  deleteMany?: Prisma.ProfileScalarWhereInput | Prisma.ProfileScalarWhereInput[]
+}
+
+export type ProfileCreateNestedManyWithoutCountryInput = {
+  create?: Prisma.XOR<Prisma.ProfileCreateWithoutCountryInput, Prisma.ProfileUncheckedCreateWithoutCountryInput> | Prisma.ProfileCreateWithoutCountryInput[] | Prisma.ProfileUncheckedCreateWithoutCountryInput[]
+  connectOrCreate?: Prisma.ProfileCreateOrConnectWithoutCountryInput | Prisma.ProfileCreateOrConnectWithoutCountryInput[]
+  createMany?: Prisma.ProfileCreateManyCountryInputEnvelope
+  connect?: Prisma.ProfileWhereUniqueInput | Prisma.ProfileWhereUniqueInput[]
+}
+
+export type ProfileUncheckedCreateNestedManyWithoutCountryInput = {
+  create?: Prisma.XOR<Prisma.ProfileCreateWithoutCountryInput, Prisma.ProfileUncheckedCreateWithoutCountryInput> | Prisma.ProfileCreateWithoutCountryInput[] | Prisma.ProfileUncheckedCreateWithoutCountryInput[]
+  connectOrCreate?: Prisma.ProfileCreateOrConnectWithoutCountryInput | Prisma.ProfileCreateOrConnectWithoutCountryInput[]
+  createMany?: Prisma.ProfileCreateManyCountryInputEnvelope
+  connect?: Prisma.ProfileWhereUniqueInput | Prisma.ProfileWhereUniqueInput[]
+}
+
+export type ProfileUpdateManyWithoutCountryNestedInput = {
+  create?: Prisma.XOR<Prisma.ProfileCreateWithoutCountryInput, Prisma.ProfileUncheckedCreateWithoutCountryInput> | Prisma.ProfileCreateWithoutCountryInput[] | Prisma.ProfileUncheckedCreateWithoutCountryInput[]
+  connectOrCreate?: Prisma.ProfileCreateOrConnectWithoutCountryInput | Prisma.ProfileCreateOrConnectWithoutCountryInput[]
+  upsert?: Prisma.ProfileUpsertWithWhereUniqueWithoutCountryInput | Prisma.ProfileUpsertWithWhereUniqueWithoutCountryInput[]
+  createMany?: Prisma.ProfileCreateManyCountryInputEnvelope
+  set?: Prisma.ProfileWhereUniqueInput | Prisma.ProfileWhereUniqueInput[]
+  disconnect?: Prisma.ProfileWhereUniqueInput | Prisma.ProfileWhereUniqueInput[]
+  delete?: Prisma.ProfileWhereUniqueInput | Prisma.ProfileWhereUniqueInput[]
+  connect?: Prisma.ProfileWhereUniqueInput | Prisma.ProfileWhereUniqueInput[]
+  update?: Prisma.ProfileUpdateWithWhereUniqueWithoutCountryInput | Prisma.ProfileUpdateWithWhereUniqueWithoutCountryInput[]
+  updateMany?: Prisma.ProfileUpdateManyWithWhereWithoutCountryInput | Prisma.ProfileUpdateManyWithWhereWithoutCountryInput[]
+  deleteMany?: Prisma.ProfileScalarWhereInput | Prisma.ProfileScalarWhereInput[]
+}
+
+export type ProfileUncheckedUpdateManyWithoutCountryNestedInput = {
+  create?: Prisma.XOR<Prisma.ProfileCreateWithoutCountryInput, Prisma.ProfileUncheckedCreateWithoutCountryInput> | Prisma.ProfileCreateWithoutCountryInput[] | Prisma.ProfileUncheckedCreateWithoutCountryInput[]
+  connectOrCreate?: Prisma.ProfileCreateOrConnectWithoutCountryInput | Prisma.ProfileCreateOrConnectWithoutCountryInput[]
+  upsert?: Prisma.ProfileUpsertWithWhereUniqueWithoutCountryInput | Prisma.ProfileUpsertWithWhereUniqueWithoutCountryInput[]
+  createMany?: Prisma.ProfileCreateManyCountryInputEnvelope
+  set?: Prisma.ProfileWhereUniqueInput | Prisma.ProfileWhereUniqueInput[]
+  disconnect?: Prisma.ProfileWhereUniqueInput | Prisma.ProfileWhereUniqueInput[]
+  delete?: Prisma.ProfileWhereUniqueInput | Prisma.ProfileWhereUniqueInput[]
+  connect?: Prisma.ProfileWhereUniqueInput | Prisma.ProfileWhereUniqueInput[]
+  update?: Prisma.ProfileUpdateWithWhereUniqueWithoutCountryInput | Prisma.ProfileUpdateWithWhereUniqueWithoutCountryInput[]
+  updateMany?: Prisma.ProfileUpdateManyWithWhereWithoutCountryInput | Prisma.ProfileUpdateManyWithWhereWithoutCountryInput[]
+  deleteMany?: Prisma.ProfileScalarWhereInput | Prisma.ProfileScalarWhereInput[]
+}
+
+export type ProfileCreateNestedManyWithoutStateInput = {
+  create?: Prisma.XOR<Prisma.ProfileCreateWithoutStateInput, Prisma.ProfileUncheckedCreateWithoutStateInput> | Prisma.ProfileCreateWithoutStateInput[] | Prisma.ProfileUncheckedCreateWithoutStateInput[]
+  connectOrCreate?: Prisma.ProfileCreateOrConnectWithoutStateInput | Prisma.ProfileCreateOrConnectWithoutStateInput[]
+  createMany?: Prisma.ProfileCreateManyStateInputEnvelope
+  connect?: Prisma.ProfileWhereUniqueInput | Prisma.ProfileWhereUniqueInput[]
+}
+
+export type ProfileUncheckedCreateNestedManyWithoutStateInput = {
+  create?: Prisma.XOR<Prisma.ProfileCreateWithoutStateInput, Prisma.ProfileUncheckedCreateWithoutStateInput> | Prisma.ProfileCreateWithoutStateInput[] | Prisma.ProfileUncheckedCreateWithoutStateInput[]
+  connectOrCreate?: Prisma.ProfileCreateOrConnectWithoutStateInput | Prisma.ProfileCreateOrConnectWithoutStateInput[]
+  createMany?: Prisma.ProfileCreateManyStateInputEnvelope
+  connect?: Prisma.ProfileWhereUniqueInput | Prisma.ProfileWhereUniqueInput[]
+}
+
+export type ProfileUpdateManyWithoutStateNestedInput = {
+  create?: Prisma.XOR<Prisma.ProfileCreateWithoutStateInput, Prisma.ProfileUncheckedCreateWithoutStateInput> | Prisma.ProfileCreateWithoutStateInput[] | Prisma.ProfileUncheckedCreateWithoutStateInput[]
+  connectOrCreate?: Prisma.ProfileCreateOrConnectWithoutStateInput | Prisma.ProfileCreateOrConnectWithoutStateInput[]
+  upsert?: Prisma.ProfileUpsertWithWhereUniqueWithoutStateInput | Prisma.ProfileUpsertWithWhereUniqueWithoutStateInput[]
+  createMany?: Prisma.ProfileCreateManyStateInputEnvelope
+  set?: Prisma.ProfileWhereUniqueInput | Prisma.ProfileWhereUniqueInput[]
+  disconnect?: Prisma.ProfileWhereUniqueInput | Prisma.ProfileWhereUniqueInput[]
+  delete?: Prisma.ProfileWhereUniqueInput | Prisma.ProfileWhereUniqueInput[]
+  connect?: Prisma.ProfileWhereUniqueInput | Prisma.ProfileWhereUniqueInput[]
+  update?: Prisma.ProfileUpdateWithWhereUniqueWithoutStateInput | Prisma.ProfileUpdateWithWhereUniqueWithoutStateInput[]
+  updateMany?: Prisma.ProfileUpdateManyWithWhereWithoutStateInput | Prisma.ProfileUpdateManyWithWhereWithoutStateInput[]
+  deleteMany?: Prisma.ProfileScalarWhereInput | Prisma.ProfileScalarWhereInput[]
+}
+
+export type ProfileUncheckedUpdateManyWithoutStateNestedInput = {
+  create?: Prisma.XOR<Prisma.ProfileCreateWithoutStateInput, Prisma.ProfileUncheckedCreateWithoutStateInput> | Prisma.ProfileCreateWithoutStateInput[] | Prisma.ProfileUncheckedCreateWithoutStateInput[]
+  connectOrCreate?: Prisma.ProfileCreateOrConnectWithoutStateInput | Prisma.ProfileCreateOrConnectWithoutStateInput[]
+  upsert?: Prisma.ProfileUpsertWithWhereUniqueWithoutStateInput | Prisma.ProfileUpsertWithWhereUniqueWithoutStateInput[]
+  createMany?: Prisma.ProfileCreateManyStateInputEnvelope
+  set?: Prisma.ProfileWhereUniqueInput | Prisma.ProfileWhereUniqueInput[]
+  disconnect?: Prisma.ProfileWhereUniqueInput | Prisma.ProfileWhereUniqueInput[]
+  delete?: Prisma.ProfileWhereUniqueInput | Prisma.ProfileWhereUniqueInput[]
+  connect?: Prisma.ProfileWhereUniqueInput | Prisma.ProfileWhereUniqueInput[]
+  update?: Prisma.ProfileUpdateWithWhereUniqueWithoutStateInput | Prisma.ProfileUpdateWithWhereUniqueWithoutStateInput[]
+  updateMany?: Prisma.ProfileUpdateManyWithWhereWithoutStateInput | Prisma.ProfileUpdateManyWithWhereWithoutStateInput[]
+  deleteMany?: Prisma.ProfileScalarWhereInput | Prisma.ProfileScalarWhereInput[]
+}
+
+export type ProfileCreateNestedManyWithoutCityInput = {
+  create?: Prisma.XOR<Prisma.ProfileCreateWithoutCityInput, Prisma.ProfileUncheckedCreateWithoutCityInput> | Prisma.ProfileCreateWithoutCityInput[] | Prisma.ProfileUncheckedCreateWithoutCityInput[]
+  connectOrCreate?: Prisma.ProfileCreateOrConnectWithoutCityInput | Prisma.ProfileCreateOrConnectWithoutCityInput[]
+  createMany?: Prisma.ProfileCreateManyCityInputEnvelope
+  connect?: Prisma.ProfileWhereUniqueInput | Prisma.ProfileWhereUniqueInput[]
+}
+
+export type ProfileUncheckedCreateNestedManyWithoutCityInput = {
+  create?: Prisma.XOR<Prisma.ProfileCreateWithoutCityInput, Prisma.ProfileUncheckedCreateWithoutCityInput> | Prisma.ProfileCreateWithoutCityInput[] | Prisma.ProfileUncheckedCreateWithoutCityInput[]
+  connectOrCreate?: Prisma.ProfileCreateOrConnectWithoutCityInput | Prisma.ProfileCreateOrConnectWithoutCityInput[]
+  createMany?: Prisma.ProfileCreateManyCityInputEnvelope
+  connect?: Prisma.ProfileWhereUniqueInput | Prisma.ProfileWhereUniqueInput[]
+}
+
+export type ProfileUpdateManyWithoutCityNestedInput = {
+  create?: Prisma.XOR<Prisma.ProfileCreateWithoutCityInput, Prisma.ProfileUncheckedCreateWithoutCityInput> | Prisma.ProfileCreateWithoutCityInput[] | Prisma.ProfileUncheckedCreateWithoutCityInput[]
+  connectOrCreate?: Prisma.ProfileCreateOrConnectWithoutCityInput | Prisma.ProfileCreateOrConnectWithoutCityInput[]
+  upsert?: Prisma.ProfileUpsertWithWhereUniqueWithoutCityInput | Prisma.ProfileUpsertWithWhereUniqueWithoutCityInput[]
+  createMany?: Prisma.ProfileCreateManyCityInputEnvelope
+  set?: Prisma.ProfileWhereUniqueInput | Prisma.ProfileWhereUniqueInput[]
+  disconnect?: Prisma.ProfileWhereUniqueInput | Prisma.ProfileWhereUniqueInput[]
+  delete?: Prisma.ProfileWhereUniqueInput | Prisma.ProfileWhereUniqueInput[]
+  connect?: Prisma.ProfileWhereUniqueInput | Prisma.ProfileWhereUniqueInput[]
+  update?: Prisma.ProfileUpdateWithWhereUniqueWithoutCityInput | Prisma.ProfileUpdateWithWhereUniqueWithoutCityInput[]
+  updateMany?: Prisma.ProfileUpdateManyWithWhereWithoutCityInput | Prisma.ProfileUpdateManyWithWhereWithoutCityInput[]
+  deleteMany?: Prisma.ProfileScalarWhereInput | Prisma.ProfileScalarWhereInput[]
+}
+
+export type ProfileUncheckedUpdateManyWithoutCityNestedInput = {
+  create?: Prisma.XOR<Prisma.ProfileCreateWithoutCityInput, Prisma.ProfileUncheckedCreateWithoutCityInput> | Prisma.ProfileCreateWithoutCityInput[] | Prisma.ProfileUncheckedCreateWithoutCityInput[]
+  connectOrCreate?: Prisma.ProfileCreateOrConnectWithoutCityInput | Prisma.ProfileCreateOrConnectWithoutCityInput[]
+  upsert?: Prisma.ProfileUpsertWithWhereUniqueWithoutCityInput | Prisma.ProfileUpsertWithWhereUniqueWithoutCityInput[]
+  createMany?: Prisma.ProfileCreateManyCityInputEnvelope
+  set?: Prisma.ProfileWhereUniqueInput | Prisma.ProfileWhereUniqueInput[]
+  disconnect?: Prisma.ProfileWhereUniqueInput | Prisma.ProfileWhereUniqueInput[]
+  delete?: Prisma.ProfileWhereUniqueInput | Prisma.ProfileWhereUniqueInput[]
+  connect?: Prisma.ProfileWhereUniqueInput | Prisma.ProfileWhereUniqueInput[]
+  update?: Prisma.ProfileUpdateWithWhereUniqueWithoutCityInput | Prisma.ProfileUpdateWithWhereUniqueWithoutCityInput[]
+  updateMany?: Prisma.ProfileUpdateManyWithWhereWithoutCityInput | Prisma.ProfileUpdateManyWithWhereWithoutCityInput[]
+  deleteMany?: Prisma.ProfileScalarWhereInput | Prisma.ProfileScalarWhereInput[]
+}
+
+export type ProfileCreateNestedManyWithoutNakshatraInput = {
+  create?: Prisma.XOR<Prisma.ProfileCreateWithoutNakshatraInput, Prisma.ProfileUncheckedCreateWithoutNakshatraInput> | Prisma.ProfileCreateWithoutNakshatraInput[] | Prisma.ProfileUncheckedCreateWithoutNakshatraInput[]
+  connectOrCreate?: Prisma.ProfileCreateOrConnectWithoutNakshatraInput | Prisma.ProfileCreateOrConnectWithoutNakshatraInput[]
+  createMany?: Prisma.ProfileCreateManyNakshatraInputEnvelope
+  connect?: Prisma.ProfileWhereUniqueInput | Prisma.ProfileWhereUniqueInput[]
+}
+
+export type ProfileUncheckedCreateNestedManyWithoutNakshatraInput = {
+  create?: Prisma.XOR<Prisma.ProfileCreateWithoutNakshatraInput, Prisma.ProfileUncheckedCreateWithoutNakshatraInput> | Prisma.ProfileCreateWithoutNakshatraInput[] | Prisma.ProfileUncheckedCreateWithoutNakshatraInput[]
+  connectOrCreate?: Prisma.ProfileCreateOrConnectWithoutNakshatraInput | Prisma.ProfileCreateOrConnectWithoutNakshatraInput[]
+  createMany?: Prisma.ProfileCreateManyNakshatraInputEnvelope
+  connect?: Prisma.ProfileWhereUniqueInput | Prisma.ProfileWhereUniqueInput[]
+}
+
+export type ProfileUpdateManyWithoutNakshatraNestedInput = {
+  create?: Prisma.XOR<Prisma.ProfileCreateWithoutNakshatraInput, Prisma.ProfileUncheckedCreateWithoutNakshatraInput> | Prisma.ProfileCreateWithoutNakshatraInput[] | Prisma.ProfileUncheckedCreateWithoutNakshatraInput[]
+  connectOrCreate?: Prisma.ProfileCreateOrConnectWithoutNakshatraInput | Prisma.ProfileCreateOrConnectWithoutNakshatraInput[]
+  upsert?: Prisma.ProfileUpsertWithWhereUniqueWithoutNakshatraInput | Prisma.ProfileUpsertWithWhereUniqueWithoutNakshatraInput[]
+  createMany?: Prisma.ProfileCreateManyNakshatraInputEnvelope
+  set?: Prisma.ProfileWhereUniqueInput | Prisma.ProfileWhereUniqueInput[]
+  disconnect?: Prisma.ProfileWhereUniqueInput | Prisma.ProfileWhereUniqueInput[]
+  delete?: Prisma.ProfileWhereUniqueInput | Prisma.ProfileWhereUniqueInput[]
+  connect?: Prisma.ProfileWhereUniqueInput | Prisma.ProfileWhereUniqueInput[]
+  update?: Prisma.ProfileUpdateWithWhereUniqueWithoutNakshatraInput | Prisma.ProfileUpdateWithWhereUniqueWithoutNakshatraInput[]
+  updateMany?: Prisma.ProfileUpdateManyWithWhereWithoutNakshatraInput | Prisma.ProfileUpdateManyWithWhereWithoutNakshatraInput[]
+  deleteMany?: Prisma.ProfileScalarWhereInput | Prisma.ProfileScalarWhereInput[]
+}
+
+export type ProfileUncheckedUpdateManyWithoutNakshatraNestedInput = {
+  create?: Prisma.XOR<Prisma.ProfileCreateWithoutNakshatraInput, Prisma.ProfileUncheckedCreateWithoutNakshatraInput> | Prisma.ProfileCreateWithoutNakshatraInput[] | Prisma.ProfileUncheckedCreateWithoutNakshatraInput[]
+  connectOrCreate?: Prisma.ProfileCreateOrConnectWithoutNakshatraInput | Prisma.ProfileCreateOrConnectWithoutNakshatraInput[]
+  upsert?: Prisma.ProfileUpsertWithWhereUniqueWithoutNakshatraInput | Prisma.ProfileUpsertWithWhereUniqueWithoutNakshatraInput[]
+  createMany?: Prisma.ProfileCreateManyNakshatraInputEnvelope
+  set?: Prisma.ProfileWhereUniqueInput | Prisma.ProfileWhereUniqueInput[]
+  disconnect?: Prisma.ProfileWhereUniqueInput | Prisma.ProfileWhereUniqueInput[]
+  delete?: Prisma.ProfileWhereUniqueInput | Prisma.ProfileWhereUniqueInput[]
+  connect?: Prisma.ProfileWhereUniqueInput | Prisma.ProfileWhereUniqueInput[]
+  update?: Prisma.ProfileUpdateWithWhereUniqueWithoutNakshatraInput | Prisma.ProfileUpdateWithWhereUniqueWithoutNakshatraInput[]
+  updateMany?: Prisma.ProfileUpdateManyWithWhereWithoutNakshatraInput | Prisma.ProfileUpdateManyWithWhereWithoutNakshatraInput[]
+  deleteMany?: Prisma.ProfileScalarWhereInput | Prisma.ProfileScalarWhereInput[]
+}
+
+export type ProfileCreateNestedManyWithoutRasiInput = {
+  create?: Prisma.XOR<Prisma.ProfileCreateWithoutRasiInput, Prisma.ProfileUncheckedCreateWithoutRasiInput> | Prisma.ProfileCreateWithoutRasiInput[] | Prisma.ProfileUncheckedCreateWithoutRasiInput[]
+  connectOrCreate?: Prisma.ProfileCreateOrConnectWithoutRasiInput | Prisma.ProfileCreateOrConnectWithoutRasiInput[]
+  createMany?: Prisma.ProfileCreateManyRasiInputEnvelope
+  connect?: Prisma.ProfileWhereUniqueInput | Prisma.ProfileWhereUniqueInput[]
+}
+
+export type ProfileUncheckedCreateNestedManyWithoutRasiInput = {
+  create?: Prisma.XOR<Prisma.ProfileCreateWithoutRasiInput, Prisma.ProfileUncheckedCreateWithoutRasiInput> | Prisma.ProfileCreateWithoutRasiInput[] | Prisma.ProfileUncheckedCreateWithoutRasiInput[]
+  connectOrCreate?: Prisma.ProfileCreateOrConnectWithoutRasiInput | Prisma.ProfileCreateOrConnectWithoutRasiInput[]
+  createMany?: Prisma.ProfileCreateManyRasiInputEnvelope
+  connect?: Prisma.ProfileWhereUniqueInput | Prisma.ProfileWhereUniqueInput[]
+}
+
+export type ProfileUpdateManyWithoutRasiNestedInput = {
+  create?: Prisma.XOR<Prisma.ProfileCreateWithoutRasiInput, Prisma.ProfileUncheckedCreateWithoutRasiInput> | Prisma.ProfileCreateWithoutRasiInput[] | Prisma.ProfileUncheckedCreateWithoutRasiInput[]
+  connectOrCreate?: Prisma.ProfileCreateOrConnectWithoutRasiInput | Prisma.ProfileCreateOrConnectWithoutRasiInput[]
+  upsert?: Prisma.ProfileUpsertWithWhereUniqueWithoutRasiInput | Prisma.ProfileUpsertWithWhereUniqueWithoutRasiInput[]
+  createMany?: Prisma.ProfileCreateManyRasiInputEnvelope
+  set?: Prisma.ProfileWhereUniqueInput | Prisma.ProfileWhereUniqueInput[]
+  disconnect?: Prisma.ProfileWhereUniqueInput | Prisma.ProfileWhereUniqueInput[]
+  delete?: Prisma.ProfileWhereUniqueInput | Prisma.ProfileWhereUniqueInput[]
+  connect?: Prisma.ProfileWhereUniqueInput | Prisma.ProfileWhereUniqueInput[]
+  update?: Prisma.ProfileUpdateWithWhereUniqueWithoutRasiInput | Prisma.ProfileUpdateWithWhereUniqueWithoutRasiInput[]
+  updateMany?: Prisma.ProfileUpdateManyWithWhereWithoutRasiInput | Prisma.ProfileUpdateManyWithWhereWithoutRasiInput[]
+  deleteMany?: Prisma.ProfileScalarWhereInput | Prisma.ProfileScalarWhereInput[]
+}
+
+export type ProfileUncheckedUpdateManyWithoutRasiNestedInput = {
+  create?: Prisma.XOR<Prisma.ProfileCreateWithoutRasiInput, Prisma.ProfileUncheckedCreateWithoutRasiInput> | Prisma.ProfileCreateWithoutRasiInput[] | Prisma.ProfileUncheckedCreateWithoutRasiInput[]
+  connectOrCreate?: Prisma.ProfileCreateOrConnectWithoutRasiInput | Prisma.ProfileCreateOrConnectWithoutRasiInput[]
+  upsert?: Prisma.ProfileUpsertWithWhereUniqueWithoutRasiInput | Prisma.ProfileUpsertWithWhereUniqueWithoutRasiInput[]
+  createMany?: Prisma.ProfileCreateManyRasiInputEnvelope
+  set?: Prisma.ProfileWhereUniqueInput | Prisma.ProfileWhereUniqueInput[]
+  disconnect?: Prisma.ProfileWhereUniqueInput | Prisma.ProfileWhereUniqueInput[]
+  delete?: Prisma.ProfileWhereUniqueInput | Prisma.ProfileWhereUniqueInput[]
+  connect?: Prisma.ProfileWhereUniqueInput | Prisma.ProfileWhereUniqueInput[]
+  update?: Prisma.ProfileUpdateWithWhereUniqueWithoutRasiInput | Prisma.ProfileUpdateWithWhereUniqueWithoutRasiInput[]
+  updateMany?: Prisma.ProfileUpdateManyWithWhereWithoutRasiInput | Prisma.ProfileUpdateManyWithWhereWithoutRasiInput[]
+  deleteMany?: Prisma.ProfileScalarWhereInput | Prisma.ProfileScalarWhereInput[]
 }
 
 export type ProfileCreateNestedOneWithoutUserInput = {
@@ -714,6 +2613,26 @@ export type ProfileCreatephotosInput = {
   set: string[]
 }
 
+export type NullableEnumProfileCreatedForFieldUpdateOperationsInput = {
+  set?: $Enums.ProfileCreatedFor | null
+}
+
+export type NullableStringFieldUpdateOperationsInput = {
+  set?: string | null
+}
+
+export type NullableEnumGenderFieldUpdateOperationsInput = {
+  set?: $Enums.Gender | null
+}
+
+export type NullableDateTimeFieldUpdateOperationsInput = {
+  set?: Date | string | null
+}
+
+export type NullableEnumMaritalStatusFieldUpdateOperationsInput = {
+  set?: $Enums.MaritalStatus | null
+}
+
 export type NullableIntFieldUpdateOperationsInput = {
   set?: number | null
   increment?: number
@@ -722,29 +2641,63 @@ export type NullableIntFieldUpdateOperationsInput = {
   divide?: number
 }
 
-export type NullableEnumGenderFieldUpdateOperationsInput = {
-  set?: $Enums.Gender | null
+export type NullableBoolFieldUpdateOperationsInput = {
+  set?: boolean | null
 }
 
-export type NullableEnumReligionFieldUpdateOperationsInput = {
-  set?: $Enums.Religion | null
+export type NullableEnumEmploymentTypeFieldUpdateOperationsInput = {
+  set?: $Enums.EmploymentType | null
 }
 
-export type NullableEnumChristianDenominationFieldUpdateOperationsInput = {
-  set?: $Enums.ChristianDenomination | null
+export type NullableEnumFamilyTypeFieldUpdateOperationsInput = {
+  set?: $Enums.FamilyType | null
 }
 
-export type NullableStringFieldUpdateOperationsInput = {
-  set?: string | null
+export type NullableEnumFamilyStatusFieldUpdateOperationsInput = {
+  set?: $Enums.FamilyStatus | null
 }
 
-export type NullableEnumLanguageFieldUpdateOperationsInput = {
-  set?: $Enums.Language | null
+export type NullableEnumFamilyValuesFieldUpdateOperationsInput = {
+  set?: $Enums.FamilyValues | null
+}
+
+export type NullableEnumBodyTypeFieldUpdateOperationsInput = {
+  set?: $Enums.BodyType | null
+}
+
+export type NullableEnumComplexionFieldUpdateOperationsInput = {
+  set?: $Enums.Complexion | null
+}
+
+export type NullableEnumDietFieldUpdateOperationsInput = {
+  set?: $Enums.Diet | null
+}
+
+export type NullableEnumSmokingHabitFieldUpdateOperationsInput = {
+  set?: $Enums.SmokingHabit | null
+}
+
+export type NullableEnumDrinkingHabitFieldUpdateOperationsInput = {
+  set?: $Enums.DrinkingHabit | null
 }
 
 export type ProfileUpdatephotosInput = {
   set?: string[]
   push?: string | string[]
+}
+
+export type ProfileCreateNestedOneWithoutKnownLanguagesInput = {
+  create?: Prisma.XOR<Prisma.ProfileCreateWithoutKnownLanguagesInput, Prisma.ProfileUncheckedCreateWithoutKnownLanguagesInput>
+  connectOrCreate?: Prisma.ProfileCreateOrConnectWithoutKnownLanguagesInput
+  connect?: Prisma.ProfileWhereUniqueInput
+}
+
+export type ProfileUpdateOneRequiredWithoutKnownLanguagesNestedInput = {
+  create?: Prisma.XOR<Prisma.ProfileCreateWithoutKnownLanguagesInput, Prisma.ProfileUncheckedCreateWithoutKnownLanguagesInput>
+  connectOrCreate?: Prisma.ProfileCreateOrConnectWithoutKnownLanguagesInput
+  upsert?: Prisma.ProfileUpsertWithoutKnownLanguagesInput
+  connect?: Prisma.ProfileWhereUniqueInput
+  update?: Prisma.XOR<Prisma.XOR<Prisma.ProfileUpdateToOneWithWhereWithoutKnownLanguagesInput, Prisma.ProfileUpdateWithoutKnownLanguagesInput>, Prisma.ProfileUncheckedUpdateWithoutKnownLanguagesInput>
 }
 
 export type ProfileCreateNestedOneWithoutPreferenceInput = {
@@ -761,47 +2714,2066 @@ export type ProfileUpdateOneRequiredWithoutPreferenceNestedInput = {
   update?: Prisma.XOR<Prisma.XOR<Prisma.ProfileUpdateToOneWithWhereWithoutPreferenceInput, Prisma.ProfileUpdateWithoutPreferenceInput>, Prisma.ProfileUncheckedUpdateWithoutPreferenceInput>
 }
 
-export type ProfileCreateWithoutUserInput = {
+export type ProfileCreateWithoutReligionInput = {
   id?: string
-  age?: number | null
+  profileCreatedFor?: $Enums.ProfileCreatedFor | null
+  firstName?: string | null
+  lastName?: string | null
   gender?: $Enums.Gender | null
-  religion?: $Enums.Religion | null
-  denomination?: $Enums.ChristianDenomination | null
-  caste?: string | null
-  motherTongue?: $Enums.Language | null
+  dateOfBirth?: Date | string | null
+  maritalStatus?: $Enums.MaritalStatus | null
+  numberOfChildren?: number | null
+  childrenLivingWithYou?: boolean | null
+  communityName?: string | null
+  gothram?: string | null
+  sect?: string | null
+  communityPreference?: string | null
+  timeOfBirth?: string | null
+  placeOfBirth?: string | null
+  lagna?: string | null
+  dasaBhukti?: string | null
+  horoscopeChart?: string | null
+  chevvaiDosham?: boolean | null
+  starCompatibility?: string | null
   education?: string | null
+  degree?: string | null
+  fieldOfStudy?: string | null
+  collegeUniversity?: string | null
   occupation?: string | null
+  jobTitle?: string | null
+  companyName?: string | null
+  industry?: string | null
+  employmentType?: $Enums.EmploymentType | null
   annualIncome?: string | null
-  city?: string | null
-  state?: string | null
-  country?: string
+  workLocation?: string | null
+  familyType?: $Enums.FamilyType | null
+  familyStatus?: $Enums.FamilyStatus | null
+  familyValues?: $Enums.FamilyValues | null
+  fatherName?: string | null
+  fatherOccupation?: string | null
+  motherName?: string | null
+  motherOccupation?: string | null
+  numberOfBrothers?: number | null
+  numberOfSisters?: number | null
+  marriedSiblings?: number | null
+  nativePlace?: string | null
+  familyBackground?: string | null
+  familyLocation?: string | null
+  aboutFamily?: string | null
+  ancestralOrigin?: string | null
+  height?: number | null
+  weight?: string | null
+  bodyType?: $Enums.BodyType | null
+  complexion?: $Enums.Complexion | null
+  bloodGroup?: string | null
+  physicalDisability?: boolean | null
+  physicalDisabilityDetails?: string | null
+  diet?: $Enums.Diet | null
+  smoking?: $Enums.SmokingHabit | null
+  drinking?: $Enums.DrinkingHabit | null
+  fitnessLevel?: string | null
+  hobbiesAndInterests?: string | null
+  hobbies?: string | null
+  interests?: string | null
+  favouriteMusic?: string | null
+  favouriteSports?: string | null
+  favouriteReads?: string | null
+  favouriteMovies?: string | null
+  favouriteCuisine?: string | null
+  currentAddress?: string | null
+  citizenship?: string | null
+  residencyStatus?: string | null
   bio?: string | null
   photos?: Prisma.ProfileCreatephotosInput | string[]
   primaryPhoto?: string | null
   createdAt?: Date | string
   updatedAt?: Date | string
+  user: Prisma.UserCreateNestedOneWithoutProfileInput
+  caste?: Prisma.CasteCreateNestedOneWithoutProfilesInput
+  denomination?: Prisma.DenominationCreateNestedOneWithoutProfilesInput
+  motherTongue?: Prisma.LanguageCreateNestedOneWithoutProfilesMotherTongueInput
+  knownLanguages?: Prisma.ProfileLanguageCreateNestedManyWithoutProfileInput
+  rasi?: Prisma.RasiCreateNestedOneWithoutProfilesInput
+  nakshatra?: Prisma.NakshatraCreateNestedOneWithoutProfilesInput
+  country?: Prisma.CountryCreateNestedOneWithoutProfilesInput
+  state?: Prisma.StateCreateNestedOneWithoutProfilesInput
+  city?: Prisma.CityCreateNestedOneWithoutProfilesInput
+  preference?: Prisma.PreferenceCreateNestedOneWithoutProfileInput
+}
+
+export type ProfileUncheckedCreateWithoutReligionInput = {
+  id?: string
+  userId: string
+  profileCreatedFor?: $Enums.ProfileCreatedFor | null
+  firstName?: string | null
+  lastName?: string | null
+  gender?: $Enums.Gender | null
+  dateOfBirth?: Date | string | null
+  maritalStatus?: $Enums.MaritalStatus | null
+  numberOfChildren?: number | null
+  childrenLivingWithYou?: boolean | null
+  casteId?: number | null
+  communityName?: string | null
+  gothram?: string | null
+  denominationId?: number | null
+  sect?: string | null
+  motherTongueId?: number | null
+  communityPreference?: string | null
+  timeOfBirth?: string | null
+  placeOfBirth?: string | null
+  rasiId?: number | null
+  nakshatraId?: number | null
+  lagna?: string | null
+  dasaBhukti?: string | null
+  horoscopeChart?: string | null
+  chevvaiDosham?: boolean | null
+  starCompatibility?: string | null
+  education?: string | null
+  degree?: string | null
+  fieldOfStudy?: string | null
+  collegeUniversity?: string | null
+  occupation?: string | null
+  jobTitle?: string | null
+  companyName?: string | null
+  industry?: string | null
+  employmentType?: $Enums.EmploymentType | null
+  annualIncome?: string | null
+  workLocation?: string | null
+  familyType?: $Enums.FamilyType | null
+  familyStatus?: $Enums.FamilyStatus | null
+  familyValues?: $Enums.FamilyValues | null
+  fatherName?: string | null
+  fatherOccupation?: string | null
+  motherName?: string | null
+  motherOccupation?: string | null
+  numberOfBrothers?: number | null
+  numberOfSisters?: number | null
+  marriedSiblings?: number | null
+  nativePlace?: string | null
+  familyBackground?: string | null
+  familyLocation?: string | null
+  aboutFamily?: string | null
+  ancestralOrigin?: string | null
+  height?: number | null
+  weight?: string | null
+  bodyType?: $Enums.BodyType | null
+  complexion?: $Enums.Complexion | null
+  bloodGroup?: string | null
+  physicalDisability?: boolean | null
+  physicalDisabilityDetails?: string | null
+  diet?: $Enums.Diet | null
+  smoking?: $Enums.SmokingHabit | null
+  drinking?: $Enums.DrinkingHabit | null
+  fitnessLevel?: string | null
+  hobbiesAndInterests?: string | null
+  hobbies?: string | null
+  interests?: string | null
+  favouriteMusic?: string | null
+  favouriteSports?: string | null
+  favouriteReads?: string | null
+  favouriteMovies?: string | null
+  favouriteCuisine?: string | null
+  countryId?: number | null
+  stateId?: number | null
+  cityId?: number | null
+  currentAddress?: string | null
+  citizenship?: string | null
+  residencyStatus?: string | null
+  bio?: string | null
+  photos?: Prisma.ProfileCreatephotosInput | string[]
+  primaryPhoto?: string | null
+  createdAt?: Date | string
+  updatedAt?: Date | string
+  knownLanguages?: Prisma.ProfileLanguageUncheckedCreateNestedManyWithoutProfileInput
+  preference?: Prisma.PreferenceUncheckedCreateNestedOneWithoutProfileInput
+}
+
+export type ProfileCreateOrConnectWithoutReligionInput = {
+  where: Prisma.ProfileWhereUniqueInput
+  create: Prisma.XOR<Prisma.ProfileCreateWithoutReligionInput, Prisma.ProfileUncheckedCreateWithoutReligionInput>
+}
+
+export type ProfileCreateManyReligionInputEnvelope = {
+  data: Prisma.ProfileCreateManyReligionInput | Prisma.ProfileCreateManyReligionInput[]
+  skipDuplicates?: boolean
+}
+
+export type ProfileUpsertWithWhereUniqueWithoutReligionInput = {
+  where: Prisma.ProfileWhereUniqueInput
+  update: Prisma.XOR<Prisma.ProfileUpdateWithoutReligionInput, Prisma.ProfileUncheckedUpdateWithoutReligionInput>
+  create: Prisma.XOR<Prisma.ProfileCreateWithoutReligionInput, Prisma.ProfileUncheckedCreateWithoutReligionInput>
+}
+
+export type ProfileUpdateWithWhereUniqueWithoutReligionInput = {
+  where: Prisma.ProfileWhereUniqueInput
+  data: Prisma.XOR<Prisma.ProfileUpdateWithoutReligionInput, Prisma.ProfileUncheckedUpdateWithoutReligionInput>
+}
+
+export type ProfileUpdateManyWithWhereWithoutReligionInput = {
+  where: Prisma.ProfileScalarWhereInput
+  data: Prisma.XOR<Prisma.ProfileUpdateManyMutationInput, Prisma.ProfileUncheckedUpdateManyWithoutReligionInput>
+}
+
+export type ProfileScalarWhereInput = {
+  AND?: Prisma.ProfileScalarWhereInput | Prisma.ProfileScalarWhereInput[]
+  OR?: Prisma.ProfileScalarWhereInput[]
+  NOT?: Prisma.ProfileScalarWhereInput | Prisma.ProfileScalarWhereInput[]
+  id?: Prisma.StringFilter<"Profile"> | string
+  userId?: Prisma.StringFilter<"Profile"> | string
+  profileCreatedFor?: Prisma.EnumProfileCreatedForNullableFilter<"Profile"> | $Enums.ProfileCreatedFor | null
+  firstName?: Prisma.StringNullableFilter<"Profile"> | string | null
+  lastName?: Prisma.StringNullableFilter<"Profile"> | string | null
+  gender?: Prisma.EnumGenderNullableFilter<"Profile"> | $Enums.Gender | null
+  dateOfBirth?: Prisma.DateTimeNullableFilter<"Profile"> | Date | string | null
+  maritalStatus?: Prisma.EnumMaritalStatusNullableFilter<"Profile"> | $Enums.MaritalStatus | null
+  numberOfChildren?: Prisma.IntNullableFilter<"Profile"> | number | null
+  childrenLivingWithYou?: Prisma.BoolNullableFilter<"Profile"> | boolean | null
+  religionId?: Prisma.IntNullableFilter<"Profile"> | number | null
+  casteId?: Prisma.IntNullableFilter<"Profile"> | number | null
+  communityName?: Prisma.StringNullableFilter<"Profile"> | string | null
+  gothram?: Prisma.StringNullableFilter<"Profile"> | string | null
+  denominationId?: Prisma.IntNullableFilter<"Profile"> | number | null
+  sect?: Prisma.StringNullableFilter<"Profile"> | string | null
+  motherTongueId?: Prisma.IntNullableFilter<"Profile"> | number | null
+  communityPreference?: Prisma.StringNullableFilter<"Profile"> | string | null
+  timeOfBirth?: Prisma.StringNullableFilter<"Profile"> | string | null
+  placeOfBirth?: Prisma.StringNullableFilter<"Profile"> | string | null
+  rasiId?: Prisma.IntNullableFilter<"Profile"> | number | null
+  nakshatraId?: Prisma.IntNullableFilter<"Profile"> | number | null
+  lagna?: Prisma.StringNullableFilter<"Profile"> | string | null
+  dasaBhukti?: Prisma.StringNullableFilter<"Profile"> | string | null
+  horoscopeChart?: Prisma.StringNullableFilter<"Profile"> | string | null
+  chevvaiDosham?: Prisma.BoolNullableFilter<"Profile"> | boolean | null
+  starCompatibility?: Prisma.StringNullableFilter<"Profile"> | string | null
+  education?: Prisma.StringNullableFilter<"Profile"> | string | null
+  degree?: Prisma.StringNullableFilter<"Profile"> | string | null
+  fieldOfStudy?: Prisma.StringNullableFilter<"Profile"> | string | null
+  collegeUniversity?: Prisma.StringNullableFilter<"Profile"> | string | null
+  occupation?: Prisma.StringNullableFilter<"Profile"> | string | null
+  jobTitle?: Prisma.StringNullableFilter<"Profile"> | string | null
+  companyName?: Prisma.StringNullableFilter<"Profile"> | string | null
+  industry?: Prisma.StringNullableFilter<"Profile"> | string | null
+  employmentType?: Prisma.EnumEmploymentTypeNullableFilter<"Profile"> | $Enums.EmploymentType | null
+  annualIncome?: Prisma.StringNullableFilter<"Profile"> | string | null
+  workLocation?: Prisma.StringNullableFilter<"Profile"> | string | null
+  familyType?: Prisma.EnumFamilyTypeNullableFilter<"Profile"> | $Enums.FamilyType | null
+  familyStatus?: Prisma.EnumFamilyStatusNullableFilter<"Profile"> | $Enums.FamilyStatus | null
+  familyValues?: Prisma.EnumFamilyValuesNullableFilter<"Profile"> | $Enums.FamilyValues | null
+  fatherName?: Prisma.StringNullableFilter<"Profile"> | string | null
+  fatherOccupation?: Prisma.StringNullableFilter<"Profile"> | string | null
+  motherName?: Prisma.StringNullableFilter<"Profile"> | string | null
+  motherOccupation?: Prisma.StringNullableFilter<"Profile"> | string | null
+  numberOfBrothers?: Prisma.IntNullableFilter<"Profile"> | number | null
+  numberOfSisters?: Prisma.IntNullableFilter<"Profile"> | number | null
+  marriedSiblings?: Prisma.IntNullableFilter<"Profile"> | number | null
+  nativePlace?: Prisma.StringNullableFilter<"Profile"> | string | null
+  familyBackground?: Prisma.StringNullableFilter<"Profile"> | string | null
+  familyLocation?: Prisma.StringNullableFilter<"Profile"> | string | null
+  aboutFamily?: Prisma.StringNullableFilter<"Profile"> | string | null
+  ancestralOrigin?: Prisma.StringNullableFilter<"Profile"> | string | null
+  height?: Prisma.IntNullableFilter<"Profile"> | number | null
+  weight?: Prisma.StringNullableFilter<"Profile"> | string | null
+  bodyType?: Prisma.EnumBodyTypeNullableFilter<"Profile"> | $Enums.BodyType | null
+  complexion?: Prisma.EnumComplexionNullableFilter<"Profile"> | $Enums.Complexion | null
+  bloodGroup?: Prisma.StringNullableFilter<"Profile"> | string | null
+  physicalDisability?: Prisma.BoolNullableFilter<"Profile"> | boolean | null
+  physicalDisabilityDetails?: Prisma.StringNullableFilter<"Profile"> | string | null
+  diet?: Prisma.EnumDietNullableFilter<"Profile"> | $Enums.Diet | null
+  smoking?: Prisma.EnumSmokingHabitNullableFilter<"Profile"> | $Enums.SmokingHabit | null
+  drinking?: Prisma.EnumDrinkingHabitNullableFilter<"Profile"> | $Enums.DrinkingHabit | null
+  fitnessLevel?: Prisma.StringNullableFilter<"Profile"> | string | null
+  hobbiesAndInterests?: Prisma.StringNullableFilter<"Profile"> | string | null
+  hobbies?: Prisma.StringNullableFilter<"Profile"> | string | null
+  interests?: Prisma.StringNullableFilter<"Profile"> | string | null
+  favouriteMusic?: Prisma.StringNullableFilter<"Profile"> | string | null
+  favouriteSports?: Prisma.StringNullableFilter<"Profile"> | string | null
+  favouriteReads?: Prisma.StringNullableFilter<"Profile"> | string | null
+  favouriteMovies?: Prisma.StringNullableFilter<"Profile"> | string | null
+  favouriteCuisine?: Prisma.StringNullableFilter<"Profile"> | string | null
+  countryId?: Prisma.IntNullableFilter<"Profile"> | number | null
+  stateId?: Prisma.IntNullableFilter<"Profile"> | number | null
+  cityId?: Prisma.IntNullableFilter<"Profile"> | number | null
+  currentAddress?: Prisma.StringNullableFilter<"Profile"> | string | null
+  citizenship?: Prisma.StringNullableFilter<"Profile"> | string | null
+  residencyStatus?: Prisma.StringNullableFilter<"Profile"> | string | null
+  bio?: Prisma.StringNullableFilter<"Profile"> | string | null
+  photos?: Prisma.StringNullableListFilter<"Profile">
+  primaryPhoto?: Prisma.StringNullableFilter<"Profile"> | string | null
+  createdAt?: Prisma.DateTimeFilter<"Profile"> | Date | string
+  updatedAt?: Prisma.DateTimeFilter<"Profile"> | Date | string
+}
+
+export type ProfileCreateWithoutDenominationInput = {
+  id?: string
+  profileCreatedFor?: $Enums.ProfileCreatedFor | null
+  firstName?: string | null
+  lastName?: string | null
+  gender?: $Enums.Gender | null
+  dateOfBirth?: Date | string | null
+  maritalStatus?: $Enums.MaritalStatus | null
+  numberOfChildren?: number | null
+  childrenLivingWithYou?: boolean | null
+  communityName?: string | null
+  gothram?: string | null
+  sect?: string | null
+  communityPreference?: string | null
+  timeOfBirth?: string | null
+  placeOfBirth?: string | null
+  lagna?: string | null
+  dasaBhukti?: string | null
+  horoscopeChart?: string | null
+  chevvaiDosham?: boolean | null
+  starCompatibility?: string | null
+  education?: string | null
+  degree?: string | null
+  fieldOfStudy?: string | null
+  collegeUniversity?: string | null
+  occupation?: string | null
+  jobTitle?: string | null
+  companyName?: string | null
+  industry?: string | null
+  employmentType?: $Enums.EmploymentType | null
+  annualIncome?: string | null
+  workLocation?: string | null
+  familyType?: $Enums.FamilyType | null
+  familyStatus?: $Enums.FamilyStatus | null
+  familyValues?: $Enums.FamilyValues | null
+  fatherName?: string | null
+  fatherOccupation?: string | null
+  motherName?: string | null
+  motherOccupation?: string | null
+  numberOfBrothers?: number | null
+  numberOfSisters?: number | null
+  marriedSiblings?: number | null
+  nativePlace?: string | null
+  familyBackground?: string | null
+  familyLocation?: string | null
+  aboutFamily?: string | null
+  ancestralOrigin?: string | null
+  height?: number | null
+  weight?: string | null
+  bodyType?: $Enums.BodyType | null
+  complexion?: $Enums.Complexion | null
+  bloodGroup?: string | null
+  physicalDisability?: boolean | null
+  physicalDisabilityDetails?: string | null
+  diet?: $Enums.Diet | null
+  smoking?: $Enums.SmokingHabit | null
+  drinking?: $Enums.DrinkingHabit | null
+  fitnessLevel?: string | null
+  hobbiesAndInterests?: string | null
+  hobbies?: string | null
+  interests?: string | null
+  favouriteMusic?: string | null
+  favouriteSports?: string | null
+  favouriteReads?: string | null
+  favouriteMovies?: string | null
+  favouriteCuisine?: string | null
+  currentAddress?: string | null
+  citizenship?: string | null
+  residencyStatus?: string | null
+  bio?: string | null
+  photos?: Prisma.ProfileCreatephotosInput | string[]
+  primaryPhoto?: string | null
+  createdAt?: Date | string
+  updatedAt?: Date | string
+  user: Prisma.UserCreateNestedOneWithoutProfileInput
+  religion?: Prisma.ReligionCreateNestedOneWithoutProfilesInput
+  caste?: Prisma.CasteCreateNestedOneWithoutProfilesInput
+  motherTongue?: Prisma.LanguageCreateNestedOneWithoutProfilesMotherTongueInput
+  knownLanguages?: Prisma.ProfileLanguageCreateNestedManyWithoutProfileInput
+  rasi?: Prisma.RasiCreateNestedOneWithoutProfilesInput
+  nakshatra?: Prisma.NakshatraCreateNestedOneWithoutProfilesInput
+  country?: Prisma.CountryCreateNestedOneWithoutProfilesInput
+  state?: Prisma.StateCreateNestedOneWithoutProfilesInput
+  city?: Prisma.CityCreateNestedOneWithoutProfilesInput
+  preference?: Prisma.PreferenceCreateNestedOneWithoutProfileInput
+}
+
+export type ProfileUncheckedCreateWithoutDenominationInput = {
+  id?: string
+  userId: string
+  profileCreatedFor?: $Enums.ProfileCreatedFor | null
+  firstName?: string | null
+  lastName?: string | null
+  gender?: $Enums.Gender | null
+  dateOfBirth?: Date | string | null
+  maritalStatus?: $Enums.MaritalStatus | null
+  numberOfChildren?: number | null
+  childrenLivingWithYou?: boolean | null
+  religionId?: number | null
+  casteId?: number | null
+  communityName?: string | null
+  gothram?: string | null
+  sect?: string | null
+  motherTongueId?: number | null
+  communityPreference?: string | null
+  timeOfBirth?: string | null
+  placeOfBirth?: string | null
+  rasiId?: number | null
+  nakshatraId?: number | null
+  lagna?: string | null
+  dasaBhukti?: string | null
+  horoscopeChart?: string | null
+  chevvaiDosham?: boolean | null
+  starCompatibility?: string | null
+  education?: string | null
+  degree?: string | null
+  fieldOfStudy?: string | null
+  collegeUniversity?: string | null
+  occupation?: string | null
+  jobTitle?: string | null
+  companyName?: string | null
+  industry?: string | null
+  employmentType?: $Enums.EmploymentType | null
+  annualIncome?: string | null
+  workLocation?: string | null
+  familyType?: $Enums.FamilyType | null
+  familyStatus?: $Enums.FamilyStatus | null
+  familyValues?: $Enums.FamilyValues | null
+  fatherName?: string | null
+  fatherOccupation?: string | null
+  motherName?: string | null
+  motherOccupation?: string | null
+  numberOfBrothers?: number | null
+  numberOfSisters?: number | null
+  marriedSiblings?: number | null
+  nativePlace?: string | null
+  familyBackground?: string | null
+  familyLocation?: string | null
+  aboutFamily?: string | null
+  ancestralOrigin?: string | null
+  height?: number | null
+  weight?: string | null
+  bodyType?: $Enums.BodyType | null
+  complexion?: $Enums.Complexion | null
+  bloodGroup?: string | null
+  physicalDisability?: boolean | null
+  physicalDisabilityDetails?: string | null
+  diet?: $Enums.Diet | null
+  smoking?: $Enums.SmokingHabit | null
+  drinking?: $Enums.DrinkingHabit | null
+  fitnessLevel?: string | null
+  hobbiesAndInterests?: string | null
+  hobbies?: string | null
+  interests?: string | null
+  favouriteMusic?: string | null
+  favouriteSports?: string | null
+  favouriteReads?: string | null
+  favouriteMovies?: string | null
+  favouriteCuisine?: string | null
+  countryId?: number | null
+  stateId?: number | null
+  cityId?: number | null
+  currentAddress?: string | null
+  citizenship?: string | null
+  residencyStatus?: string | null
+  bio?: string | null
+  photos?: Prisma.ProfileCreatephotosInput | string[]
+  primaryPhoto?: string | null
+  createdAt?: Date | string
+  updatedAt?: Date | string
+  knownLanguages?: Prisma.ProfileLanguageUncheckedCreateNestedManyWithoutProfileInput
+  preference?: Prisma.PreferenceUncheckedCreateNestedOneWithoutProfileInput
+}
+
+export type ProfileCreateOrConnectWithoutDenominationInput = {
+  where: Prisma.ProfileWhereUniqueInput
+  create: Prisma.XOR<Prisma.ProfileCreateWithoutDenominationInput, Prisma.ProfileUncheckedCreateWithoutDenominationInput>
+}
+
+export type ProfileCreateManyDenominationInputEnvelope = {
+  data: Prisma.ProfileCreateManyDenominationInput | Prisma.ProfileCreateManyDenominationInput[]
+  skipDuplicates?: boolean
+}
+
+export type ProfileUpsertWithWhereUniqueWithoutDenominationInput = {
+  where: Prisma.ProfileWhereUniqueInput
+  update: Prisma.XOR<Prisma.ProfileUpdateWithoutDenominationInput, Prisma.ProfileUncheckedUpdateWithoutDenominationInput>
+  create: Prisma.XOR<Prisma.ProfileCreateWithoutDenominationInput, Prisma.ProfileUncheckedCreateWithoutDenominationInput>
+}
+
+export type ProfileUpdateWithWhereUniqueWithoutDenominationInput = {
+  where: Prisma.ProfileWhereUniqueInput
+  data: Prisma.XOR<Prisma.ProfileUpdateWithoutDenominationInput, Prisma.ProfileUncheckedUpdateWithoutDenominationInput>
+}
+
+export type ProfileUpdateManyWithWhereWithoutDenominationInput = {
+  where: Prisma.ProfileScalarWhereInput
+  data: Prisma.XOR<Prisma.ProfileUpdateManyMutationInput, Prisma.ProfileUncheckedUpdateManyWithoutDenominationInput>
+}
+
+export type ProfileCreateWithoutMotherTongueInput = {
+  id?: string
+  profileCreatedFor?: $Enums.ProfileCreatedFor | null
+  firstName?: string | null
+  lastName?: string | null
+  gender?: $Enums.Gender | null
+  dateOfBirth?: Date | string | null
+  maritalStatus?: $Enums.MaritalStatus | null
+  numberOfChildren?: number | null
+  childrenLivingWithYou?: boolean | null
+  communityName?: string | null
+  gothram?: string | null
+  sect?: string | null
+  communityPreference?: string | null
+  timeOfBirth?: string | null
+  placeOfBirth?: string | null
+  lagna?: string | null
+  dasaBhukti?: string | null
+  horoscopeChart?: string | null
+  chevvaiDosham?: boolean | null
+  starCompatibility?: string | null
+  education?: string | null
+  degree?: string | null
+  fieldOfStudy?: string | null
+  collegeUniversity?: string | null
+  occupation?: string | null
+  jobTitle?: string | null
+  companyName?: string | null
+  industry?: string | null
+  employmentType?: $Enums.EmploymentType | null
+  annualIncome?: string | null
+  workLocation?: string | null
+  familyType?: $Enums.FamilyType | null
+  familyStatus?: $Enums.FamilyStatus | null
+  familyValues?: $Enums.FamilyValues | null
+  fatherName?: string | null
+  fatherOccupation?: string | null
+  motherName?: string | null
+  motherOccupation?: string | null
+  numberOfBrothers?: number | null
+  numberOfSisters?: number | null
+  marriedSiblings?: number | null
+  nativePlace?: string | null
+  familyBackground?: string | null
+  familyLocation?: string | null
+  aboutFamily?: string | null
+  ancestralOrigin?: string | null
+  height?: number | null
+  weight?: string | null
+  bodyType?: $Enums.BodyType | null
+  complexion?: $Enums.Complexion | null
+  bloodGroup?: string | null
+  physicalDisability?: boolean | null
+  physicalDisabilityDetails?: string | null
+  diet?: $Enums.Diet | null
+  smoking?: $Enums.SmokingHabit | null
+  drinking?: $Enums.DrinkingHabit | null
+  fitnessLevel?: string | null
+  hobbiesAndInterests?: string | null
+  hobbies?: string | null
+  interests?: string | null
+  favouriteMusic?: string | null
+  favouriteSports?: string | null
+  favouriteReads?: string | null
+  favouriteMovies?: string | null
+  favouriteCuisine?: string | null
+  currentAddress?: string | null
+  citizenship?: string | null
+  residencyStatus?: string | null
+  bio?: string | null
+  photos?: Prisma.ProfileCreatephotosInput | string[]
+  primaryPhoto?: string | null
+  createdAt?: Date | string
+  updatedAt?: Date | string
+  user: Prisma.UserCreateNestedOneWithoutProfileInput
+  religion?: Prisma.ReligionCreateNestedOneWithoutProfilesInput
+  caste?: Prisma.CasteCreateNestedOneWithoutProfilesInput
+  denomination?: Prisma.DenominationCreateNestedOneWithoutProfilesInput
+  knownLanguages?: Prisma.ProfileLanguageCreateNestedManyWithoutProfileInput
+  rasi?: Prisma.RasiCreateNestedOneWithoutProfilesInput
+  nakshatra?: Prisma.NakshatraCreateNestedOneWithoutProfilesInput
+  country?: Prisma.CountryCreateNestedOneWithoutProfilesInput
+  state?: Prisma.StateCreateNestedOneWithoutProfilesInput
+  city?: Prisma.CityCreateNestedOneWithoutProfilesInput
+  preference?: Prisma.PreferenceCreateNestedOneWithoutProfileInput
+}
+
+export type ProfileUncheckedCreateWithoutMotherTongueInput = {
+  id?: string
+  userId: string
+  profileCreatedFor?: $Enums.ProfileCreatedFor | null
+  firstName?: string | null
+  lastName?: string | null
+  gender?: $Enums.Gender | null
+  dateOfBirth?: Date | string | null
+  maritalStatus?: $Enums.MaritalStatus | null
+  numberOfChildren?: number | null
+  childrenLivingWithYou?: boolean | null
+  religionId?: number | null
+  casteId?: number | null
+  communityName?: string | null
+  gothram?: string | null
+  denominationId?: number | null
+  sect?: string | null
+  communityPreference?: string | null
+  timeOfBirth?: string | null
+  placeOfBirth?: string | null
+  rasiId?: number | null
+  nakshatraId?: number | null
+  lagna?: string | null
+  dasaBhukti?: string | null
+  horoscopeChart?: string | null
+  chevvaiDosham?: boolean | null
+  starCompatibility?: string | null
+  education?: string | null
+  degree?: string | null
+  fieldOfStudy?: string | null
+  collegeUniversity?: string | null
+  occupation?: string | null
+  jobTitle?: string | null
+  companyName?: string | null
+  industry?: string | null
+  employmentType?: $Enums.EmploymentType | null
+  annualIncome?: string | null
+  workLocation?: string | null
+  familyType?: $Enums.FamilyType | null
+  familyStatus?: $Enums.FamilyStatus | null
+  familyValues?: $Enums.FamilyValues | null
+  fatherName?: string | null
+  fatherOccupation?: string | null
+  motherName?: string | null
+  motherOccupation?: string | null
+  numberOfBrothers?: number | null
+  numberOfSisters?: number | null
+  marriedSiblings?: number | null
+  nativePlace?: string | null
+  familyBackground?: string | null
+  familyLocation?: string | null
+  aboutFamily?: string | null
+  ancestralOrigin?: string | null
+  height?: number | null
+  weight?: string | null
+  bodyType?: $Enums.BodyType | null
+  complexion?: $Enums.Complexion | null
+  bloodGroup?: string | null
+  physicalDisability?: boolean | null
+  physicalDisabilityDetails?: string | null
+  diet?: $Enums.Diet | null
+  smoking?: $Enums.SmokingHabit | null
+  drinking?: $Enums.DrinkingHabit | null
+  fitnessLevel?: string | null
+  hobbiesAndInterests?: string | null
+  hobbies?: string | null
+  interests?: string | null
+  favouriteMusic?: string | null
+  favouriteSports?: string | null
+  favouriteReads?: string | null
+  favouriteMovies?: string | null
+  favouriteCuisine?: string | null
+  countryId?: number | null
+  stateId?: number | null
+  cityId?: number | null
+  currentAddress?: string | null
+  citizenship?: string | null
+  residencyStatus?: string | null
+  bio?: string | null
+  photos?: Prisma.ProfileCreatephotosInput | string[]
+  primaryPhoto?: string | null
+  createdAt?: Date | string
+  updatedAt?: Date | string
+  knownLanguages?: Prisma.ProfileLanguageUncheckedCreateNestedManyWithoutProfileInput
+  preference?: Prisma.PreferenceUncheckedCreateNestedOneWithoutProfileInput
+}
+
+export type ProfileCreateOrConnectWithoutMotherTongueInput = {
+  where: Prisma.ProfileWhereUniqueInput
+  create: Prisma.XOR<Prisma.ProfileCreateWithoutMotherTongueInput, Prisma.ProfileUncheckedCreateWithoutMotherTongueInput>
+}
+
+export type ProfileCreateManyMotherTongueInputEnvelope = {
+  data: Prisma.ProfileCreateManyMotherTongueInput | Prisma.ProfileCreateManyMotherTongueInput[]
+  skipDuplicates?: boolean
+}
+
+export type ProfileUpsertWithWhereUniqueWithoutMotherTongueInput = {
+  where: Prisma.ProfileWhereUniqueInput
+  update: Prisma.XOR<Prisma.ProfileUpdateWithoutMotherTongueInput, Prisma.ProfileUncheckedUpdateWithoutMotherTongueInput>
+  create: Prisma.XOR<Prisma.ProfileCreateWithoutMotherTongueInput, Prisma.ProfileUncheckedCreateWithoutMotherTongueInput>
+}
+
+export type ProfileUpdateWithWhereUniqueWithoutMotherTongueInput = {
+  where: Prisma.ProfileWhereUniqueInput
+  data: Prisma.XOR<Prisma.ProfileUpdateWithoutMotherTongueInput, Prisma.ProfileUncheckedUpdateWithoutMotherTongueInput>
+}
+
+export type ProfileUpdateManyWithWhereWithoutMotherTongueInput = {
+  where: Prisma.ProfileScalarWhereInput
+  data: Prisma.XOR<Prisma.ProfileUpdateManyMutationInput, Prisma.ProfileUncheckedUpdateManyWithoutMotherTongueInput>
+}
+
+export type ProfileCreateWithoutCasteInput = {
+  id?: string
+  profileCreatedFor?: $Enums.ProfileCreatedFor | null
+  firstName?: string | null
+  lastName?: string | null
+  gender?: $Enums.Gender | null
+  dateOfBirth?: Date | string | null
+  maritalStatus?: $Enums.MaritalStatus | null
+  numberOfChildren?: number | null
+  childrenLivingWithYou?: boolean | null
+  communityName?: string | null
+  gothram?: string | null
+  sect?: string | null
+  communityPreference?: string | null
+  timeOfBirth?: string | null
+  placeOfBirth?: string | null
+  lagna?: string | null
+  dasaBhukti?: string | null
+  horoscopeChart?: string | null
+  chevvaiDosham?: boolean | null
+  starCompatibility?: string | null
+  education?: string | null
+  degree?: string | null
+  fieldOfStudy?: string | null
+  collegeUniversity?: string | null
+  occupation?: string | null
+  jobTitle?: string | null
+  companyName?: string | null
+  industry?: string | null
+  employmentType?: $Enums.EmploymentType | null
+  annualIncome?: string | null
+  workLocation?: string | null
+  familyType?: $Enums.FamilyType | null
+  familyStatus?: $Enums.FamilyStatus | null
+  familyValues?: $Enums.FamilyValues | null
+  fatherName?: string | null
+  fatherOccupation?: string | null
+  motherName?: string | null
+  motherOccupation?: string | null
+  numberOfBrothers?: number | null
+  numberOfSisters?: number | null
+  marriedSiblings?: number | null
+  nativePlace?: string | null
+  familyBackground?: string | null
+  familyLocation?: string | null
+  aboutFamily?: string | null
+  ancestralOrigin?: string | null
+  height?: number | null
+  weight?: string | null
+  bodyType?: $Enums.BodyType | null
+  complexion?: $Enums.Complexion | null
+  bloodGroup?: string | null
+  physicalDisability?: boolean | null
+  physicalDisabilityDetails?: string | null
+  diet?: $Enums.Diet | null
+  smoking?: $Enums.SmokingHabit | null
+  drinking?: $Enums.DrinkingHabit | null
+  fitnessLevel?: string | null
+  hobbiesAndInterests?: string | null
+  hobbies?: string | null
+  interests?: string | null
+  favouriteMusic?: string | null
+  favouriteSports?: string | null
+  favouriteReads?: string | null
+  favouriteMovies?: string | null
+  favouriteCuisine?: string | null
+  currentAddress?: string | null
+  citizenship?: string | null
+  residencyStatus?: string | null
+  bio?: string | null
+  photos?: Prisma.ProfileCreatephotosInput | string[]
+  primaryPhoto?: string | null
+  createdAt?: Date | string
+  updatedAt?: Date | string
+  user: Prisma.UserCreateNestedOneWithoutProfileInput
+  religion?: Prisma.ReligionCreateNestedOneWithoutProfilesInput
+  denomination?: Prisma.DenominationCreateNestedOneWithoutProfilesInput
+  motherTongue?: Prisma.LanguageCreateNestedOneWithoutProfilesMotherTongueInput
+  knownLanguages?: Prisma.ProfileLanguageCreateNestedManyWithoutProfileInput
+  rasi?: Prisma.RasiCreateNestedOneWithoutProfilesInput
+  nakshatra?: Prisma.NakshatraCreateNestedOneWithoutProfilesInput
+  country?: Prisma.CountryCreateNestedOneWithoutProfilesInput
+  state?: Prisma.StateCreateNestedOneWithoutProfilesInput
+  city?: Prisma.CityCreateNestedOneWithoutProfilesInput
+  preference?: Prisma.PreferenceCreateNestedOneWithoutProfileInput
+}
+
+export type ProfileUncheckedCreateWithoutCasteInput = {
+  id?: string
+  userId: string
+  profileCreatedFor?: $Enums.ProfileCreatedFor | null
+  firstName?: string | null
+  lastName?: string | null
+  gender?: $Enums.Gender | null
+  dateOfBirth?: Date | string | null
+  maritalStatus?: $Enums.MaritalStatus | null
+  numberOfChildren?: number | null
+  childrenLivingWithYou?: boolean | null
+  religionId?: number | null
+  communityName?: string | null
+  gothram?: string | null
+  denominationId?: number | null
+  sect?: string | null
+  motherTongueId?: number | null
+  communityPreference?: string | null
+  timeOfBirth?: string | null
+  placeOfBirth?: string | null
+  rasiId?: number | null
+  nakshatraId?: number | null
+  lagna?: string | null
+  dasaBhukti?: string | null
+  horoscopeChart?: string | null
+  chevvaiDosham?: boolean | null
+  starCompatibility?: string | null
+  education?: string | null
+  degree?: string | null
+  fieldOfStudy?: string | null
+  collegeUniversity?: string | null
+  occupation?: string | null
+  jobTitle?: string | null
+  companyName?: string | null
+  industry?: string | null
+  employmentType?: $Enums.EmploymentType | null
+  annualIncome?: string | null
+  workLocation?: string | null
+  familyType?: $Enums.FamilyType | null
+  familyStatus?: $Enums.FamilyStatus | null
+  familyValues?: $Enums.FamilyValues | null
+  fatherName?: string | null
+  fatherOccupation?: string | null
+  motherName?: string | null
+  motherOccupation?: string | null
+  numberOfBrothers?: number | null
+  numberOfSisters?: number | null
+  marriedSiblings?: number | null
+  nativePlace?: string | null
+  familyBackground?: string | null
+  familyLocation?: string | null
+  aboutFamily?: string | null
+  ancestralOrigin?: string | null
+  height?: number | null
+  weight?: string | null
+  bodyType?: $Enums.BodyType | null
+  complexion?: $Enums.Complexion | null
+  bloodGroup?: string | null
+  physicalDisability?: boolean | null
+  physicalDisabilityDetails?: string | null
+  diet?: $Enums.Diet | null
+  smoking?: $Enums.SmokingHabit | null
+  drinking?: $Enums.DrinkingHabit | null
+  fitnessLevel?: string | null
+  hobbiesAndInterests?: string | null
+  hobbies?: string | null
+  interests?: string | null
+  favouriteMusic?: string | null
+  favouriteSports?: string | null
+  favouriteReads?: string | null
+  favouriteMovies?: string | null
+  favouriteCuisine?: string | null
+  countryId?: number | null
+  stateId?: number | null
+  cityId?: number | null
+  currentAddress?: string | null
+  citizenship?: string | null
+  residencyStatus?: string | null
+  bio?: string | null
+  photos?: Prisma.ProfileCreatephotosInput | string[]
+  primaryPhoto?: string | null
+  createdAt?: Date | string
+  updatedAt?: Date | string
+  knownLanguages?: Prisma.ProfileLanguageUncheckedCreateNestedManyWithoutProfileInput
+  preference?: Prisma.PreferenceUncheckedCreateNestedOneWithoutProfileInput
+}
+
+export type ProfileCreateOrConnectWithoutCasteInput = {
+  where: Prisma.ProfileWhereUniqueInput
+  create: Prisma.XOR<Prisma.ProfileCreateWithoutCasteInput, Prisma.ProfileUncheckedCreateWithoutCasteInput>
+}
+
+export type ProfileCreateManyCasteInputEnvelope = {
+  data: Prisma.ProfileCreateManyCasteInput | Prisma.ProfileCreateManyCasteInput[]
+  skipDuplicates?: boolean
+}
+
+export type ProfileUpsertWithWhereUniqueWithoutCasteInput = {
+  where: Prisma.ProfileWhereUniqueInput
+  update: Prisma.XOR<Prisma.ProfileUpdateWithoutCasteInput, Prisma.ProfileUncheckedUpdateWithoutCasteInput>
+  create: Prisma.XOR<Prisma.ProfileCreateWithoutCasteInput, Prisma.ProfileUncheckedCreateWithoutCasteInput>
+}
+
+export type ProfileUpdateWithWhereUniqueWithoutCasteInput = {
+  where: Prisma.ProfileWhereUniqueInput
+  data: Prisma.XOR<Prisma.ProfileUpdateWithoutCasteInput, Prisma.ProfileUncheckedUpdateWithoutCasteInput>
+}
+
+export type ProfileUpdateManyWithWhereWithoutCasteInput = {
+  where: Prisma.ProfileScalarWhereInput
+  data: Prisma.XOR<Prisma.ProfileUpdateManyMutationInput, Prisma.ProfileUncheckedUpdateManyWithoutCasteInput>
+}
+
+export type ProfileCreateWithoutCountryInput = {
+  id?: string
+  profileCreatedFor?: $Enums.ProfileCreatedFor | null
+  firstName?: string | null
+  lastName?: string | null
+  gender?: $Enums.Gender | null
+  dateOfBirth?: Date | string | null
+  maritalStatus?: $Enums.MaritalStatus | null
+  numberOfChildren?: number | null
+  childrenLivingWithYou?: boolean | null
+  communityName?: string | null
+  gothram?: string | null
+  sect?: string | null
+  communityPreference?: string | null
+  timeOfBirth?: string | null
+  placeOfBirth?: string | null
+  lagna?: string | null
+  dasaBhukti?: string | null
+  horoscopeChart?: string | null
+  chevvaiDosham?: boolean | null
+  starCompatibility?: string | null
+  education?: string | null
+  degree?: string | null
+  fieldOfStudy?: string | null
+  collegeUniversity?: string | null
+  occupation?: string | null
+  jobTitle?: string | null
+  companyName?: string | null
+  industry?: string | null
+  employmentType?: $Enums.EmploymentType | null
+  annualIncome?: string | null
+  workLocation?: string | null
+  familyType?: $Enums.FamilyType | null
+  familyStatus?: $Enums.FamilyStatus | null
+  familyValues?: $Enums.FamilyValues | null
+  fatherName?: string | null
+  fatherOccupation?: string | null
+  motherName?: string | null
+  motherOccupation?: string | null
+  numberOfBrothers?: number | null
+  numberOfSisters?: number | null
+  marriedSiblings?: number | null
+  nativePlace?: string | null
+  familyBackground?: string | null
+  familyLocation?: string | null
+  aboutFamily?: string | null
+  ancestralOrigin?: string | null
+  height?: number | null
+  weight?: string | null
+  bodyType?: $Enums.BodyType | null
+  complexion?: $Enums.Complexion | null
+  bloodGroup?: string | null
+  physicalDisability?: boolean | null
+  physicalDisabilityDetails?: string | null
+  diet?: $Enums.Diet | null
+  smoking?: $Enums.SmokingHabit | null
+  drinking?: $Enums.DrinkingHabit | null
+  fitnessLevel?: string | null
+  hobbiesAndInterests?: string | null
+  hobbies?: string | null
+  interests?: string | null
+  favouriteMusic?: string | null
+  favouriteSports?: string | null
+  favouriteReads?: string | null
+  favouriteMovies?: string | null
+  favouriteCuisine?: string | null
+  currentAddress?: string | null
+  citizenship?: string | null
+  residencyStatus?: string | null
+  bio?: string | null
+  photos?: Prisma.ProfileCreatephotosInput | string[]
+  primaryPhoto?: string | null
+  createdAt?: Date | string
+  updatedAt?: Date | string
+  user: Prisma.UserCreateNestedOneWithoutProfileInput
+  religion?: Prisma.ReligionCreateNestedOneWithoutProfilesInput
+  caste?: Prisma.CasteCreateNestedOneWithoutProfilesInput
+  denomination?: Prisma.DenominationCreateNestedOneWithoutProfilesInput
+  motherTongue?: Prisma.LanguageCreateNestedOneWithoutProfilesMotherTongueInput
+  knownLanguages?: Prisma.ProfileLanguageCreateNestedManyWithoutProfileInput
+  rasi?: Prisma.RasiCreateNestedOneWithoutProfilesInput
+  nakshatra?: Prisma.NakshatraCreateNestedOneWithoutProfilesInput
+  state?: Prisma.StateCreateNestedOneWithoutProfilesInput
+  city?: Prisma.CityCreateNestedOneWithoutProfilesInput
+  preference?: Prisma.PreferenceCreateNestedOneWithoutProfileInput
+}
+
+export type ProfileUncheckedCreateWithoutCountryInput = {
+  id?: string
+  userId: string
+  profileCreatedFor?: $Enums.ProfileCreatedFor | null
+  firstName?: string | null
+  lastName?: string | null
+  gender?: $Enums.Gender | null
+  dateOfBirth?: Date | string | null
+  maritalStatus?: $Enums.MaritalStatus | null
+  numberOfChildren?: number | null
+  childrenLivingWithYou?: boolean | null
+  religionId?: number | null
+  casteId?: number | null
+  communityName?: string | null
+  gothram?: string | null
+  denominationId?: number | null
+  sect?: string | null
+  motherTongueId?: number | null
+  communityPreference?: string | null
+  timeOfBirth?: string | null
+  placeOfBirth?: string | null
+  rasiId?: number | null
+  nakshatraId?: number | null
+  lagna?: string | null
+  dasaBhukti?: string | null
+  horoscopeChart?: string | null
+  chevvaiDosham?: boolean | null
+  starCompatibility?: string | null
+  education?: string | null
+  degree?: string | null
+  fieldOfStudy?: string | null
+  collegeUniversity?: string | null
+  occupation?: string | null
+  jobTitle?: string | null
+  companyName?: string | null
+  industry?: string | null
+  employmentType?: $Enums.EmploymentType | null
+  annualIncome?: string | null
+  workLocation?: string | null
+  familyType?: $Enums.FamilyType | null
+  familyStatus?: $Enums.FamilyStatus | null
+  familyValues?: $Enums.FamilyValues | null
+  fatherName?: string | null
+  fatherOccupation?: string | null
+  motherName?: string | null
+  motherOccupation?: string | null
+  numberOfBrothers?: number | null
+  numberOfSisters?: number | null
+  marriedSiblings?: number | null
+  nativePlace?: string | null
+  familyBackground?: string | null
+  familyLocation?: string | null
+  aboutFamily?: string | null
+  ancestralOrigin?: string | null
+  height?: number | null
+  weight?: string | null
+  bodyType?: $Enums.BodyType | null
+  complexion?: $Enums.Complexion | null
+  bloodGroup?: string | null
+  physicalDisability?: boolean | null
+  physicalDisabilityDetails?: string | null
+  diet?: $Enums.Diet | null
+  smoking?: $Enums.SmokingHabit | null
+  drinking?: $Enums.DrinkingHabit | null
+  fitnessLevel?: string | null
+  hobbiesAndInterests?: string | null
+  hobbies?: string | null
+  interests?: string | null
+  favouriteMusic?: string | null
+  favouriteSports?: string | null
+  favouriteReads?: string | null
+  favouriteMovies?: string | null
+  favouriteCuisine?: string | null
+  stateId?: number | null
+  cityId?: number | null
+  currentAddress?: string | null
+  citizenship?: string | null
+  residencyStatus?: string | null
+  bio?: string | null
+  photos?: Prisma.ProfileCreatephotosInput | string[]
+  primaryPhoto?: string | null
+  createdAt?: Date | string
+  updatedAt?: Date | string
+  knownLanguages?: Prisma.ProfileLanguageUncheckedCreateNestedManyWithoutProfileInput
+  preference?: Prisma.PreferenceUncheckedCreateNestedOneWithoutProfileInput
+}
+
+export type ProfileCreateOrConnectWithoutCountryInput = {
+  where: Prisma.ProfileWhereUniqueInput
+  create: Prisma.XOR<Prisma.ProfileCreateWithoutCountryInput, Prisma.ProfileUncheckedCreateWithoutCountryInput>
+}
+
+export type ProfileCreateManyCountryInputEnvelope = {
+  data: Prisma.ProfileCreateManyCountryInput | Prisma.ProfileCreateManyCountryInput[]
+  skipDuplicates?: boolean
+}
+
+export type ProfileUpsertWithWhereUniqueWithoutCountryInput = {
+  where: Prisma.ProfileWhereUniqueInput
+  update: Prisma.XOR<Prisma.ProfileUpdateWithoutCountryInput, Prisma.ProfileUncheckedUpdateWithoutCountryInput>
+  create: Prisma.XOR<Prisma.ProfileCreateWithoutCountryInput, Prisma.ProfileUncheckedCreateWithoutCountryInput>
+}
+
+export type ProfileUpdateWithWhereUniqueWithoutCountryInput = {
+  where: Prisma.ProfileWhereUniqueInput
+  data: Prisma.XOR<Prisma.ProfileUpdateWithoutCountryInput, Prisma.ProfileUncheckedUpdateWithoutCountryInput>
+}
+
+export type ProfileUpdateManyWithWhereWithoutCountryInput = {
+  where: Prisma.ProfileScalarWhereInput
+  data: Prisma.XOR<Prisma.ProfileUpdateManyMutationInput, Prisma.ProfileUncheckedUpdateManyWithoutCountryInput>
+}
+
+export type ProfileCreateWithoutStateInput = {
+  id?: string
+  profileCreatedFor?: $Enums.ProfileCreatedFor | null
+  firstName?: string | null
+  lastName?: string | null
+  gender?: $Enums.Gender | null
+  dateOfBirth?: Date | string | null
+  maritalStatus?: $Enums.MaritalStatus | null
+  numberOfChildren?: number | null
+  childrenLivingWithYou?: boolean | null
+  communityName?: string | null
+  gothram?: string | null
+  sect?: string | null
+  communityPreference?: string | null
+  timeOfBirth?: string | null
+  placeOfBirth?: string | null
+  lagna?: string | null
+  dasaBhukti?: string | null
+  horoscopeChart?: string | null
+  chevvaiDosham?: boolean | null
+  starCompatibility?: string | null
+  education?: string | null
+  degree?: string | null
+  fieldOfStudy?: string | null
+  collegeUniversity?: string | null
+  occupation?: string | null
+  jobTitle?: string | null
+  companyName?: string | null
+  industry?: string | null
+  employmentType?: $Enums.EmploymentType | null
+  annualIncome?: string | null
+  workLocation?: string | null
+  familyType?: $Enums.FamilyType | null
+  familyStatus?: $Enums.FamilyStatus | null
+  familyValues?: $Enums.FamilyValues | null
+  fatherName?: string | null
+  fatherOccupation?: string | null
+  motherName?: string | null
+  motherOccupation?: string | null
+  numberOfBrothers?: number | null
+  numberOfSisters?: number | null
+  marriedSiblings?: number | null
+  nativePlace?: string | null
+  familyBackground?: string | null
+  familyLocation?: string | null
+  aboutFamily?: string | null
+  ancestralOrigin?: string | null
+  height?: number | null
+  weight?: string | null
+  bodyType?: $Enums.BodyType | null
+  complexion?: $Enums.Complexion | null
+  bloodGroup?: string | null
+  physicalDisability?: boolean | null
+  physicalDisabilityDetails?: string | null
+  diet?: $Enums.Diet | null
+  smoking?: $Enums.SmokingHabit | null
+  drinking?: $Enums.DrinkingHabit | null
+  fitnessLevel?: string | null
+  hobbiesAndInterests?: string | null
+  hobbies?: string | null
+  interests?: string | null
+  favouriteMusic?: string | null
+  favouriteSports?: string | null
+  favouriteReads?: string | null
+  favouriteMovies?: string | null
+  favouriteCuisine?: string | null
+  currentAddress?: string | null
+  citizenship?: string | null
+  residencyStatus?: string | null
+  bio?: string | null
+  photos?: Prisma.ProfileCreatephotosInput | string[]
+  primaryPhoto?: string | null
+  createdAt?: Date | string
+  updatedAt?: Date | string
+  user: Prisma.UserCreateNestedOneWithoutProfileInput
+  religion?: Prisma.ReligionCreateNestedOneWithoutProfilesInput
+  caste?: Prisma.CasteCreateNestedOneWithoutProfilesInput
+  denomination?: Prisma.DenominationCreateNestedOneWithoutProfilesInput
+  motherTongue?: Prisma.LanguageCreateNestedOneWithoutProfilesMotherTongueInput
+  knownLanguages?: Prisma.ProfileLanguageCreateNestedManyWithoutProfileInput
+  rasi?: Prisma.RasiCreateNestedOneWithoutProfilesInput
+  nakshatra?: Prisma.NakshatraCreateNestedOneWithoutProfilesInput
+  country?: Prisma.CountryCreateNestedOneWithoutProfilesInput
+  city?: Prisma.CityCreateNestedOneWithoutProfilesInput
+  preference?: Prisma.PreferenceCreateNestedOneWithoutProfileInput
+}
+
+export type ProfileUncheckedCreateWithoutStateInput = {
+  id?: string
+  userId: string
+  profileCreatedFor?: $Enums.ProfileCreatedFor | null
+  firstName?: string | null
+  lastName?: string | null
+  gender?: $Enums.Gender | null
+  dateOfBirth?: Date | string | null
+  maritalStatus?: $Enums.MaritalStatus | null
+  numberOfChildren?: number | null
+  childrenLivingWithYou?: boolean | null
+  religionId?: number | null
+  casteId?: number | null
+  communityName?: string | null
+  gothram?: string | null
+  denominationId?: number | null
+  sect?: string | null
+  motherTongueId?: number | null
+  communityPreference?: string | null
+  timeOfBirth?: string | null
+  placeOfBirth?: string | null
+  rasiId?: number | null
+  nakshatraId?: number | null
+  lagna?: string | null
+  dasaBhukti?: string | null
+  horoscopeChart?: string | null
+  chevvaiDosham?: boolean | null
+  starCompatibility?: string | null
+  education?: string | null
+  degree?: string | null
+  fieldOfStudy?: string | null
+  collegeUniversity?: string | null
+  occupation?: string | null
+  jobTitle?: string | null
+  companyName?: string | null
+  industry?: string | null
+  employmentType?: $Enums.EmploymentType | null
+  annualIncome?: string | null
+  workLocation?: string | null
+  familyType?: $Enums.FamilyType | null
+  familyStatus?: $Enums.FamilyStatus | null
+  familyValues?: $Enums.FamilyValues | null
+  fatherName?: string | null
+  fatherOccupation?: string | null
+  motherName?: string | null
+  motherOccupation?: string | null
+  numberOfBrothers?: number | null
+  numberOfSisters?: number | null
+  marriedSiblings?: number | null
+  nativePlace?: string | null
+  familyBackground?: string | null
+  familyLocation?: string | null
+  aboutFamily?: string | null
+  ancestralOrigin?: string | null
+  height?: number | null
+  weight?: string | null
+  bodyType?: $Enums.BodyType | null
+  complexion?: $Enums.Complexion | null
+  bloodGroup?: string | null
+  physicalDisability?: boolean | null
+  physicalDisabilityDetails?: string | null
+  diet?: $Enums.Diet | null
+  smoking?: $Enums.SmokingHabit | null
+  drinking?: $Enums.DrinkingHabit | null
+  fitnessLevel?: string | null
+  hobbiesAndInterests?: string | null
+  hobbies?: string | null
+  interests?: string | null
+  favouriteMusic?: string | null
+  favouriteSports?: string | null
+  favouriteReads?: string | null
+  favouriteMovies?: string | null
+  favouriteCuisine?: string | null
+  countryId?: number | null
+  cityId?: number | null
+  currentAddress?: string | null
+  citizenship?: string | null
+  residencyStatus?: string | null
+  bio?: string | null
+  photos?: Prisma.ProfileCreatephotosInput | string[]
+  primaryPhoto?: string | null
+  createdAt?: Date | string
+  updatedAt?: Date | string
+  knownLanguages?: Prisma.ProfileLanguageUncheckedCreateNestedManyWithoutProfileInput
+  preference?: Prisma.PreferenceUncheckedCreateNestedOneWithoutProfileInput
+}
+
+export type ProfileCreateOrConnectWithoutStateInput = {
+  where: Prisma.ProfileWhereUniqueInput
+  create: Prisma.XOR<Prisma.ProfileCreateWithoutStateInput, Prisma.ProfileUncheckedCreateWithoutStateInput>
+}
+
+export type ProfileCreateManyStateInputEnvelope = {
+  data: Prisma.ProfileCreateManyStateInput | Prisma.ProfileCreateManyStateInput[]
+  skipDuplicates?: boolean
+}
+
+export type ProfileUpsertWithWhereUniqueWithoutStateInput = {
+  where: Prisma.ProfileWhereUniqueInput
+  update: Prisma.XOR<Prisma.ProfileUpdateWithoutStateInput, Prisma.ProfileUncheckedUpdateWithoutStateInput>
+  create: Prisma.XOR<Prisma.ProfileCreateWithoutStateInput, Prisma.ProfileUncheckedCreateWithoutStateInput>
+}
+
+export type ProfileUpdateWithWhereUniqueWithoutStateInput = {
+  where: Prisma.ProfileWhereUniqueInput
+  data: Prisma.XOR<Prisma.ProfileUpdateWithoutStateInput, Prisma.ProfileUncheckedUpdateWithoutStateInput>
+}
+
+export type ProfileUpdateManyWithWhereWithoutStateInput = {
+  where: Prisma.ProfileScalarWhereInput
+  data: Prisma.XOR<Prisma.ProfileUpdateManyMutationInput, Prisma.ProfileUncheckedUpdateManyWithoutStateInput>
+}
+
+export type ProfileCreateWithoutCityInput = {
+  id?: string
+  profileCreatedFor?: $Enums.ProfileCreatedFor | null
+  firstName?: string | null
+  lastName?: string | null
+  gender?: $Enums.Gender | null
+  dateOfBirth?: Date | string | null
+  maritalStatus?: $Enums.MaritalStatus | null
+  numberOfChildren?: number | null
+  childrenLivingWithYou?: boolean | null
+  communityName?: string | null
+  gothram?: string | null
+  sect?: string | null
+  communityPreference?: string | null
+  timeOfBirth?: string | null
+  placeOfBirth?: string | null
+  lagna?: string | null
+  dasaBhukti?: string | null
+  horoscopeChart?: string | null
+  chevvaiDosham?: boolean | null
+  starCompatibility?: string | null
+  education?: string | null
+  degree?: string | null
+  fieldOfStudy?: string | null
+  collegeUniversity?: string | null
+  occupation?: string | null
+  jobTitle?: string | null
+  companyName?: string | null
+  industry?: string | null
+  employmentType?: $Enums.EmploymentType | null
+  annualIncome?: string | null
+  workLocation?: string | null
+  familyType?: $Enums.FamilyType | null
+  familyStatus?: $Enums.FamilyStatus | null
+  familyValues?: $Enums.FamilyValues | null
+  fatherName?: string | null
+  fatherOccupation?: string | null
+  motherName?: string | null
+  motherOccupation?: string | null
+  numberOfBrothers?: number | null
+  numberOfSisters?: number | null
+  marriedSiblings?: number | null
+  nativePlace?: string | null
+  familyBackground?: string | null
+  familyLocation?: string | null
+  aboutFamily?: string | null
+  ancestralOrigin?: string | null
+  height?: number | null
+  weight?: string | null
+  bodyType?: $Enums.BodyType | null
+  complexion?: $Enums.Complexion | null
+  bloodGroup?: string | null
+  physicalDisability?: boolean | null
+  physicalDisabilityDetails?: string | null
+  diet?: $Enums.Diet | null
+  smoking?: $Enums.SmokingHabit | null
+  drinking?: $Enums.DrinkingHabit | null
+  fitnessLevel?: string | null
+  hobbiesAndInterests?: string | null
+  hobbies?: string | null
+  interests?: string | null
+  favouriteMusic?: string | null
+  favouriteSports?: string | null
+  favouriteReads?: string | null
+  favouriteMovies?: string | null
+  favouriteCuisine?: string | null
+  currentAddress?: string | null
+  citizenship?: string | null
+  residencyStatus?: string | null
+  bio?: string | null
+  photos?: Prisma.ProfileCreatephotosInput | string[]
+  primaryPhoto?: string | null
+  createdAt?: Date | string
+  updatedAt?: Date | string
+  user: Prisma.UserCreateNestedOneWithoutProfileInput
+  religion?: Prisma.ReligionCreateNestedOneWithoutProfilesInput
+  caste?: Prisma.CasteCreateNestedOneWithoutProfilesInput
+  denomination?: Prisma.DenominationCreateNestedOneWithoutProfilesInput
+  motherTongue?: Prisma.LanguageCreateNestedOneWithoutProfilesMotherTongueInput
+  knownLanguages?: Prisma.ProfileLanguageCreateNestedManyWithoutProfileInput
+  rasi?: Prisma.RasiCreateNestedOneWithoutProfilesInput
+  nakshatra?: Prisma.NakshatraCreateNestedOneWithoutProfilesInput
+  country?: Prisma.CountryCreateNestedOneWithoutProfilesInput
+  state?: Prisma.StateCreateNestedOneWithoutProfilesInput
+  preference?: Prisma.PreferenceCreateNestedOneWithoutProfileInput
+}
+
+export type ProfileUncheckedCreateWithoutCityInput = {
+  id?: string
+  userId: string
+  profileCreatedFor?: $Enums.ProfileCreatedFor | null
+  firstName?: string | null
+  lastName?: string | null
+  gender?: $Enums.Gender | null
+  dateOfBirth?: Date | string | null
+  maritalStatus?: $Enums.MaritalStatus | null
+  numberOfChildren?: number | null
+  childrenLivingWithYou?: boolean | null
+  religionId?: number | null
+  casteId?: number | null
+  communityName?: string | null
+  gothram?: string | null
+  denominationId?: number | null
+  sect?: string | null
+  motherTongueId?: number | null
+  communityPreference?: string | null
+  timeOfBirth?: string | null
+  placeOfBirth?: string | null
+  rasiId?: number | null
+  nakshatraId?: number | null
+  lagna?: string | null
+  dasaBhukti?: string | null
+  horoscopeChart?: string | null
+  chevvaiDosham?: boolean | null
+  starCompatibility?: string | null
+  education?: string | null
+  degree?: string | null
+  fieldOfStudy?: string | null
+  collegeUniversity?: string | null
+  occupation?: string | null
+  jobTitle?: string | null
+  companyName?: string | null
+  industry?: string | null
+  employmentType?: $Enums.EmploymentType | null
+  annualIncome?: string | null
+  workLocation?: string | null
+  familyType?: $Enums.FamilyType | null
+  familyStatus?: $Enums.FamilyStatus | null
+  familyValues?: $Enums.FamilyValues | null
+  fatherName?: string | null
+  fatherOccupation?: string | null
+  motherName?: string | null
+  motherOccupation?: string | null
+  numberOfBrothers?: number | null
+  numberOfSisters?: number | null
+  marriedSiblings?: number | null
+  nativePlace?: string | null
+  familyBackground?: string | null
+  familyLocation?: string | null
+  aboutFamily?: string | null
+  ancestralOrigin?: string | null
+  height?: number | null
+  weight?: string | null
+  bodyType?: $Enums.BodyType | null
+  complexion?: $Enums.Complexion | null
+  bloodGroup?: string | null
+  physicalDisability?: boolean | null
+  physicalDisabilityDetails?: string | null
+  diet?: $Enums.Diet | null
+  smoking?: $Enums.SmokingHabit | null
+  drinking?: $Enums.DrinkingHabit | null
+  fitnessLevel?: string | null
+  hobbiesAndInterests?: string | null
+  hobbies?: string | null
+  interests?: string | null
+  favouriteMusic?: string | null
+  favouriteSports?: string | null
+  favouriteReads?: string | null
+  favouriteMovies?: string | null
+  favouriteCuisine?: string | null
+  countryId?: number | null
+  stateId?: number | null
+  currentAddress?: string | null
+  citizenship?: string | null
+  residencyStatus?: string | null
+  bio?: string | null
+  photos?: Prisma.ProfileCreatephotosInput | string[]
+  primaryPhoto?: string | null
+  createdAt?: Date | string
+  updatedAt?: Date | string
+  knownLanguages?: Prisma.ProfileLanguageUncheckedCreateNestedManyWithoutProfileInput
+  preference?: Prisma.PreferenceUncheckedCreateNestedOneWithoutProfileInput
+}
+
+export type ProfileCreateOrConnectWithoutCityInput = {
+  where: Prisma.ProfileWhereUniqueInput
+  create: Prisma.XOR<Prisma.ProfileCreateWithoutCityInput, Prisma.ProfileUncheckedCreateWithoutCityInput>
+}
+
+export type ProfileCreateManyCityInputEnvelope = {
+  data: Prisma.ProfileCreateManyCityInput | Prisma.ProfileCreateManyCityInput[]
+  skipDuplicates?: boolean
+}
+
+export type ProfileUpsertWithWhereUniqueWithoutCityInput = {
+  where: Prisma.ProfileWhereUniqueInput
+  update: Prisma.XOR<Prisma.ProfileUpdateWithoutCityInput, Prisma.ProfileUncheckedUpdateWithoutCityInput>
+  create: Prisma.XOR<Prisma.ProfileCreateWithoutCityInput, Prisma.ProfileUncheckedCreateWithoutCityInput>
+}
+
+export type ProfileUpdateWithWhereUniqueWithoutCityInput = {
+  where: Prisma.ProfileWhereUniqueInput
+  data: Prisma.XOR<Prisma.ProfileUpdateWithoutCityInput, Prisma.ProfileUncheckedUpdateWithoutCityInput>
+}
+
+export type ProfileUpdateManyWithWhereWithoutCityInput = {
+  where: Prisma.ProfileScalarWhereInput
+  data: Prisma.XOR<Prisma.ProfileUpdateManyMutationInput, Prisma.ProfileUncheckedUpdateManyWithoutCityInput>
+}
+
+export type ProfileCreateWithoutNakshatraInput = {
+  id?: string
+  profileCreatedFor?: $Enums.ProfileCreatedFor | null
+  firstName?: string | null
+  lastName?: string | null
+  gender?: $Enums.Gender | null
+  dateOfBirth?: Date | string | null
+  maritalStatus?: $Enums.MaritalStatus | null
+  numberOfChildren?: number | null
+  childrenLivingWithYou?: boolean | null
+  communityName?: string | null
+  gothram?: string | null
+  sect?: string | null
+  communityPreference?: string | null
+  timeOfBirth?: string | null
+  placeOfBirth?: string | null
+  lagna?: string | null
+  dasaBhukti?: string | null
+  horoscopeChart?: string | null
+  chevvaiDosham?: boolean | null
+  starCompatibility?: string | null
+  education?: string | null
+  degree?: string | null
+  fieldOfStudy?: string | null
+  collegeUniversity?: string | null
+  occupation?: string | null
+  jobTitle?: string | null
+  companyName?: string | null
+  industry?: string | null
+  employmentType?: $Enums.EmploymentType | null
+  annualIncome?: string | null
+  workLocation?: string | null
+  familyType?: $Enums.FamilyType | null
+  familyStatus?: $Enums.FamilyStatus | null
+  familyValues?: $Enums.FamilyValues | null
+  fatherName?: string | null
+  fatherOccupation?: string | null
+  motherName?: string | null
+  motherOccupation?: string | null
+  numberOfBrothers?: number | null
+  numberOfSisters?: number | null
+  marriedSiblings?: number | null
+  nativePlace?: string | null
+  familyBackground?: string | null
+  familyLocation?: string | null
+  aboutFamily?: string | null
+  ancestralOrigin?: string | null
+  height?: number | null
+  weight?: string | null
+  bodyType?: $Enums.BodyType | null
+  complexion?: $Enums.Complexion | null
+  bloodGroup?: string | null
+  physicalDisability?: boolean | null
+  physicalDisabilityDetails?: string | null
+  diet?: $Enums.Diet | null
+  smoking?: $Enums.SmokingHabit | null
+  drinking?: $Enums.DrinkingHabit | null
+  fitnessLevel?: string | null
+  hobbiesAndInterests?: string | null
+  hobbies?: string | null
+  interests?: string | null
+  favouriteMusic?: string | null
+  favouriteSports?: string | null
+  favouriteReads?: string | null
+  favouriteMovies?: string | null
+  favouriteCuisine?: string | null
+  currentAddress?: string | null
+  citizenship?: string | null
+  residencyStatus?: string | null
+  bio?: string | null
+  photos?: Prisma.ProfileCreatephotosInput | string[]
+  primaryPhoto?: string | null
+  createdAt?: Date | string
+  updatedAt?: Date | string
+  user: Prisma.UserCreateNestedOneWithoutProfileInput
+  religion?: Prisma.ReligionCreateNestedOneWithoutProfilesInput
+  caste?: Prisma.CasteCreateNestedOneWithoutProfilesInput
+  denomination?: Prisma.DenominationCreateNestedOneWithoutProfilesInput
+  motherTongue?: Prisma.LanguageCreateNestedOneWithoutProfilesMotherTongueInput
+  knownLanguages?: Prisma.ProfileLanguageCreateNestedManyWithoutProfileInput
+  rasi?: Prisma.RasiCreateNestedOneWithoutProfilesInput
+  country?: Prisma.CountryCreateNestedOneWithoutProfilesInput
+  state?: Prisma.StateCreateNestedOneWithoutProfilesInput
+  city?: Prisma.CityCreateNestedOneWithoutProfilesInput
+  preference?: Prisma.PreferenceCreateNestedOneWithoutProfileInput
+}
+
+export type ProfileUncheckedCreateWithoutNakshatraInput = {
+  id?: string
+  userId: string
+  profileCreatedFor?: $Enums.ProfileCreatedFor | null
+  firstName?: string | null
+  lastName?: string | null
+  gender?: $Enums.Gender | null
+  dateOfBirth?: Date | string | null
+  maritalStatus?: $Enums.MaritalStatus | null
+  numberOfChildren?: number | null
+  childrenLivingWithYou?: boolean | null
+  religionId?: number | null
+  casteId?: number | null
+  communityName?: string | null
+  gothram?: string | null
+  denominationId?: number | null
+  sect?: string | null
+  motherTongueId?: number | null
+  communityPreference?: string | null
+  timeOfBirth?: string | null
+  placeOfBirth?: string | null
+  rasiId?: number | null
+  lagna?: string | null
+  dasaBhukti?: string | null
+  horoscopeChart?: string | null
+  chevvaiDosham?: boolean | null
+  starCompatibility?: string | null
+  education?: string | null
+  degree?: string | null
+  fieldOfStudy?: string | null
+  collegeUniversity?: string | null
+  occupation?: string | null
+  jobTitle?: string | null
+  companyName?: string | null
+  industry?: string | null
+  employmentType?: $Enums.EmploymentType | null
+  annualIncome?: string | null
+  workLocation?: string | null
+  familyType?: $Enums.FamilyType | null
+  familyStatus?: $Enums.FamilyStatus | null
+  familyValues?: $Enums.FamilyValues | null
+  fatherName?: string | null
+  fatherOccupation?: string | null
+  motherName?: string | null
+  motherOccupation?: string | null
+  numberOfBrothers?: number | null
+  numberOfSisters?: number | null
+  marriedSiblings?: number | null
+  nativePlace?: string | null
+  familyBackground?: string | null
+  familyLocation?: string | null
+  aboutFamily?: string | null
+  ancestralOrigin?: string | null
+  height?: number | null
+  weight?: string | null
+  bodyType?: $Enums.BodyType | null
+  complexion?: $Enums.Complexion | null
+  bloodGroup?: string | null
+  physicalDisability?: boolean | null
+  physicalDisabilityDetails?: string | null
+  diet?: $Enums.Diet | null
+  smoking?: $Enums.SmokingHabit | null
+  drinking?: $Enums.DrinkingHabit | null
+  fitnessLevel?: string | null
+  hobbiesAndInterests?: string | null
+  hobbies?: string | null
+  interests?: string | null
+  favouriteMusic?: string | null
+  favouriteSports?: string | null
+  favouriteReads?: string | null
+  favouriteMovies?: string | null
+  favouriteCuisine?: string | null
+  countryId?: number | null
+  stateId?: number | null
+  cityId?: number | null
+  currentAddress?: string | null
+  citizenship?: string | null
+  residencyStatus?: string | null
+  bio?: string | null
+  photos?: Prisma.ProfileCreatephotosInput | string[]
+  primaryPhoto?: string | null
+  createdAt?: Date | string
+  updatedAt?: Date | string
+  knownLanguages?: Prisma.ProfileLanguageUncheckedCreateNestedManyWithoutProfileInput
+  preference?: Prisma.PreferenceUncheckedCreateNestedOneWithoutProfileInput
+}
+
+export type ProfileCreateOrConnectWithoutNakshatraInput = {
+  where: Prisma.ProfileWhereUniqueInput
+  create: Prisma.XOR<Prisma.ProfileCreateWithoutNakshatraInput, Prisma.ProfileUncheckedCreateWithoutNakshatraInput>
+}
+
+export type ProfileCreateManyNakshatraInputEnvelope = {
+  data: Prisma.ProfileCreateManyNakshatraInput | Prisma.ProfileCreateManyNakshatraInput[]
+  skipDuplicates?: boolean
+}
+
+export type ProfileUpsertWithWhereUniqueWithoutNakshatraInput = {
+  where: Prisma.ProfileWhereUniqueInput
+  update: Prisma.XOR<Prisma.ProfileUpdateWithoutNakshatraInput, Prisma.ProfileUncheckedUpdateWithoutNakshatraInput>
+  create: Prisma.XOR<Prisma.ProfileCreateWithoutNakshatraInput, Prisma.ProfileUncheckedCreateWithoutNakshatraInput>
+}
+
+export type ProfileUpdateWithWhereUniqueWithoutNakshatraInput = {
+  where: Prisma.ProfileWhereUniqueInput
+  data: Prisma.XOR<Prisma.ProfileUpdateWithoutNakshatraInput, Prisma.ProfileUncheckedUpdateWithoutNakshatraInput>
+}
+
+export type ProfileUpdateManyWithWhereWithoutNakshatraInput = {
+  where: Prisma.ProfileScalarWhereInput
+  data: Prisma.XOR<Prisma.ProfileUpdateManyMutationInput, Prisma.ProfileUncheckedUpdateManyWithoutNakshatraInput>
+}
+
+export type ProfileCreateWithoutRasiInput = {
+  id?: string
+  profileCreatedFor?: $Enums.ProfileCreatedFor | null
+  firstName?: string | null
+  lastName?: string | null
+  gender?: $Enums.Gender | null
+  dateOfBirth?: Date | string | null
+  maritalStatus?: $Enums.MaritalStatus | null
+  numberOfChildren?: number | null
+  childrenLivingWithYou?: boolean | null
+  communityName?: string | null
+  gothram?: string | null
+  sect?: string | null
+  communityPreference?: string | null
+  timeOfBirth?: string | null
+  placeOfBirth?: string | null
+  lagna?: string | null
+  dasaBhukti?: string | null
+  horoscopeChart?: string | null
+  chevvaiDosham?: boolean | null
+  starCompatibility?: string | null
+  education?: string | null
+  degree?: string | null
+  fieldOfStudy?: string | null
+  collegeUniversity?: string | null
+  occupation?: string | null
+  jobTitle?: string | null
+  companyName?: string | null
+  industry?: string | null
+  employmentType?: $Enums.EmploymentType | null
+  annualIncome?: string | null
+  workLocation?: string | null
+  familyType?: $Enums.FamilyType | null
+  familyStatus?: $Enums.FamilyStatus | null
+  familyValues?: $Enums.FamilyValues | null
+  fatherName?: string | null
+  fatherOccupation?: string | null
+  motherName?: string | null
+  motherOccupation?: string | null
+  numberOfBrothers?: number | null
+  numberOfSisters?: number | null
+  marriedSiblings?: number | null
+  nativePlace?: string | null
+  familyBackground?: string | null
+  familyLocation?: string | null
+  aboutFamily?: string | null
+  ancestralOrigin?: string | null
+  height?: number | null
+  weight?: string | null
+  bodyType?: $Enums.BodyType | null
+  complexion?: $Enums.Complexion | null
+  bloodGroup?: string | null
+  physicalDisability?: boolean | null
+  physicalDisabilityDetails?: string | null
+  diet?: $Enums.Diet | null
+  smoking?: $Enums.SmokingHabit | null
+  drinking?: $Enums.DrinkingHabit | null
+  fitnessLevel?: string | null
+  hobbiesAndInterests?: string | null
+  hobbies?: string | null
+  interests?: string | null
+  favouriteMusic?: string | null
+  favouriteSports?: string | null
+  favouriteReads?: string | null
+  favouriteMovies?: string | null
+  favouriteCuisine?: string | null
+  currentAddress?: string | null
+  citizenship?: string | null
+  residencyStatus?: string | null
+  bio?: string | null
+  photos?: Prisma.ProfileCreatephotosInput | string[]
+  primaryPhoto?: string | null
+  createdAt?: Date | string
+  updatedAt?: Date | string
+  user: Prisma.UserCreateNestedOneWithoutProfileInput
+  religion?: Prisma.ReligionCreateNestedOneWithoutProfilesInput
+  caste?: Prisma.CasteCreateNestedOneWithoutProfilesInput
+  denomination?: Prisma.DenominationCreateNestedOneWithoutProfilesInput
+  motherTongue?: Prisma.LanguageCreateNestedOneWithoutProfilesMotherTongueInput
+  knownLanguages?: Prisma.ProfileLanguageCreateNestedManyWithoutProfileInput
+  nakshatra?: Prisma.NakshatraCreateNestedOneWithoutProfilesInput
+  country?: Prisma.CountryCreateNestedOneWithoutProfilesInput
+  state?: Prisma.StateCreateNestedOneWithoutProfilesInput
+  city?: Prisma.CityCreateNestedOneWithoutProfilesInput
+  preference?: Prisma.PreferenceCreateNestedOneWithoutProfileInput
+}
+
+export type ProfileUncheckedCreateWithoutRasiInput = {
+  id?: string
+  userId: string
+  profileCreatedFor?: $Enums.ProfileCreatedFor | null
+  firstName?: string | null
+  lastName?: string | null
+  gender?: $Enums.Gender | null
+  dateOfBirth?: Date | string | null
+  maritalStatus?: $Enums.MaritalStatus | null
+  numberOfChildren?: number | null
+  childrenLivingWithYou?: boolean | null
+  religionId?: number | null
+  casteId?: number | null
+  communityName?: string | null
+  gothram?: string | null
+  denominationId?: number | null
+  sect?: string | null
+  motherTongueId?: number | null
+  communityPreference?: string | null
+  timeOfBirth?: string | null
+  placeOfBirth?: string | null
+  nakshatraId?: number | null
+  lagna?: string | null
+  dasaBhukti?: string | null
+  horoscopeChart?: string | null
+  chevvaiDosham?: boolean | null
+  starCompatibility?: string | null
+  education?: string | null
+  degree?: string | null
+  fieldOfStudy?: string | null
+  collegeUniversity?: string | null
+  occupation?: string | null
+  jobTitle?: string | null
+  companyName?: string | null
+  industry?: string | null
+  employmentType?: $Enums.EmploymentType | null
+  annualIncome?: string | null
+  workLocation?: string | null
+  familyType?: $Enums.FamilyType | null
+  familyStatus?: $Enums.FamilyStatus | null
+  familyValues?: $Enums.FamilyValues | null
+  fatherName?: string | null
+  fatherOccupation?: string | null
+  motherName?: string | null
+  motherOccupation?: string | null
+  numberOfBrothers?: number | null
+  numberOfSisters?: number | null
+  marriedSiblings?: number | null
+  nativePlace?: string | null
+  familyBackground?: string | null
+  familyLocation?: string | null
+  aboutFamily?: string | null
+  ancestralOrigin?: string | null
+  height?: number | null
+  weight?: string | null
+  bodyType?: $Enums.BodyType | null
+  complexion?: $Enums.Complexion | null
+  bloodGroup?: string | null
+  physicalDisability?: boolean | null
+  physicalDisabilityDetails?: string | null
+  diet?: $Enums.Diet | null
+  smoking?: $Enums.SmokingHabit | null
+  drinking?: $Enums.DrinkingHabit | null
+  fitnessLevel?: string | null
+  hobbiesAndInterests?: string | null
+  hobbies?: string | null
+  interests?: string | null
+  favouriteMusic?: string | null
+  favouriteSports?: string | null
+  favouriteReads?: string | null
+  favouriteMovies?: string | null
+  favouriteCuisine?: string | null
+  countryId?: number | null
+  stateId?: number | null
+  cityId?: number | null
+  currentAddress?: string | null
+  citizenship?: string | null
+  residencyStatus?: string | null
+  bio?: string | null
+  photos?: Prisma.ProfileCreatephotosInput | string[]
+  primaryPhoto?: string | null
+  createdAt?: Date | string
+  updatedAt?: Date | string
+  knownLanguages?: Prisma.ProfileLanguageUncheckedCreateNestedManyWithoutProfileInput
+  preference?: Prisma.PreferenceUncheckedCreateNestedOneWithoutProfileInput
+}
+
+export type ProfileCreateOrConnectWithoutRasiInput = {
+  where: Prisma.ProfileWhereUniqueInput
+  create: Prisma.XOR<Prisma.ProfileCreateWithoutRasiInput, Prisma.ProfileUncheckedCreateWithoutRasiInput>
+}
+
+export type ProfileCreateManyRasiInputEnvelope = {
+  data: Prisma.ProfileCreateManyRasiInput | Prisma.ProfileCreateManyRasiInput[]
+  skipDuplicates?: boolean
+}
+
+export type ProfileUpsertWithWhereUniqueWithoutRasiInput = {
+  where: Prisma.ProfileWhereUniqueInput
+  update: Prisma.XOR<Prisma.ProfileUpdateWithoutRasiInput, Prisma.ProfileUncheckedUpdateWithoutRasiInput>
+  create: Prisma.XOR<Prisma.ProfileCreateWithoutRasiInput, Prisma.ProfileUncheckedCreateWithoutRasiInput>
+}
+
+export type ProfileUpdateWithWhereUniqueWithoutRasiInput = {
+  where: Prisma.ProfileWhereUniqueInput
+  data: Prisma.XOR<Prisma.ProfileUpdateWithoutRasiInput, Prisma.ProfileUncheckedUpdateWithoutRasiInput>
+}
+
+export type ProfileUpdateManyWithWhereWithoutRasiInput = {
+  where: Prisma.ProfileScalarWhereInput
+  data: Prisma.XOR<Prisma.ProfileUpdateManyMutationInput, Prisma.ProfileUncheckedUpdateManyWithoutRasiInput>
+}
+
+export type ProfileCreateWithoutUserInput = {
+  id?: string
+  profileCreatedFor?: $Enums.ProfileCreatedFor | null
+  firstName?: string | null
+  lastName?: string | null
+  gender?: $Enums.Gender | null
+  dateOfBirth?: Date | string | null
+  maritalStatus?: $Enums.MaritalStatus | null
+  numberOfChildren?: number | null
+  childrenLivingWithYou?: boolean | null
+  communityName?: string | null
+  gothram?: string | null
+  sect?: string | null
+  communityPreference?: string | null
+  timeOfBirth?: string | null
+  placeOfBirth?: string | null
+  lagna?: string | null
+  dasaBhukti?: string | null
+  horoscopeChart?: string | null
+  chevvaiDosham?: boolean | null
+  starCompatibility?: string | null
+  education?: string | null
+  degree?: string | null
+  fieldOfStudy?: string | null
+  collegeUniversity?: string | null
+  occupation?: string | null
+  jobTitle?: string | null
+  companyName?: string | null
+  industry?: string | null
+  employmentType?: $Enums.EmploymentType | null
+  annualIncome?: string | null
+  workLocation?: string | null
+  familyType?: $Enums.FamilyType | null
+  familyStatus?: $Enums.FamilyStatus | null
+  familyValues?: $Enums.FamilyValues | null
+  fatherName?: string | null
+  fatherOccupation?: string | null
+  motherName?: string | null
+  motherOccupation?: string | null
+  numberOfBrothers?: number | null
+  numberOfSisters?: number | null
+  marriedSiblings?: number | null
+  nativePlace?: string | null
+  familyBackground?: string | null
+  familyLocation?: string | null
+  aboutFamily?: string | null
+  ancestralOrigin?: string | null
+  height?: number | null
+  weight?: string | null
+  bodyType?: $Enums.BodyType | null
+  complexion?: $Enums.Complexion | null
+  bloodGroup?: string | null
+  physicalDisability?: boolean | null
+  physicalDisabilityDetails?: string | null
+  diet?: $Enums.Diet | null
+  smoking?: $Enums.SmokingHabit | null
+  drinking?: $Enums.DrinkingHabit | null
+  fitnessLevel?: string | null
+  hobbiesAndInterests?: string | null
+  hobbies?: string | null
+  interests?: string | null
+  favouriteMusic?: string | null
+  favouriteSports?: string | null
+  favouriteReads?: string | null
+  favouriteMovies?: string | null
+  favouriteCuisine?: string | null
+  currentAddress?: string | null
+  citizenship?: string | null
+  residencyStatus?: string | null
+  bio?: string | null
+  photos?: Prisma.ProfileCreatephotosInput | string[]
+  primaryPhoto?: string | null
+  createdAt?: Date | string
+  updatedAt?: Date | string
+  religion?: Prisma.ReligionCreateNestedOneWithoutProfilesInput
+  caste?: Prisma.CasteCreateNestedOneWithoutProfilesInput
+  denomination?: Prisma.DenominationCreateNestedOneWithoutProfilesInput
+  motherTongue?: Prisma.LanguageCreateNestedOneWithoutProfilesMotherTongueInput
+  knownLanguages?: Prisma.ProfileLanguageCreateNestedManyWithoutProfileInput
+  rasi?: Prisma.RasiCreateNestedOneWithoutProfilesInput
+  nakshatra?: Prisma.NakshatraCreateNestedOneWithoutProfilesInput
+  country?: Prisma.CountryCreateNestedOneWithoutProfilesInput
+  state?: Prisma.StateCreateNestedOneWithoutProfilesInput
+  city?: Prisma.CityCreateNestedOneWithoutProfilesInput
   preference?: Prisma.PreferenceCreateNestedOneWithoutProfileInput
 }
 
 export type ProfileUncheckedCreateWithoutUserInput = {
   id?: string
-  age?: number | null
+  profileCreatedFor?: $Enums.ProfileCreatedFor | null
+  firstName?: string | null
+  lastName?: string | null
   gender?: $Enums.Gender | null
-  religion?: $Enums.Religion | null
-  denomination?: $Enums.ChristianDenomination | null
-  caste?: string | null
-  motherTongue?: $Enums.Language | null
+  dateOfBirth?: Date | string | null
+  maritalStatus?: $Enums.MaritalStatus | null
+  numberOfChildren?: number | null
+  childrenLivingWithYou?: boolean | null
+  religionId?: number | null
+  casteId?: number | null
+  communityName?: string | null
+  gothram?: string | null
+  denominationId?: number | null
+  sect?: string | null
+  motherTongueId?: number | null
+  communityPreference?: string | null
+  timeOfBirth?: string | null
+  placeOfBirth?: string | null
+  rasiId?: number | null
+  nakshatraId?: number | null
+  lagna?: string | null
+  dasaBhukti?: string | null
+  horoscopeChart?: string | null
+  chevvaiDosham?: boolean | null
+  starCompatibility?: string | null
   education?: string | null
+  degree?: string | null
+  fieldOfStudy?: string | null
+  collegeUniversity?: string | null
   occupation?: string | null
+  jobTitle?: string | null
+  companyName?: string | null
+  industry?: string | null
+  employmentType?: $Enums.EmploymentType | null
   annualIncome?: string | null
-  city?: string | null
-  state?: string | null
-  country?: string
+  workLocation?: string | null
+  familyType?: $Enums.FamilyType | null
+  familyStatus?: $Enums.FamilyStatus | null
+  familyValues?: $Enums.FamilyValues | null
+  fatherName?: string | null
+  fatherOccupation?: string | null
+  motherName?: string | null
+  motherOccupation?: string | null
+  numberOfBrothers?: number | null
+  numberOfSisters?: number | null
+  marriedSiblings?: number | null
+  nativePlace?: string | null
+  familyBackground?: string | null
+  familyLocation?: string | null
+  aboutFamily?: string | null
+  ancestralOrigin?: string | null
+  height?: number | null
+  weight?: string | null
+  bodyType?: $Enums.BodyType | null
+  complexion?: $Enums.Complexion | null
+  bloodGroup?: string | null
+  physicalDisability?: boolean | null
+  physicalDisabilityDetails?: string | null
+  diet?: $Enums.Diet | null
+  smoking?: $Enums.SmokingHabit | null
+  drinking?: $Enums.DrinkingHabit | null
+  fitnessLevel?: string | null
+  hobbiesAndInterests?: string | null
+  hobbies?: string | null
+  interests?: string | null
+  favouriteMusic?: string | null
+  favouriteSports?: string | null
+  favouriteReads?: string | null
+  favouriteMovies?: string | null
+  favouriteCuisine?: string | null
+  countryId?: number | null
+  stateId?: number | null
+  cityId?: number | null
+  currentAddress?: string | null
+  citizenship?: string | null
+  residencyStatus?: string | null
   bio?: string | null
   photos?: Prisma.ProfileCreatephotosInput | string[]
   primaryPhoto?: string | null
   createdAt?: Date | string
   updatedAt?: Date | string
+  knownLanguages?: Prisma.ProfileLanguageUncheckedCreateNestedManyWithoutProfileInput
   preference?: Prisma.PreferenceUncheckedCreateNestedOneWithoutProfileInput
 }
 
@@ -823,40 +4795,534 @@ export type ProfileUpdateToOneWithWhereWithoutUserInput = {
 
 export type ProfileUpdateWithoutUserInput = {
   id?: Prisma.StringFieldUpdateOperationsInput | string
-  age?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  profileCreatedFor?: Prisma.NullableEnumProfileCreatedForFieldUpdateOperationsInput | $Enums.ProfileCreatedFor | null
+  firstName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  lastName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   gender?: Prisma.NullableEnumGenderFieldUpdateOperationsInput | $Enums.Gender | null
-  religion?: Prisma.NullableEnumReligionFieldUpdateOperationsInput | $Enums.Religion | null
-  denomination?: Prisma.NullableEnumChristianDenominationFieldUpdateOperationsInput | $Enums.ChristianDenomination | null
-  caste?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  motherTongue?: Prisma.NullableEnumLanguageFieldUpdateOperationsInput | $Enums.Language | null
+  dateOfBirth?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  maritalStatus?: Prisma.NullableEnumMaritalStatusFieldUpdateOperationsInput | $Enums.MaritalStatus | null
+  numberOfChildren?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  childrenLivingWithYou?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  communityName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  gothram?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  sect?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  communityPreference?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  timeOfBirth?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  placeOfBirth?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  lagna?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  dasaBhukti?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  horoscopeChart?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  chevvaiDosham?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  starCompatibility?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   education?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  degree?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  fieldOfStudy?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  collegeUniversity?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   occupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  jobTitle?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  companyName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  industry?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  employmentType?: Prisma.NullableEnumEmploymentTypeFieldUpdateOperationsInput | $Enums.EmploymentType | null
   annualIncome?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  city?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  state?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  country?: Prisma.StringFieldUpdateOperationsInput | string
+  workLocation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyType?: Prisma.NullableEnumFamilyTypeFieldUpdateOperationsInput | $Enums.FamilyType | null
+  familyStatus?: Prisma.NullableEnumFamilyStatusFieldUpdateOperationsInput | $Enums.FamilyStatus | null
+  familyValues?: Prisma.NullableEnumFamilyValuesFieldUpdateOperationsInput | $Enums.FamilyValues | null
+  fatherName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  fatherOccupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  motherName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  motherOccupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  numberOfBrothers?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  numberOfSisters?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  marriedSiblings?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  nativePlace?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyBackground?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyLocation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  aboutFamily?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  ancestralOrigin?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  height?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  weight?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  bodyType?: Prisma.NullableEnumBodyTypeFieldUpdateOperationsInput | $Enums.BodyType | null
+  complexion?: Prisma.NullableEnumComplexionFieldUpdateOperationsInput | $Enums.Complexion | null
+  bloodGroup?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  physicalDisability?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  physicalDisabilityDetails?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  diet?: Prisma.NullableEnumDietFieldUpdateOperationsInput | $Enums.Diet | null
+  smoking?: Prisma.NullableEnumSmokingHabitFieldUpdateOperationsInput | $Enums.SmokingHabit | null
+  drinking?: Prisma.NullableEnumDrinkingHabitFieldUpdateOperationsInput | $Enums.DrinkingHabit | null
+  fitnessLevel?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  hobbiesAndInterests?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  hobbies?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  interests?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteMusic?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteSports?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteReads?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteMovies?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteCuisine?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  currentAddress?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  citizenship?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  residencyStatus?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   bio?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   photos?: Prisma.ProfileUpdatephotosInput | string[]
   primaryPhoto?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  religion?: Prisma.ReligionUpdateOneWithoutProfilesNestedInput
+  caste?: Prisma.CasteUpdateOneWithoutProfilesNestedInput
+  denomination?: Prisma.DenominationUpdateOneWithoutProfilesNestedInput
+  motherTongue?: Prisma.LanguageUpdateOneWithoutProfilesMotherTongueNestedInput
+  knownLanguages?: Prisma.ProfileLanguageUpdateManyWithoutProfileNestedInput
+  rasi?: Prisma.RasiUpdateOneWithoutProfilesNestedInput
+  nakshatra?: Prisma.NakshatraUpdateOneWithoutProfilesNestedInput
+  country?: Prisma.CountryUpdateOneWithoutProfilesNestedInput
+  state?: Prisma.StateUpdateOneWithoutProfilesNestedInput
+  city?: Prisma.CityUpdateOneWithoutProfilesNestedInput
   preference?: Prisma.PreferenceUpdateOneWithoutProfileNestedInput
 }
 
 export type ProfileUncheckedUpdateWithoutUserInput = {
   id?: Prisma.StringFieldUpdateOperationsInput | string
-  age?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  profileCreatedFor?: Prisma.NullableEnumProfileCreatedForFieldUpdateOperationsInput | $Enums.ProfileCreatedFor | null
+  firstName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  lastName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   gender?: Prisma.NullableEnumGenderFieldUpdateOperationsInput | $Enums.Gender | null
-  religion?: Prisma.NullableEnumReligionFieldUpdateOperationsInput | $Enums.Religion | null
-  denomination?: Prisma.NullableEnumChristianDenominationFieldUpdateOperationsInput | $Enums.ChristianDenomination | null
-  caste?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  motherTongue?: Prisma.NullableEnumLanguageFieldUpdateOperationsInput | $Enums.Language | null
+  dateOfBirth?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  maritalStatus?: Prisma.NullableEnumMaritalStatusFieldUpdateOperationsInput | $Enums.MaritalStatus | null
+  numberOfChildren?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  childrenLivingWithYou?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  religionId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  casteId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  communityName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  gothram?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  denominationId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  sect?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  motherTongueId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  communityPreference?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  timeOfBirth?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  placeOfBirth?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  rasiId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  nakshatraId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  lagna?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  dasaBhukti?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  horoscopeChart?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  chevvaiDosham?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  starCompatibility?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   education?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  degree?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  fieldOfStudy?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  collegeUniversity?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   occupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  jobTitle?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  companyName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  industry?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  employmentType?: Prisma.NullableEnumEmploymentTypeFieldUpdateOperationsInput | $Enums.EmploymentType | null
   annualIncome?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  city?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  state?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  country?: Prisma.StringFieldUpdateOperationsInput | string
+  workLocation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyType?: Prisma.NullableEnumFamilyTypeFieldUpdateOperationsInput | $Enums.FamilyType | null
+  familyStatus?: Prisma.NullableEnumFamilyStatusFieldUpdateOperationsInput | $Enums.FamilyStatus | null
+  familyValues?: Prisma.NullableEnumFamilyValuesFieldUpdateOperationsInput | $Enums.FamilyValues | null
+  fatherName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  fatherOccupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  motherName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  motherOccupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  numberOfBrothers?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  numberOfSisters?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  marriedSiblings?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  nativePlace?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyBackground?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyLocation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  aboutFamily?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  ancestralOrigin?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  height?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  weight?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  bodyType?: Prisma.NullableEnumBodyTypeFieldUpdateOperationsInput | $Enums.BodyType | null
+  complexion?: Prisma.NullableEnumComplexionFieldUpdateOperationsInput | $Enums.Complexion | null
+  bloodGroup?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  physicalDisability?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  physicalDisabilityDetails?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  diet?: Prisma.NullableEnumDietFieldUpdateOperationsInput | $Enums.Diet | null
+  smoking?: Prisma.NullableEnumSmokingHabitFieldUpdateOperationsInput | $Enums.SmokingHabit | null
+  drinking?: Prisma.NullableEnumDrinkingHabitFieldUpdateOperationsInput | $Enums.DrinkingHabit | null
+  fitnessLevel?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  hobbiesAndInterests?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  hobbies?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  interests?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteMusic?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteSports?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteReads?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteMovies?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteCuisine?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  countryId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  stateId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  cityId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  currentAddress?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  citizenship?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  residencyStatus?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  bio?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  photos?: Prisma.ProfileUpdatephotosInput | string[]
+  primaryPhoto?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  knownLanguages?: Prisma.ProfileLanguageUncheckedUpdateManyWithoutProfileNestedInput
+  preference?: Prisma.PreferenceUncheckedUpdateOneWithoutProfileNestedInput
+}
+
+export type ProfileCreateWithoutKnownLanguagesInput = {
+  id?: string
+  profileCreatedFor?: $Enums.ProfileCreatedFor | null
+  firstName?: string | null
+  lastName?: string | null
+  gender?: $Enums.Gender | null
+  dateOfBirth?: Date | string | null
+  maritalStatus?: $Enums.MaritalStatus | null
+  numberOfChildren?: number | null
+  childrenLivingWithYou?: boolean | null
+  communityName?: string | null
+  gothram?: string | null
+  sect?: string | null
+  communityPreference?: string | null
+  timeOfBirth?: string | null
+  placeOfBirth?: string | null
+  lagna?: string | null
+  dasaBhukti?: string | null
+  horoscopeChart?: string | null
+  chevvaiDosham?: boolean | null
+  starCompatibility?: string | null
+  education?: string | null
+  degree?: string | null
+  fieldOfStudy?: string | null
+  collegeUniversity?: string | null
+  occupation?: string | null
+  jobTitle?: string | null
+  companyName?: string | null
+  industry?: string | null
+  employmentType?: $Enums.EmploymentType | null
+  annualIncome?: string | null
+  workLocation?: string | null
+  familyType?: $Enums.FamilyType | null
+  familyStatus?: $Enums.FamilyStatus | null
+  familyValues?: $Enums.FamilyValues | null
+  fatherName?: string | null
+  fatherOccupation?: string | null
+  motherName?: string | null
+  motherOccupation?: string | null
+  numberOfBrothers?: number | null
+  numberOfSisters?: number | null
+  marriedSiblings?: number | null
+  nativePlace?: string | null
+  familyBackground?: string | null
+  familyLocation?: string | null
+  aboutFamily?: string | null
+  ancestralOrigin?: string | null
+  height?: number | null
+  weight?: string | null
+  bodyType?: $Enums.BodyType | null
+  complexion?: $Enums.Complexion | null
+  bloodGroup?: string | null
+  physicalDisability?: boolean | null
+  physicalDisabilityDetails?: string | null
+  diet?: $Enums.Diet | null
+  smoking?: $Enums.SmokingHabit | null
+  drinking?: $Enums.DrinkingHabit | null
+  fitnessLevel?: string | null
+  hobbiesAndInterests?: string | null
+  hobbies?: string | null
+  interests?: string | null
+  favouriteMusic?: string | null
+  favouriteSports?: string | null
+  favouriteReads?: string | null
+  favouriteMovies?: string | null
+  favouriteCuisine?: string | null
+  currentAddress?: string | null
+  citizenship?: string | null
+  residencyStatus?: string | null
+  bio?: string | null
+  photos?: Prisma.ProfileCreatephotosInput | string[]
+  primaryPhoto?: string | null
+  createdAt?: Date | string
+  updatedAt?: Date | string
+  user: Prisma.UserCreateNestedOneWithoutProfileInput
+  religion?: Prisma.ReligionCreateNestedOneWithoutProfilesInput
+  caste?: Prisma.CasteCreateNestedOneWithoutProfilesInput
+  denomination?: Prisma.DenominationCreateNestedOneWithoutProfilesInput
+  motherTongue?: Prisma.LanguageCreateNestedOneWithoutProfilesMotherTongueInput
+  rasi?: Prisma.RasiCreateNestedOneWithoutProfilesInput
+  nakshatra?: Prisma.NakshatraCreateNestedOneWithoutProfilesInput
+  country?: Prisma.CountryCreateNestedOneWithoutProfilesInput
+  state?: Prisma.StateCreateNestedOneWithoutProfilesInput
+  city?: Prisma.CityCreateNestedOneWithoutProfilesInput
+  preference?: Prisma.PreferenceCreateNestedOneWithoutProfileInput
+}
+
+export type ProfileUncheckedCreateWithoutKnownLanguagesInput = {
+  id?: string
+  userId: string
+  profileCreatedFor?: $Enums.ProfileCreatedFor | null
+  firstName?: string | null
+  lastName?: string | null
+  gender?: $Enums.Gender | null
+  dateOfBirth?: Date | string | null
+  maritalStatus?: $Enums.MaritalStatus | null
+  numberOfChildren?: number | null
+  childrenLivingWithYou?: boolean | null
+  religionId?: number | null
+  casteId?: number | null
+  communityName?: string | null
+  gothram?: string | null
+  denominationId?: number | null
+  sect?: string | null
+  motherTongueId?: number | null
+  communityPreference?: string | null
+  timeOfBirth?: string | null
+  placeOfBirth?: string | null
+  rasiId?: number | null
+  nakshatraId?: number | null
+  lagna?: string | null
+  dasaBhukti?: string | null
+  horoscopeChart?: string | null
+  chevvaiDosham?: boolean | null
+  starCompatibility?: string | null
+  education?: string | null
+  degree?: string | null
+  fieldOfStudy?: string | null
+  collegeUniversity?: string | null
+  occupation?: string | null
+  jobTitle?: string | null
+  companyName?: string | null
+  industry?: string | null
+  employmentType?: $Enums.EmploymentType | null
+  annualIncome?: string | null
+  workLocation?: string | null
+  familyType?: $Enums.FamilyType | null
+  familyStatus?: $Enums.FamilyStatus | null
+  familyValues?: $Enums.FamilyValues | null
+  fatherName?: string | null
+  fatherOccupation?: string | null
+  motherName?: string | null
+  motherOccupation?: string | null
+  numberOfBrothers?: number | null
+  numberOfSisters?: number | null
+  marriedSiblings?: number | null
+  nativePlace?: string | null
+  familyBackground?: string | null
+  familyLocation?: string | null
+  aboutFamily?: string | null
+  ancestralOrigin?: string | null
+  height?: number | null
+  weight?: string | null
+  bodyType?: $Enums.BodyType | null
+  complexion?: $Enums.Complexion | null
+  bloodGroup?: string | null
+  physicalDisability?: boolean | null
+  physicalDisabilityDetails?: string | null
+  diet?: $Enums.Diet | null
+  smoking?: $Enums.SmokingHabit | null
+  drinking?: $Enums.DrinkingHabit | null
+  fitnessLevel?: string | null
+  hobbiesAndInterests?: string | null
+  hobbies?: string | null
+  interests?: string | null
+  favouriteMusic?: string | null
+  favouriteSports?: string | null
+  favouriteReads?: string | null
+  favouriteMovies?: string | null
+  favouriteCuisine?: string | null
+  countryId?: number | null
+  stateId?: number | null
+  cityId?: number | null
+  currentAddress?: string | null
+  citizenship?: string | null
+  residencyStatus?: string | null
+  bio?: string | null
+  photos?: Prisma.ProfileCreatephotosInput | string[]
+  primaryPhoto?: string | null
+  createdAt?: Date | string
+  updatedAt?: Date | string
+  preference?: Prisma.PreferenceUncheckedCreateNestedOneWithoutProfileInput
+}
+
+export type ProfileCreateOrConnectWithoutKnownLanguagesInput = {
+  where: Prisma.ProfileWhereUniqueInput
+  create: Prisma.XOR<Prisma.ProfileCreateWithoutKnownLanguagesInput, Prisma.ProfileUncheckedCreateWithoutKnownLanguagesInput>
+}
+
+export type ProfileUpsertWithoutKnownLanguagesInput = {
+  update: Prisma.XOR<Prisma.ProfileUpdateWithoutKnownLanguagesInput, Prisma.ProfileUncheckedUpdateWithoutKnownLanguagesInput>
+  create: Prisma.XOR<Prisma.ProfileCreateWithoutKnownLanguagesInput, Prisma.ProfileUncheckedCreateWithoutKnownLanguagesInput>
+  where?: Prisma.ProfileWhereInput
+}
+
+export type ProfileUpdateToOneWithWhereWithoutKnownLanguagesInput = {
+  where?: Prisma.ProfileWhereInput
+  data: Prisma.XOR<Prisma.ProfileUpdateWithoutKnownLanguagesInput, Prisma.ProfileUncheckedUpdateWithoutKnownLanguagesInput>
+}
+
+export type ProfileUpdateWithoutKnownLanguagesInput = {
+  id?: Prisma.StringFieldUpdateOperationsInput | string
+  profileCreatedFor?: Prisma.NullableEnumProfileCreatedForFieldUpdateOperationsInput | $Enums.ProfileCreatedFor | null
+  firstName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  lastName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  gender?: Prisma.NullableEnumGenderFieldUpdateOperationsInput | $Enums.Gender | null
+  dateOfBirth?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  maritalStatus?: Prisma.NullableEnumMaritalStatusFieldUpdateOperationsInput | $Enums.MaritalStatus | null
+  numberOfChildren?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  childrenLivingWithYou?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  communityName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  gothram?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  sect?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  communityPreference?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  timeOfBirth?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  placeOfBirth?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  lagna?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  dasaBhukti?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  horoscopeChart?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  chevvaiDosham?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  starCompatibility?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  education?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  degree?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  fieldOfStudy?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  collegeUniversity?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  occupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  jobTitle?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  companyName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  industry?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  employmentType?: Prisma.NullableEnumEmploymentTypeFieldUpdateOperationsInput | $Enums.EmploymentType | null
+  annualIncome?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  workLocation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyType?: Prisma.NullableEnumFamilyTypeFieldUpdateOperationsInput | $Enums.FamilyType | null
+  familyStatus?: Prisma.NullableEnumFamilyStatusFieldUpdateOperationsInput | $Enums.FamilyStatus | null
+  familyValues?: Prisma.NullableEnumFamilyValuesFieldUpdateOperationsInput | $Enums.FamilyValues | null
+  fatherName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  fatherOccupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  motherName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  motherOccupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  numberOfBrothers?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  numberOfSisters?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  marriedSiblings?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  nativePlace?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyBackground?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyLocation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  aboutFamily?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  ancestralOrigin?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  height?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  weight?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  bodyType?: Prisma.NullableEnumBodyTypeFieldUpdateOperationsInput | $Enums.BodyType | null
+  complexion?: Prisma.NullableEnumComplexionFieldUpdateOperationsInput | $Enums.Complexion | null
+  bloodGroup?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  physicalDisability?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  physicalDisabilityDetails?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  diet?: Prisma.NullableEnumDietFieldUpdateOperationsInput | $Enums.Diet | null
+  smoking?: Prisma.NullableEnumSmokingHabitFieldUpdateOperationsInput | $Enums.SmokingHabit | null
+  drinking?: Prisma.NullableEnumDrinkingHabitFieldUpdateOperationsInput | $Enums.DrinkingHabit | null
+  fitnessLevel?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  hobbiesAndInterests?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  hobbies?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  interests?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteMusic?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteSports?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteReads?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteMovies?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteCuisine?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  currentAddress?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  citizenship?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  residencyStatus?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  bio?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  photos?: Prisma.ProfileUpdatephotosInput | string[]
+  primaryPhoto?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  user?: Prisma.UserUpdateOneRequiredWithoutProfileNestedInput
+  religion?: Prisma.ReligionUpdateOneWithoutProfilesNestedInput
+  caste?: Prisma.CasteUpdateOneWithoutProfilesNestedInput
+  denomination?: Prisma.DenominationUpdateOneWithoutProfilesNestedInput
+  motherTongue?: Prisma.LanguageUpdateOneWithoutProfilesMotherTongueNestedInput
+  rasi?: Prisma.RasiUpdateOneWithoutProfilesNestedInput
+  nakshatra?: Prisma.NakshatraUpdateOneWithoutProfilesNestedInput
+  country?: Prisma.CountryUpdateOneWithoutProfilesNestedInput
+  state?: Prisma.StateUpdateOneWithoutProfilesNestedInput
+  city?: Prisma.CityUpdateOneWithoutProfilesNestedInput
+  preference?: Prisma.PreferenceUpdateOneWithoutProfileNestedInput
+}
+
+export type ProfileUncheckedUpdateWithoutKnownLanguagesInput = {
+  id?: Prisma.StringFieldUpdateOperationsInput | string
+  userId?: Prisma.StringFieldUpdateOperationsInput | string
+  profileCreatedFor?: Prisma.NullableEnumProfileCreatedForFieldUpdateOperationsInput | $Enums.ProfileCreatedFor | null
+  firstName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  lastName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  gender?: Prisma.NullableEnumGenderFieldUpdateOperationsInput | $Enums.Gender | null
+  dateOfBirth?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  maritalStatus?: Prisma.NullableEnumMaritalStatusFieldUpdateOperationsInput | $Enums.MaritalStatus | null
+  numberOfChildren?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  childrenLivingWithYou?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  religionId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  casteId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  communityName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  gothram?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  denominationId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  sect?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  motherTongueId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  communityPreference?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  timeOfBirth?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  placeOfBirth?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  rasiId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  nakshatraId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  lagna?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  dasaBhukti?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  horoscopeChart?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  chevvaiDosham?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  starCompatibility?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  education?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  degree?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  fieldOfStudy?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  collegeUniversity?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  occupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  jobTitle?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  companyName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  industry?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  employmentType?: Prisma.NullableEnumEmploymentTypeFieldUpdateOperationsInput | $Enums.EmploymentType | null
+  annualIncome?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  workLocation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyType?: Prisma.NullableEnumFamilyTypeFieldUpdateOperationsInput | $Enums.FamilyType | null
+  familyStatus?: Prisma.NullableEnumFamilyStatusFieldUpdateOperationsInput | $Enums.FamilyStatus | null
+  familyValues?: Prisma.NullableEnumFamilyValuesFieldUpdateOperationsInput | $Enums.FamilyValues | null
+  fatherName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  fatherOccupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  motherName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  motherOccupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  numberOfBrothers?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  numberOfSisters?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  marriedSiblings?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  nativePlace?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyBackground?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyLocation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  aboutFamily?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  ancestralOrigin?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  height?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  weight?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  bodyType?: Prisma.NullableEnumBodyTypeFieldUpdateOperationsInput | $Enums.BodyType | null
+  complexion?: Prisma.NullableEnumComplexionFieldUpdateOperationsInput | $Enums.Complexion | null
+  bloodGroup?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  physicalDisability?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  physicalDisabilityDetails?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  diet?: Prisma.NullableEnumDietFieldUpdateOperationsInput | $Enums.Diet | null
+  smoking?: Prisma.NullableEnumSmokingHabitFieldUpdateOperationsInput | $Enums.SmokingHabit | null
+  drinking?: Prisma.NullableEnumDrinkingHabitFieldUpdateOperationsInput | $Enums.DrinkingHabit | null
+  fitnessLevel?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  hobbiesAndInterests?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  hobbies?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  interests?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteMusic?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteSports?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteReads?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteMovies?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteCuisine?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  countryId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  stateId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  cityId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  currentAddress?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  citizenship?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  residencyStatus?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   bio?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   photos?: Prisma.ProfileUpdatephotosInput | string[]
   primaryPhoto?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
@@ -867,46 +5333,176 @@ export type ProfileUncheckedUpdateWithoutUserInput = {
 
 export type ProfileCreateWithoutPreferenceInput = {
   id?: string
-  age?: number | null
+  profileCreatedFor?: $Enums.ProfileCreatedFor | null
+  firstName?: string | null
+  lastName?: string | null
   gender?: $Enums.Gender | null
-  religion?: $Enums.Religion | null
-  denomination?: $Enums.ChristianDenomination | null
-  caste?: string | null
-  motherTongue?: $Enums.Language | null
+  dateOfBirth?: Date | string | null
+  maritalStatus?: $Enums.MaritalStatus | null
+  numberOfChildren?: number | null
+  childrenLivingWithYou?: boolean | null
+  communityName?: string | null
+  gothram?: string | null
+  sect?: string | null
+  communityPreference?: string | null
+  timeOfBirth?: string | null
+  placeOfBirth?: string | null
+  lagna?: string | null
+  dasaBhukti?: string | null
+  horoscopeChart?: string | null
+  chevvaiDosham?: boolean | null
+  starCompatibility?: string | null
   education?: string | null
+  degree?: string | null
+  fieldOfStudy?: string | null
+  collegeUniversity?: string | null
   occupation?: string | null
+  jobTitle?: string | null
+  companyName?: string | null
+  industry?: string | null
+  employmentType?: $Enums.EmploymentType | null
   annualIncome?: string | null
-  city?: string | null
-  state?: string | null
-  country?: string
+  workLocation?: string | null
+  familyType?: $Enums.FamilyType | null
+  familyStatus?: $Enums.FamilyStatus | null
+  familyValues?: $Enums.FamilyValues | null
+  fatherName?: string | null
+  fatherOccupation?: string | null
+  motherName?: string | null
+  motherOccupation?: string | null
+  numberOfBrothers?: number | null
+  numberOfSisters?: number | null
+  marriedSiblings?: number | null
+  nativePlace?: string | null
+  familyBackground?: string | null
+  familyLocation?: string | null
+  aboutFamily?: string | null
+  ancestralOrigin?: string | null
+  height?: number | null
+  weight?: string | null
+  bodyType?: $Enums.BodyType | null
+  complexion?: $Enums.Complexion | null
+  bloodGroup?: string | null
+  physicalDisability?: boolean | null
+  physicalDisabilityDetails?: string | null
+  diet?: $Enums.Diet | null
+  smoking?: $Enums.SmokingHabit | null
+  drinking?: $Enums.DrinkingHabit | null
+  fitnessLevel?: string | null
+  hobbiesAndInterests?: string | null
+  hobbies?: string | null
+  interests?: string | null
+  favouriteMusic?: string | null
+  favouriteSports?: string | null
+  favouriteReads?: string | null
+  favouriteMovies?: string | null
+  favouriteCuisine?: string | null
+  currentAddress?: string | null
+  citizenship?: string | null
+  residencyStatus?: string | null
   bio?: string | null
   photos?: Prisma.ProfileCreatephotosInput | string[]
   primaryPhoto?: string | null
   createdAt?: Date | string
   updatedAt?: Date | string
   user: Prisma.UserCreateNestedOneWithoutProfileInput
+  religion?: Prisma.ReligionCreateNestedOneWithoutProfilesInput
+  caste?: Prisma.CasteCreateNestedOneWithoutProfilesInput
+  denomination?: Prisma.DenominationCreateNestedOneWithoutProfilesInput
+  motherTongue?: Prisma.LanguageCreateNestedOneWithoutProfilesMotherTongueInput
+  knownLanguages?: Prisma.ProfileLanguageCreateNestedManyWithoutProfileInput
+  rasi?: Prisma.RasiCreateNestedOneWithoutProfilesInput
+  nakshatra?: Prisma.NakshatraCreateNestedOneWithoutProfilesInput
+  country?: Prisma.CountryCreateNestedOneWithoutProfilesInput
+  state?: Prisma.StateCreateNestedOneWithoutProfilesInput
+  city?: Prisma.CityCreateNestedOneWithoutProfilesInput
 }
 
 export type ProfileUncheckedCreateWithoutPreferenceInput = {
   id?: string
   userId: string
-  age?: number | null
+  profileCreatedFor?: $Enums.ProfileCreatedFor | null
+  firstName?: string | null
+  lastName?: string | null
   gender?: $Enums.Gender | null
-  religion?: $Enums.Religion | null
-  denomination?: $Enums.ChristianDenomination | null
-  caste?: string | null
-  motherTongue?: $Enums.Language | null
+  dateOfBirth?: Date | string | null
+  maritalStatus?: $Enums.MaritalStatus | null
+  numberOfChildren?: number | null
+  childrenLivingWithYou?: boolean | null
+  religionId?: number | null
+  casteId?: number | null
+  communityName?: string | null
+  gothram?: string | null
+  denominationId?: number | null
+  sect?: string | null
+  motherTongueId?: number | null
+  communityPreference?: string | null
+  timeOfBirth?: string | null
+  placeOfBirth?: string | null
+  rasiId?: number | null
+  nakshatraId?: number | null
+  lagna?: string | null
+  dasaBhukti?: string | null
+  horoscopeChart?: string | null
+  chevvaiDosham?: boolean | null
+  starCompatibility?: string | null
   education?: string | null
+  degree?: string | null
+  fieldOfStudy?: string | null
+  collegeUniversity?: string | null
   occupation?: string | null
+  jobTitle?: string | null
+  companyName?: string | null
+  industry?: string | null
+  employmentType?: $Enums.EmploymentType | null
   annualIncome?: string | null
-  city?: string | null
-  state?: string | null
-  country?: string
+  workLocation?: string | null
+  familyType?: $Enums.FamilyType | null
+  familyStatus?: $Enums.FamilyStatus | null
+  familyValues?: $Enums.FamilyValues | null
+  fatherName?: string | null
+  fatherOccupation?: string | null
+  motherName?: string | null
+  motherOccupation?: string | null
+  numberOfBrothers?: number | null
+  numberOfSisters?: number | null
+  marriedSiblings?: number | null
+  nativePlace?: string | null
+  familyBackground?: string | null
+  familyLocation?: string | null
+  aboutFamily?: string | null
+  ancestralOrigin?: string | null
+  height?: number | null
+  weight?: string | null
+  bodyType?: $Enums.BodyType | null
+  complexion?: $Enums.Complexion | null
+  bloodGroup?: string | null
+  physicalDisability?: boolean | null
+  physicalDisabilityDetails?: string | null
+  diet?: $Enums.Diet | null
+  smoking?: $Enums.SmokingHabit | null
+  drinking?: $Enums.DrinkingHabit | null
+  fitnessLevel?: string | null
+  hobbiesAndInterests?: string | null
+  hobbies?: string | null
+  interests?: string | null
+  favouriteMusic?: string | null
+  favouriteSports?: string | null
+  favouriteReads?: string | null
+  favouriteMovies?: string | null
+  favouriteCuisine?: string | null
+  countryId?: number | null
+  stateId?: number | null
+  cityId?: number | null
+  currentAddress?: string | null
+  citizenship?: string | null
+  residencyStatus?: string | null
   bio?: string | null
   photos?: Prisma.ProfileCreatephotosInput | string[]
   primaryPhoto?: string | null
   createdAt?: Date | string
   updatedAt?: Date | string
+  knownLanguages?: Prisma.ProfileLanguageUncheckedCreateNestedManyWithoutProfileInput
 }
 
 export type ProfileCreateOrConnectWithoutPreferenceInput = {
@@ -927,41 +5523,3267 @@ export type ProfileUpdateToOneWithWhereWithoutPreferenceInput = {
 
 export type ProfileUpdateWithoutPreferenceInput = {
   id?: Prisma.StringFieldUpdateOperationsInput | string
-  age?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  profileCreatedFor?: Prisma.NullableEnumProfileCreatedForFieldUpdateOperationsInput | $Enums.ProfileCreatedFor | null
+  firstName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  lastName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   gender?: Prisma.NullableEnumGenderFieldUpdateOperationsInput | $Enums.Gender | null
-  religion?: Prisma.NullableEnumReligionFieldUpdateOperationsInput | $Enums.Religion | null
-  denomination?: Prisma.NullableEnumChristianDenominationFieldUpdateOperationsInput | $Enums.ChristianDenomination | null
-  caste?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  motherTongue?: Prisma.NullableEnumLanguageFieldUpdateOperationsInput | $Enums.Language | null
+  dateOfBirth?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  maritalStatus?: Prisma.NullableEnumMaritalStatusFieldUpdateOperationsInput | $Enums.MaritalStatus | null
+  numberOfChildren?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  childrenLivingWithYou?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  communityName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  gothram?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  sect?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  communityPreference?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  timeOfBirth?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  placeOfBirth?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  lagna?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  dasaBhukti?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  horoscopeChart?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  chevvaiDosham?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  starCompatibility?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   education?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  degree?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  fieldOfStudy?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  collegeUniversity?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   occupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  jobTitle?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  companyName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  industry?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  employmentType?: Prisma.NullableEnumEmploymentTypeFieldUpdateOperationsInput | $Enums.EmploymentType | null
   annualIncome?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  city?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  state?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  country?: Prisma.StringFieldUpdateOperationsInput | string
+  workLocation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyType?: Prisma.NullableEnumFamilyTypeFieldUpdateOperationsInput | $Enums.FamilyType | null
+  familyStatus?: Prisma.NullableEnumFamilyStatusFieldUpdateOperationsInput | $Enums.FamilyStatus | null
+  familyValues?: Prisma.NullableEnumFamilyValuesFieldUpdateOperationsInput | $Enums.FamilyValues | null
+  fatherName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  fatherOccupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  motherName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  motherOccupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  numberOfBrothers?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  numberOfSisters?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  marriedSiblings?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  nativePlace?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyBackground?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyLocation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  aboutFamily?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  ancestralOrigin?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  height?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  weight?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  bodyType?: Prisma.NullableEnumBodyTypeFieldUpdateOperationsInput | $Enums.BodyType | null
+  complexion?: Prisma.NullableEnumComplexionFieldUpdateOperationsInput | $Enums.Complexion | null
+  bloodGroup?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  physicalDisability?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  physicalDisabilityDetails?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  diet?: Prisma.NullableEnumDietFieldUpdateOperationsInput | $Enums.Diet | null
+  smoking?: Prisma.NullableEnumSmokingHabitFieldUpdateOperationsInput | $Enums.SmokingHabit | null
+  drinking?: Prisma.NullableEnumDrinkingHabitFieldUpdateOperationsInput | $Enums.DrinkingHabit | null
+  fitnessLevel?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  hobbiesAndInterests?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  hobbies?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  interests?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteMusic?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteSports?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteReads?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteMovies?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteCuisine?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  currentAddress?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  citizenship?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  residencyStatus?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   bio?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   photos?: Prisma.ProfileUpdatephotosInput | string[]
   primaryPhoto?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   user?: Prisma.UserUpdateOneRequiredWithoutProfileNestedInput
+  religion?: Prisma.ReligionUpdateOneWithoutProfilesNestedInput
+  caste?: Prisma.CasteUpdateOneWithoutProfilesNestedInput
+  denomination?: Prisma.DenominationUpdateOneWithoutProfilesNestedInput
+  motherTongue?: Prisma.LanguageUpdateOneWithoutProfilesMotherTongueNestedInput
+  knownLanguages?: Prisma.ProfileLanguageUpdateManyWithoutProfileNestedInput
+  rasi?: Prisma.RasiUpdateOneWithoutProfilesNestedInput
+  nakshatra?: Prisma.NakshatraUpdateOneWithoutProfilesNestedInput
+  country?: Prisma.CountryUpdateOneWithoutProfilesNestedInput
+  state?: Prisma.StateUpdateOneWithoutProfilesNestedInput
+  city?: Prisma.CityUpdateOneWithoutProfilesNestedInput
 }
 
 export type ProfileUncheckedUpdateWithoutPreferenceInput = {
   id?: Prisma.StringFieldUpdateOperationsInput | string
   userId?: Prisma.StringFieldUpdateOperationsInput | string
-  age?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  profileCreatedFor?: Prisma.NullableEnumProfileCreatedForFieldUpdateOperationsInput | $Enums.ProfileCreatedFor | null
+  firstName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  lastName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   gender?: Prisma.NullableEnumGenderFieldUpdateOperationsInput | $Enums.Gender | null
-  religion?: Prisma.NullableEnumReligionFieldUpdateOperationsInput | $Enums.Religion | null
-  denomination?: Prisma.NullableEnumChristianDenominationFieldUpdateOperationsInput | $Enums.ChristianDenomination | null
-  caste?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  motherTongue?: Prisma.NullableEnumLanguageFieldUpdateOperationsInput | $Enums.Language | null
+  dateOfBirth?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  maritalStatus?: Prisma.NullableEnumMaritalStatusFieldUpdateOperationsInput | $Enums.MaritalStatus | null
+  numberOfChildren?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  childrenLivingWithYou?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  religionId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  casteId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  communityName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  gothram?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  denominationId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  sect?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  motherTongueId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  communityPreference?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  timeOfBirth?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  placeOfBirth?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  rasiId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  nakshatraId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  lagna?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  dasaBhukti?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  horoscopeChart?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  chevvaiDosham?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  starCompatibility?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   education?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  degree?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  fieldOfStudy?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  collegeUniversity?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   occupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  jobTitle?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  companyName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  industry?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  employmentType?: Prisma.NullableEnumEmploymentTypeFieldUpdateOperationsInput | $Enums.EmploymentType | null
   annualIncome?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  city?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  state?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
-  country?: Prisma.StringFieldUpdateOperationsInput | string
+  workLocation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyType?: Prisma.NullableEnumFamilyTypeFieldUpdateOperationsInput | $Enums.FamilyType | null
+  familyStatus?: Prisma.NullableEnumFamilyStatusFieldUpdateOperationsInput | $Enums.FamilyStatus | null
+  familyValues?: Prisma.NullableEnumFamilyValuesFieldUpdateOperationsInput | $Enums.FamilyValues | null
+  fatherName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  fatherOccupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  motherName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  motherOccupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  numberOfBrothers?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  numberOfSisters?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  marriedSiblings?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  nativePlace?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyBackground?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyLocation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  aboutFamily?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  ancestralOrigin?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  height?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  weight?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  bodyType?: Prisma.NullableEnumBodyTypeFieldUpdateOperationsInput | $Enums.BodyType | null
+  complexion?: Prisma.NullableEnumComplexionFieldUpdateOperationsInput | $Enums.Complexion | null
+  bloodGroup?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  physicalDisability?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  physicalDisabilityDetails?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  diet?: Prisma.NullableEnumDietFieldUpdateOperationsInput | $Enums.Diet | null
+  smoking?: Prisma.NullableEnumSmokingHabitFieldUpdateOperationsInput | $Enums.SmokingHabit | null
+  drinking?: Prisma.NullableEnumDrinkingHabitFieldUpdateOperationsInput | $Enums.DrinkingHabit | null
+  fitnessLevel?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  hobbiesAndInterests?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  hobbies?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  interests?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteMusic?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteSports?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteReads?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteMovies?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteCuisine?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  countryId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  stateId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  cityId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  currentAddress?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  citizenship?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  residencyStatus?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  bio?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  photos?: Prisma.ProfileUpdatephotosInput | string[]
+  primaryPhoto?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  knownLanguages?: Prisma.ProfileLanguageUncheckedUpdateManyWithoutProfileNestedInput
+}
+
+export type ProfileCreateManyReligionInput = {
+  id?: string
+  userId: string
+  profileCreatedFor?: $Enums.ProfileCreatedFor | null
+  firstName?: string | null
+  lastName?: string | null
+  gender?: $Enums.Gender | null
+  dateOfBirth?: Date | string | null
+  maritalStatus?: $Enums.MaritalStatus | null
+  numberOfChildren?: number | null
+  childrenLivingWithYou?: boolean | null
+  casteId?: number | null
+  communityName?: string | null
+  gothram?: string | null
+  denominationId?: number | null
+  sect?: string | null
+  motherTongueId?: number | null
+  communityPreference?: string | null
+  timeOfBirth?: string | null
+  placeOfBirth?: string | null
+  rasiId?: number | null
+  nakshatraId?: number | null
+  lagna?: string | null
+  dasaBhukti?: string | null
+  horoscopeChart?: string | null
+  chevvaiDosham?: boolean | null
+  starCompatibility?: string | null
+  education?: string | null
+  degree?: string | null
+  fieldOfStudy?: string | null
+  collegeUniversity?: string | null
+  occupation?: string | null
+  jobTitle?: string | null
+  companyName?: string | null
+  industry?: string | null
+  employmentType?: $Enums.EmploymentType | null
+  annualIncome?: string | null
+  workLocation?: string | null
+  familyType?: $Enums.FamilyType | null
+  familyStatus?: $Enums.FamilyStatus | null
+  familyValues?: $Enums.FamilyValues | null
+  fatherName?: string | null
+  fatherOccupation?: string | null
+  motherName?: string | null
+  motherOccupation?: string | null
+  numberOfBrothers?: number | null
+  numberOfSisters?: number | null
+  marriedSiblings?: number | null
+  nativePlace?: string | null
+  familyBackground?: string | null
+  familyLocation?: string | null
+  aboutFamily?: string | null
+  ancestralOrigin?: string | null
+  height?: number | null
+  weight?: string | null
+  bodyType?: $Enums.BodyType | null
+  complexion?: $Enums.Complexion | null
+  bloodGroup?: string | null
+  physicalDisability?: boolean | null
+  physicalDisabilityDetails?: string | null
+  diet?: $Enums.Diet | null
+  smoking?: $Enums.SmokingHabit | null
+  drinking?: $Enums.DrinkingHabit | null
+  fitnessLevel?: string | null
+  hobbiesAndInterests?: string | null
+  hobbies?: string | null
+  interests?: string | null
+  favouriteMusic?: string | null
+  favouriteSports?: string | null
+  favouriteReads?: string | null
+  favouriteMovies?: string | null
+  favouriteCuisine?: string | null
+  countryId?: number | null
+  stateId?: number | null
+  cityId?: number | null
+  currentAddress?: string | null
+  citizenship?: string | null
+  residencyStatus?: string | null
+  bio?: string | null
+  photos?: Prisma.ProfileCreatephotosInput | string[]
+  primaryPhoto?: string | null
+  createdAt?: Date | string
+  updatedAt?: Date | string
+}
+
+export type ProfileUpdateWithoutReligionInput = {
+  id?: Prisma.StringFieldUpdateOperationsInput | string
+  profileCreatedFor?: Prisma.NullableEnumProfileCreatedForFieldUpdateOperationsInput | $Enums.ProfileCreatedFor | null
+  firstName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  lastName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  gender?: Prisma.NullableEnumGenderFieldUpdateOperationsInput | $Enums.Gender | null
+  dateOfBirth?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  maritalStatus?: Prisma.NullableEnumMaritalStatusFieldUpdateOperationsInput | $Enums.MaritalStatus | null
+  numberOfChildren?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  childrenLivingWithYou?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  communityName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  gothram?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  sect?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  communityPreference?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  timeOfBirth?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  placeOfBirth?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  lagna?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  dasaBhukti?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  horoscopeChart?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  chevvaiDosham?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  starCompatibility?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  education?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  degree?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  fieldOfStudy?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  collegeUniversity?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  occupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  jobTitle?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  companyName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  industry?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  employmentType?: Prisma.NullableEnumEmploymentTypeFieldUpdateOperationsInput | $Enums.EmploymentType | null
+  annualIncome?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  workLocation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyType?: Prisma.NullableEnumFamilyTypeFieldUpdateOperationsInput | $Enums.FamilyType | null
+  familyStatus?: Prisma.NullableEnumFamilyStatusFieldUpdateOperationsInput | $Enums.FamilyStatus | null
+  familyValues?: Prisma.NullableEnumFamilyValuesFieldUpdateOperationsInput | $Enums.FamilyValues | null
+  fatherName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  fatherOccupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  motherName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  motherOccupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  numberOfBrothers?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  numberOfSisters?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  marriedSiblings?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  nativePlace?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyBackground?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyLocation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  aboutFamily?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  ancestralOrigin?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  height?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  weight?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  bodyType?: Prisma.NullableEnumBodyTypeFieldUpdateOperationsInput | $Enums.BodyType | null
+  complexion?: Prisma.NullableEnumComplexionFieldUpdateOperationsInput | $Enums.Complexion | null
+  bloodGroup?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  physicalDisability?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  physicalDisabilityDetails?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  diet?: Prisma.NullableEnumDietFieldUpdateOperationsInput | $Enums.Diet | null
+  smoking?: Prisma.NullableEnumSmokingHabitFieldUpdateOperationsInput | $Enums.SmokingHabit | null
+  drinking?: Prisma.NullableEnumDrinkingHabitFieldUpdateOperationsInput | $Enums.DrinkingHabit | null
+  fitnessLevel?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  hobbiesAndInterests?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  hobbies?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  interests?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteMusic?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteSports?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteReads?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteMovies?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteCuisine?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  currentAddress?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  citizenship?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  residencyStatus?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  bio?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  photos?: Prisma.ProfileUpdatephotosInput | string[]
+  primaryPhoto?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  user?: Prisma.UserUpdateOneRequiredWithoutProfileNestedInput
+  caste?: Prisma.CasteUpdateOneWithoutProfilesNestedInput
+  denomination?: Prisma.DenominationUpdateOneWithoutProfilesNestedInput
+  motherTongue?: Prisma.LanguageUpdateOneWithoutProfilesMotherTongueNestedInput
+  knownLanguages?: Prisma.ProfileLanguageUpdateManyWithoutProfileNestedInput
+  rasi?: Prisma.RasiUpdateOneWithoutProfilesNestedInput
+  nakshatra?: Prisma.NakshatraUpdateOneWithoutProfilesNestedInput
+  country?: Prisma.CountryUpdateOneWithoutProfilesNestedInput
+  state?: Prisma.StateUpdateOneWithoutProfilesNestedInput
+  city?: Prisma.CityUpdateOneWithoutProfilesNestedInput
+  preference?: Prisma.PreferenceUpdateOneWithoutProfileNestedInput
+}
+
+export type ProfileUncheckedUpdateWithoutReligionInput = {
+  id?: Prisma.StringFieldUpdateOperationsInput | string
+  userId?: Prisma.StringFieldUpdateOperationsInput | string
+  profileCreatedFor?: Prisma.NullableEnumProfileCreatedForFieldUpdateOperationsInput | $Enums.ProfileCreatedFor | null
+  firstName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  lastName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  gender?: Prisma.NullableEnumGenderFieldUpdateOperationsInput | $Enums.Gender | null
+  dateOfBirth?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  maritalStatus?: Prisma.NullableEnumMaritalStatusFieldUpdateOperationsInput | $Enums.MaritalStatus | null
+  numberOfChildren?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  childrenLivingWithYou?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  casteId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  communityName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  gothram?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  denominationId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  sect?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  motherTongueId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  communityPreference?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  timeOfBirth?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  placeOfBirth?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  rasiId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  nakshatraId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  lagna?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  dasaBhukti?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  horoscopeChart?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  chevvaiDosham?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  starCompatibility?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  education?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  degree?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  fieldOfStudy?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  collegeUniversity?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  occupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  jobTitle?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  companyName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  industry?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  employmentType?: Prisma.NullableEnumEmploymentTypeFieldUpdateOperationsInput | $Enums.EmploymentType | null
+  annualIncome?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  workLocation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyType?: Prisma.NullableEnumFamilyTypeFieldUpdateOperationsInput | $Enums.FamilyType | null
+  familyStatus?: Prisma.NullableEnumFamilyStatusFieldUpdateOperationsInput | $Enums.FamilyStatus | null
+  familyValues?: Prisma.NullableEnumFamilyValuesFieldUpdateOperationsInput | $Enums.FamilyValues | null
+  fatherName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  fatherOccupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  motherName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  motherOccupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  numberOfBrothers?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  numberOfSisters?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  marriedSiblings?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  nativePlace?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyBackground?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyLocation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  aboutFamily?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  ancestralOrigin?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  height?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  weight?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  bodyType?: Prisma.NullableEnumBodyTypeFieldUpdateOperationsInput | $Enums.BodyType | null
+  complexion?: Prisma.NullableEnumComplexionFieldUpdateOperationsInput | $Enums.Complexion | null
+  bloodGroup?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  physicalDisability?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  physicalDisabilityDetails?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  diet?: Prisma.NullableEnumDietFieldUpdateOperationsInput | $Enums.Diet | null
+  smoking?: Prisma.NullableEnumSmokingHabitFieldUpdateOperationsInput | $Enums.SmokingHabit | null
+  drinking?: Prisma.NullableEnumDrinkingHabitFieldUpdateOperationsInput | $Enums.DrinkingHabit | null
+  fitnessLevel?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  hobbiesAndInterests?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  hobbies?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  interests?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteMusic?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteSports?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteReads?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteMovies?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteCuisine?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  countryId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  stateId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  cityId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  currentAddress?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  citizenship?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  residencyStatus?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  bio?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  photos?: Prisma.ProfileUpdatephotosInput | string[]
+  primaryPhoto?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  knownLanguages?: Prisma.ProfileLanguageUncheckedUpdateManyWithoutProfileNestedInput
+  preference?: Prisma.PreferenceUncheckedUpdateOneWithoutProfileNestedInput
+}
+
+export type ProfileUncheckedUpdateManyWithoutReligionInput = {
+  id?: Prisma.StringFieldUpdateOperationsInput | string
+  userId?: Prisma.StringFieldUpdateOperationsInput | string
+  profileCreatedFor?: Prisma.NullableEnumProfileCreatedForFieldUpdateOperationsInput | $Enums.ProfileCreatedFor | null
+  firstName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  lastName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  gender?: Prisma.NullableEnumGenderFieldUpdateOperationsInput | $Enums.Gender | null
+  dateOfBirth?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  maritalStatus?: Prisma.NullableEnumMaritalStatusFieldUpdateOperationsInput | $Enums.MaritalStatus | null
+  numberOfChildren?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  childrenLivingWithYou?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  casteId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  communityName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  gothram?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  denominationId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  sect?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  motherTongueId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  communityPreference?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  timeOfBirth?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  placeOfBirth?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  rasiId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  nakshatraId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  lagna?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  dasaBhukti?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  horoscopeChart?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  chevvaiDosham?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  starCompatibility?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  education?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  degree?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  fieldOfStudy?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  collegeUniversity?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  occupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  jobTitle?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  companyName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  industry?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  employmentType?: Prisma.NullableEnumEmploymentTypeFieldUpdateOperationsInput | $Enums.EmploymentType | null
+  annualIncome?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  workLocation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyType?: Prisma.NullableEnumFamilyTypeFieldUpdateOperationsInput | $Enums.FamilyType | null
+  familyStatus?: Prisma.NullableEnumFamilyStatusFieldUpdateOperationsInput | $Enums.FamilyStatus | null
+  familyValues?: Prisma.NullableEnumFamilyValuesFieldUpdateOperationsInput | $Enums.FamilyValues | null
+  fatherName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  fatherOccupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  motherName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  motherOccupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  numberOfBrothers?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  numberOfSisters?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  marriedSiblings?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  nativePlace?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyBackground?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyLocation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  aboutFamily?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  ancestralOrigin?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  height?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  weight?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  bodyType?: Prisma.NullableEnumBodyTypeFieldUpdateOperationsInput | $Enums.BodyType | null
+  complexion?: Prisma.NullableEnumComplexionFieldUpdateOperationsInput | $Enums.Complexion | null
+  bloodGroup?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  physicalDisability?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  physicalDisabilityDetails?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  diet?: Prisma.NullableEnumDietFieldUpdateOperationsInput | $Enums.Diet | null
+  smoking?: Prisma.NullableEnumSmokingHabitFieldUpdateOperationsInput | $Enums.SmokingHabit | null
+  drinking?: Prisma.NullableEnumDrinkingHabitFieldUpdateOperationsInput | $Enums.DrinkingHabit | null
+  fitnessLevel?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  hobbiesAndInterests?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  hobbies?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  interests?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteMusic?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteSports?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteReads?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteMovies?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteCuisine?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  countryId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  stateId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  cityId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  currentAddress?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  citizenship?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  residencyStatus?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  bio?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  photos?: Prisma.ProfileUpdatephotosInput | string[]
+  primaryPhoto?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+}
+
+export type ProfileCreateManyDenominationInput = {
+  id?: string
+  userId: string
+  profileCreatedFor?: $Enums.ProfileCreatedFor | null
+  firstName?: string | null
+  lastName?: string | null
+  gender?: $Enums.Gender | null
+  dateOfBirth?: Date | string | null
+  maritalStatus?: $Enums.MaritalStatus | null
+  numberOfChildren?: number | null
+  childrenLivingWithYou?: boolean | null
+  religionId?: number | null
+  casteId?: number | null
+  communityName?: string | null
+  gothram?: string | null
+  sect?: string | null
+  motherTongueId?: number | null
+  communityPreference?: string | null
+  timeOfBirth?: string | null
+  placeOfBirth?: string | null
+  rasiId?: number | null
+  nakshatraId?: number | null
+  lagna?: string | null
+  dasaBhukti?: string | null
+  horoscopeChart?: string | null
+  chevvaiDosham?: boolean | null
+  starCompatibility?: string | null
+  education?: string | null
+  degree?: string | null
+  fieldOfStudy?: string | null
+  collegeUniversity?: string | null
+  occupation?: string | null
+  jobTitle?: string | null
+  companyName?: string | null
+  industry?: string | null
+  employmentType?: $Enums.EmploymentType | null
+  annualIncome?: string | null
+  workLocation?: string | null
+  familyType?: $Enums.FamilyType | null
+  familyStatus?: $Enums.FamilyStatus | null
+  familyValues?: $Enums.FamilyValues | null
+  fatherName?: string | null
+  fatherOccupation?: string | null
+  motherName?: string | null
+  motherOccupation?: string | null
+  numberOfBrothers?: number | null
+  numberOfSisters?: number | null
+  marriedSiblings?: number | null
+  nativePlace?: string | null
+  familyBackground?: string | null
+  familyLocation?: string | null
+  aboutFamily?: string | null
+  ancestralOrigin?: string | null
+  height?: number | null
+  weight?: string | null
+  bodyType?: $Enums.BodyType | null
+  complexion?: $Enums.Complexion | null
+  bloodGroup?: string | null
+  physicalDisability?: boolean | null
+  physicalDisabilityDetails?: string | null
+  diet?: $Enums.Diet | null
+  smoking?: $Enums.SmokingHabit | null
+  drinking?: $Enums.DrinkingHabit | null
+  fitnessLevel?: string | null
+  hobbiesAndInterests?: string | null
+  hobbies?: string | null
+  interests?: string | null
+  favouriteMusic?: string | null
+  favouriteSports?: string | null
+  favouriteReads?: string | null
+  favouriteMovies?: string | null
+  favouriteCuisine?: string | null
+  countryId?: number | null
+  stateId?: number | null
+  cityId?: number | null
+  currentAddress?: string | null
+  citizenship?: string | null
+  residencyStatus?: string | null
+  bio?: string | null
+  photos?: Prisma.ProfileCreatephotosInput | string[]
+  primaryPhoto?: string | null
+  createdAt?: Date | string
+  updatedAt?: Date | string
+}
+
+export type ProfileUpdateWithoutDenominationInput = {
+  id?: Prisma.StringFieldUpdateOperationsInput | string
+  profileCreatedFor?: Prisma.NullableEnumProfileCreatedForFieldUpdateOperationsInput | $Enums.ProfileCreatedFor | null
+  firstName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  lastName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  gender?: Prisma.NullableEnumGenderFieldUpdateOperationsInput | $Enums.Gender | null
+  dateOfBirth?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  maritalStatus?: Prisma.NullableEnumMaritalStatusFieldUpdateOperationsInput | $Enums.MaritalStatus | null
+  numberOfChildren?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  childrenLivingWithYou?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  communityName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  gothram?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  sect?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  communityPreference?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  timeOfBirth?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  placeOfBirth?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  lagna?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  dasaBhukti?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  horoscopeChart?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  chevvaiDosham?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  starCompatibility?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  education?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  degree?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  fieldOfStudy?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  collegeUniversity?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  occupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  jobTitle?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  companyName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  industry?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  employmentType?: Prisma.NullableEnumEmploymentTypeFieldUpdateOperationsInput | $Enums.EmploymentType | null
+  annualIncome?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  workLocation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyType?: Prisma.NullableEnumFamilyTypeFieldUpdateOperationsInput | $Enums.FamilyType | null
+  familyStatus?: Prisma.NullableEnumFamilyStatusFieldUpdateOperationsInput | $Enums.FamilyStatus | null
+  familyValues?: Prisma.NullableEnumFamilyValuesFieldUpdateOperationsInput | $Enums.FamilyValues | null
+  fatherName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  fatherOccupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  motherName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  motherOccupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  numberOfBrothers?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  numberOfSisters?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  marriedSiblings?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  nativePlace?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyBackground?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyLocation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  aboutFamily?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  ancestralOrigin?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  height?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  weight?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  bodyType?: Prisma.NullableEnumBodyTypeFieldUpdateOperationsInput | $Enums.BodyType | null
+  complexion?: Prisma.NullableEnumComplexionFieldUpdateOperationsInput | $Enums.Complexion | null
+  bloodGroup?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  physicalDisability?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  physicalDisabilityDetails?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  diet?: Prisma.NullableEnumDietFieldUpdateOperationsInput | $Enums.Diet | null
+  smoking?: Prisma.NullableEnumSmokingHabitFieldUpdateOperationsInput | $Enums.SmokingHabit | null
+  drinking?: Prisma.NullableEnumDrinkingHabitFieldUpdateOperationsInput | $Enums.DrinkingHabit | null
+  fitnessLevel?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  hobbiesAndInterests?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  hobbies?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  interests?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteMusic?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteSports?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteReads?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteMovies?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteCuisine?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  currentAddress?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  citizenship?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  residencyStatus?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  bio?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  photos?: Prisma.ProfileUpdatephotosInput | string[]
+  primaryPhoto?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  user?: Prisma.UserUpdateOneRequiredWithoutProfileNestedInput
+  religion?: Prisma.ReligionUpdateOneWithoutProfilesNestedInput
+  caste?: Prisma.CasteUpdateOneWithoutProfilesNestedInput
+  motherTongue?: Prisma.LanguageUpdateOneWithoutProfilesMotherTongueNestedInput
+  knownLanguages?: Prisma.ProfileLanguageUpdateManyWithoutProfileNestedInput
+  rasi?: Prisma.RasiUpdateOneWithoutProfilesNestedInput
+  nakshatra?: Prisma.NakshatraUpdateOneWithoutProfilesNestedInput
+  country?: Prisma.CountryUpdateOneWithoutProfilesNestedInput
+  state?: Prisma.StateUpdateOneWithoutProfilesNestedInput
+  city?: Prisma.CityUpdateOneWithoutProfilesNestedInput
+  preference?: Prisma.PreferenceUpdateOneWithoutProfileNestedInput
+}
+
+export type ProfileUncheckedUpdateWithoutDenominationInput = {
+  id?: Prisma.StringFieldUpdateOperationsInput | string
+  userId?: Prisma.StringFieldUpdateOperationsInput | string
+  profileCreatedFor?: Prisma.NullableEnumProfileCreatedForFieldUpdateOperationsInput | $Enums.ProfileCreatedFor | null
+  firstName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  lastName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  gender?: Prisma.NullableEnumGenderFieldUpdateOperationsInput | $Enums.Gender | null
+  dateOfBirth?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  maritalStatus?: Prisma.NullableEnumMaritalStatusFieldUpdateOperationsInput | $Enums.MaritalStatus | null
+  numberOfChildren?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  childrenLivingWithYou?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  religionId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  casteId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  communityName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  gothram?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  sect?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  motherTongueId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  communityPreference?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  timeOfBirth?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  placeOfBirth?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  rasiId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  nakshatraId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  lagna?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  dasaBhukti?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  horoscopeChart?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  chevvaiDosham?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  starCompatibility?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  education?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  degree?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  fieldOfStudy?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  collegeUniversity?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  occupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  jobTitle?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  companyName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  industry?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  employmentType?: Prisma.NullableEnumEmploymentTypeFieldUpdateOperationsInput | $Enums.EmploymentType | null
+  annualIncome?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  workLocation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyType?: Prisma.NullableEnumFamilyTypeFieldUpdateOperationsInput | $Enums.FamilyType | null
+  familyStatus?: Prisma.NullableEnumFamilyStatusFieldUpdateOperationsInput | $Enums.FamilyStatus | null
+  familyValues?: Prisma.NullableEnumFamilyValuesFieldUpdateOperationsInput | $Enums.FamilyValues | null
+  fatherName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  fatherOccupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  motherName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  motherOccupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  numberOfBrothers?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  numberOfSisters?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  marriedSiblings?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  nativePlace?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyBackground?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyLocation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  aboutFamily?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  ancestralOrigin?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  height?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  weight?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  bodyType?: Prisma.NullableEnumBodyTypeFieldUpdateOperationsInput | $Enums.BodyType | null
+  complexion?: Prisma.NullableEnumComplexionFieldUpdateOperationsInput | $Enums.Complexion | null
+  bloodGroup?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  physicalDisability?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  physicalDisabilityDetails?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  diet?: Prisma.NullableEnumDietFieldUpdateOperationsInput | $Enums.Diet | null
+  smoking?: Prisma.NullableEnumSmokingHabitFieldUpdateOperationsInput | $Enums.SmokingHabit | null
+  drinking?: Prisma.NullableEnumDrinkingHabitFieldUpdateOperationsInput | $Enums.DrinkingHabit | null
+  fitnessLevel?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  hobbiesAndInterests?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  hobbies?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  interests?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteMusic?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteSports?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteReads?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteMovies?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteCuisine?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  countryId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  stateId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  cityId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  currentAddress?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  citizenship?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  residencyStatus?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  bio?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  photos?: Prisma.ProfileUpdatephotosInput | string[]
+  primaryPhoto?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  knownLanguages?: Prisma.ProfileLanguageUncheckedUpdateManyWithoutProfileNestedInput
+  preference?: Prisma.PreferenceUncheckedUpdateOneWithoutProfileNestedInput
+}
+
+export type ProfileUncheckedUpdateManyWithoutDenominationInput = {
+  id?: Prisma.StringFieldUpdateOperationsInput | string
+  userId?: Prisma.StringFieldUpdateOperationsInput | string
+  profileCreatedFor?: Prisma.NullableEnumProfileCreatedForFieldUpdateOperationsInput | $Enums.ProfileCreatedFor | null
+  firstName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  lastName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  gender?: Prisma.NullableEnumGenderFieldUpdateOperationsInput | $Enums.Gender | null
+  dateOfBirth?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  maritalStatus?: Prisma.NullableEnumMaritalStatusFieldUpdateOperationsInput | $Enums.MaritalStatus | null
+  numberOfChildren?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  childrenLivingWithYou?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  religionId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  casteId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  communityName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  gothram?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  sect?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  motherTongueId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  communityPreference?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  timeOfBirth?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  placeOfBirth?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  rasiId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  nakshatraId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  lagna?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  dasaBhukti?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  horoscopeChart?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  chevvaiDosham?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  starCompatibility?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  education?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  degree?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  fieldOfStudy?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  collegeUniversity?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  occupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  jobTitle?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  companyName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  industry?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  employmentType?: Prisma.NullableEnumEmploymentTypeFieldUpdateOperationsInput | $Enums.EmploymentType | null
+  annualIncome?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  workLocation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyType?: Prisma.NullableEnumFamilyTypeFieldUpdateOperationsInput | $Enums.FamilyType | null
+  familyStatus?: Prisma.NullableEnumFamilyStatusFieldUpdateOperationsInput | $Enums.FamilyStatus | null
+  familyValues?: Prisma.NullableEnumFamilyValuesFieldUpdateOperationsInput | $Enums.FamilyValues | null
+  fatherName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  fatherOccupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  motherName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  motherOccupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  numberOfBrothers?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  numberOfSisters?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  marriedSiblings?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  nativePlace?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyBackground?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyLocation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  aboutFamily?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  ancestralOrigin?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  height?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  weight?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  bodyType?: Prisma.NullableEnumBodyTypeFieldUpdateOperationsInput | $Enums.BodyType | null
+  complexion?: Prisma.NullableEnumComplexionFieldUpdateOperationsInput | $Enums.Complexion | null
+  bloodGroup?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  physicalDisability?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  physicalDisabilityDetails?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  diet?: Prisma.NullableEnumDietFieldUpdateOperationsInput | $Enums.Diet | null
+  smoking?: Prisma.NullableEnumSmokingHabitFieldUpdateOperationsInput | $Enums.SmokingHabit | null
+  drinking?: Prisma.NullableEnumDrinkingHabitFieldUpdateOperationsInput | $Enums.DrinkingHabit | null
+  fitnessLevel?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  hobbiesAndInterests?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  hobbies?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  interests?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteMusic?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteSports?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteReads?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteMovies?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteCuisine?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  countryId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  stateId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  cityId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  currentAddress?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  citizenship?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  residencyStatus?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  bio?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  photos?: Prisma.ProfileUpdatephotosInput | string[]
+  primaryPhoto?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+}
+
+export type ProfileCreateManyMotherTongueInput = {
+  id?: string
+  userId: string
+  profileCreatedFor?: $Enums.ProfileCreatedFor | null
+  firstName?: string | null
+  lastName?: string | null
+  gender?: $Enums.Gender | null
+  dateOfBirth?: Date | string | null
+  maritalStatus?: $Enums.MaritalStatus | null
+  numberOfChildren?: number | null
+  childrenLivingWithYou?: boolean | null
+  religionId?: number | null
+  casteId?: number | null
+  communityName?: string | null
+  gothram?: string | null
+  denominationId?: number | null
+  sect?: string | null
+  communityPreference?: string | null
+  timeOfBirth?: string | null
+  placeOfBirth?: string | null
+  rasiId?: number | null
+  nakshatraId?: number | null
+  lagna?: string | null
+  dasaBhukti?: string | null
+  horoscopeChart?: string | null
+  chevvaiDosham?: boolean | null
+  starCompatibility?: string | null
+  education?: string | null
+  degree?: string | null
+  fieldOfStudy?: string | null
+  collegeUniversity?: string | null
+  occupation?: string | null
+  jobTitle?: string | null
+  companyName?: string | null
+  industry?: string | null
+  employmentType?: $Enums.EmploymentType | null
+  annualIncome?: string | null
+  workLocation?: string | null
+  familyType?: $Enums.FamilyType | null
+  familyStatus?: $Enums.FamilyStatus | null
+  familyValues?: $Enums.FamilyValues | null
+  fatherName?: string | null
+  fatherOccupation?: string | null
+  motherName?: string | null
+  motherOccupation?: string | null
+  numberOfBrothers?: number | null
+  numberOfSisters?: number | null
+  marriedSiblings?: number | null
+  nativePlace?: string | null
+  familyBackground?: string | null
+  familyLocation?: string | null
+  aboutFamily?: string | null
+  ancestralOrigin?: string | null
+  height?: number | null
+  weight?: string | null
+  bodyType?: $Enums.BodyType | null
+  complexion?: $Enums.Complexion | null
+  bloodGroup?: string | null
+  physicalDisability?: boolean | null
+  physicalDisabilityDetails?: string | null
+  diet?: $Enums.Diet | null
+  smoking?: $Enums.SmokingHabit | null
+  drinking?: $Enums.DrinkingHabit | null
+  fitnessLevel?: string | null
+  hobbiesAndInterests?: string | null
+  hobbies?: string | null
+  interests?: string | null
+  favouriteMusic?: string | null
+  favouriteSports?: string | null
+  favouriteReads?: string | null
+  favouriteMovies?: string | null
+  favouriteCuisine?: string | null
+  countryId?: number | null
+  stateId?: number | null
+  cityId?: number | null
+  currentAddress?: string | null
+  citizenship?: string | null
+  residencyStatus?: string | null
+  bio?: string | null
+  photos?: Prisma.ProfileCreatephotosInput | string[]
+  primaryPhoto?: string | null
+  createdAt?: Date | string
+  updatedAt?: Date | string
+}
+
+export type ProfileUpdateWithoutMotherTongueInput = {
+  id?: Prisma.StringFieldUpdateOperationsInput | string
+  profileCreatedFor?: Prisma.NullableEnumProfileCreatedForFieldUpdateOperationsInput | $Enums.ProfileCreatedFor | null
+  firstName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  lastName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  gender?: Prisma.NullableEnumGenderFieldUpdateOperationsInput | $Enums.Gender | null
+  dateOfBirth?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  maritalStatus?: Prisma.NullableEnumMaritalStatusFieldUpdateOperationsInput | $Enums.MaritalStatus | null
+  numberOfChildren?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  childrenLivingWithYou?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  communityName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  gothram?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  sect?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  communityPreference?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  timeOfBirth?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  placeOfBirth?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  lagna?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  dasaBhukti?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  horoscopeChart?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  chevvaiDosham?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  starCompatibility?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  education?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  degree?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  fieldOfStudy?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  collegeUniversity?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  occupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  jobTitle?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  companyName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  industry?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  employmentType?: Prisma.NullableEnumEmploymentTypeFieldUpdateOperationsInput | $Enums.EmploymentType | null
+  annualIncome?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  workLocation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyType?: Prisma.NullableEnumFamilyTypeFieldUpdateOperationsInput | $Enums.FamilyType | null
+  familyStatus?: Prisma.NullableEnumFamilyStatusFieldUpdateOperationsInput | $Enums.FamilyStatus | null
+  familyValues?: Prisma.NullableEnumFamilyValuesFieldUpdateOperationsInput | $Enums.FamilyValues | null
+  fatherName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  fatherOccupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  motherName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  motherOccupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  numberOfBrothers?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  numberOfSisters?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  marriedSiblings?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  nativePlace?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyBackground?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyLocation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  aboutFamily?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  ancestralOrigin?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  height?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  weight?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  bodyType?: Prisma.NullableEnumBodyTypeFieldUpdateOperationsInput | $Enums.BodyType | null
+  complexion?: Prisma.NullableEnumComplexionFieldUpdateOperationsInput | $Enums.Complexion | null
+  bloodGroup?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  physicalDisability?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  physicalDisabilityDetails?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  diet?: Prisma.NullableEnumDietFieldUpdateOperationsInput | $Enums.Diet | null
+  smoking?: Prisma.NullableEnumSmokingHabitFieldUpdateOperationsInput | $Enums.SmokingHabit | null
+  drinking?: Prisma.NullableEnumDrinkingHabitFieldUpdateOperationsInput | $Enums.DrinkingHabit | null
+  fitnessLevel?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  hobbiesAndInterests?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  hobbies?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  interests?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteMusic?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteSports?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteReads?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteMovies?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteCuisine?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  currentAddress?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  citizenship?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  residencyStatus?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  bio?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  photos?: Prisma.ProfileUpdatephotosInput | string[]
+  primaryPhoto?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  user?: Prisma.UserUpdateOneRequiredWithoutProfileNestedInput
+  religion?: Prisma.ReligionUpdateOneWithoutProfilesNestedInput
+  caste?: Prisma.CasteUpdateOneWithoutProfilesNestedInput
+  denomination?: Prisma.DenominationUpdateOneWithoutProfilesNestedInput
+  knownLanguages?: Prisma.ProfileLanguageUpdateManyWithoutProfileNestedInput
+  rasi?: Prisma.RasiUpdateOneWithoutProfilesNestedInput
+  nakshatra?: Prisma.NakshatraUpdateOneWithoutProfilesNestedInput
+  country?: Prisma.CountryUpdateOneWithoutProfilesNestedInput
+  state?: Prisma.StateUpdateOneWithoutProfilesNestedInput
+  city?: Prisma.CityUpdateOneWithoutProfilesNestedInput
+  preference?: Prisma.PreferenceUpdateOneWithoutProfileNestedInput
+}
+
+export type ProfileUncheckedUpdateWithoutMotherTongueInput = {
+  id?: Prisma.StringFieldUpdateOperationsInput | string
+  userId?: Prisma.StringFieldUpdateOperationsInput | string
+  profileCreatedFor?: Prisma.NullableEnumProfileCreatedForFieldUpdateOperationsInput | $Enums.ProfileCreatedFor | null
+  firstName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  lastName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  gender?: Prisma.NullableEnumGenderFieldUpdateOperationsInput | $Enums.Gender | null
+  dateOfBirth?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  maritalStatus?: Prisma.NullableEnumMaritalStatusFieldUpdateOperationsInput | $Enums.MaritalStatus | null
+  numberOfChildren?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  childrenLivingWithYou?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  religionId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  casteId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  communityName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  gothram?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  denominationId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  sect?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  communityPreference?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  timeOfBirth?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  placeOfBirth?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  rasiId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  nakshatraId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  lagna?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  dasaBhukti?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  horoscopeChart?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  chevvaiDosham?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  starCompatibility?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  education?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  degree?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  fieldOfStudy?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  collegeUniversity?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  occupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  jobTitle?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  companyName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  industry?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  employmentType?: Prisma.NullableEnumEmploymentTypeFieldUpdateOperationsInput | $Enums.EmploymentType | null
+  annualIncome?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  workLocation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyType?: Prisma.NullableEnumFamilyTypeFieldUpdateOperationsInput | $Enums.FamilyType | null
+  familyStatus?: Prisma.NullableEnumFamilyStatusFieldUpdateOperationsInput | $Enums.FamilyStatus | null
+  familyValues?: Prisma.NullableEnumFamilyValuesFieldUpdateOperationsInput | $Enums.FamilyValues | null
+  fatherName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  fatherOccupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  motherName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  motherOccupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  numberOfBrothers?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  numberOfSisters?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  marriedSiblings?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  nativePlace?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyBackground?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyLocation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  aboutFamily?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  ancestralOrigin?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  height?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  weight?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  bodyType?: Prisma.NullableEnumBodyTypeFieldUpdateOperationsInput | $Enums.BodyType | null
+  complexion?: Prisma.NullableEnumComplexionFieldUpdateOperationsInput | $Enums.Complexion | null
+  bloodGroup?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  physicalDisability?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  physicalDisabilityDetails?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  diet?: Prisma.NullableEnumDietFieldUpdateOperationsInput | $Enums.Diet | null
+  smoking?: Prisma.NullableEnumSmokingHabitFieldUpdateOperationsInput | $Enums.SmokingHabit | null
+  drinking?: Prisma.NullableEnumDrinkingHabitFieldUpdateOperationsInput | $Enums.DrinkingHabit | null
+  fitnessLevel?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  hobbiesAndInterests?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  hobbies?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  interests?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteMusic?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteSports?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteReads?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteMovies?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteCuisine?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  countryId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  stateId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  cityId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  currentAddress?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  citizenship?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  residencyStatus?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  bio?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  photos?: Prisma.ProfileUpdatephotosInput | string[]
+  primaryPhoto?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  knownLanguages?: Prisma.ProfileLanguageUncheckedUpdateManyWithoutProfileNestedInput
+  preference?: Prisma.PreferenceUncheckedUpdateOneWithoutProfileNestedInput
+}
+
+export type ProfileUncheckedUpdateManyWithoutMotherTongueInput = {
+  id?: Prisma.StringFieldUpdateOperationsInput | string
+  userId?: Prisma.StringFieldUpdateOperationsInput | string
+  profileCreatedFor?: Prisma.NullableEnumProfileCreatedForFieldUpdateOperationsInput | $Enums.ProfileCreatedFor | null
+  firstName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  lastName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  gender?: Prisma.NullableEnumGenderFieldUpdateOperationsInput | $Enums.Gender | null
+  dateOfBirth?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  maritalStatus?: Prisma.NullableEnumMaritalStatusFieldUpdateOperationsInput | $Enums.MaritalStatus | null
+  numberOfChildren?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  childrenLivingWithYou?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  religionId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  casteId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  communityName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  gothram?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  denominationId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  sect?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  communityPreference?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  timeOfBirth?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  placeOfBirth?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  rasiId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  nakshatraId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  lagna?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  dasaBhukti?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  horoscopeChart?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  chevvaiDosham?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  starCompatibility?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  education?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  degree?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  fieldOfStudy?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  collegeUniversity?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  occupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  jobTitle?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  companyName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  industry?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  employmentType?: Prisma.NullableEnumEmploymentTypeFieldUpdateOperationsInput | $Enums.EmploymentType | null
+  annualIncome?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  workLocation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyType?: Prisma.NullableEnumFamilyTypeFieldUpdateOperationsInput | $Enums.FamilyType | null
+  familyStatus?: Prisma.NullableEnumFamilyStatusFieldUpdateOperationsInput | $Enums.FamilyStatus | null
+  familyValues?: Prisma.NullableEnumFamilyValuesFieldUpdateOperationsInput | $Enums.FamilyValues | null
+  fatherName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  fatherOccupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  motherName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  motherOccupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  numberOfBrothers?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  numberOfSisters?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  marriedSiblings?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  nativePlace?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyBackground?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyLocation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  aboutFamily?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  ancestralOrigin?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  height?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  weight?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  bodyType?: Prisma.NullableEnumBodyTypeFieldUpdateOperationsInput | $Enums.BodyType | null
+  complexion?: Prisma.NullableEnumComplexionFieldUpdateOperationsInput | $Enums.Complexion | null
+  bloodGroup?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  physicalDisability?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  physicalDisabilityDetails?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  diet?: Prisma.NullableEnumDietFieldUpdateOperationsInput | $Enums.Diet | null
+  smoking?: Prisma.NullableEnumSmokingHabitFieldUpdateOperationsInput | $Enums.SmokingHabit | null
+  drinking?: Prisma.NullableEnumDrinkingHabitFieldUpdateOperationsInput | $Enums.DrinkingHabit | null
+  fitnessLevel?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  hobbiesAndInterests?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  hobbies?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  interests?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteMusic?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteSports?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteReads?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteMovies?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteCuisine?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  countryId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  stateId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  cityId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  currentAddress?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  citizenship?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  residencyStatus?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  bio?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  photos?: Prisma.ProfileUpdatephotosInput | string[]
+  primaryPhoto?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+}
+
+export type ProfileCreateManyCasteInput = {
+  id?: string
+  userId: string
+  profileCreatedFor?: $Enums.ProfileCreatedFor | null
+  firstName?: string | null
+  lastName?: string | null
+  gender?: $Enums.Gender | null
+  dateOfBirth?: Date | string | null
+  maritalStatus?: $Enums.MaritalStatus | null
+  numberOfChildren?: number | null
+  childrenLivingWithYou?: boolean | null
+  religionId?: number | null
+  communityName?: string | null
+  gothram?: string | null
+  denominationId?: number | null
+  sect?: string | null
+  motherTongueId?: number | null
+  communityPreference?: string | null
+  timeOfBirth?: string | null
+  placeOfBirth?: string | null
+  rasiId?: number | null
+  nakshatraId?: number | null
+  lagna?: string | null
+  dasaBhukti?: string | null
+  horoscopeChart?: string | null
+  chevvaiDosham?: boolean | null
+  starCompatibility?: string | null
+  education?: string | null
+  degree?: string | null
+  fieldOfStudy?: string | null
+  collegeUniversity?: string | null
+  occupation?: string | null
+  jobTitle?: string | null
+  companyName?: string | null
+  industry?: string | null
+  employmentType?: $Enums.EmploymentType | null
+  annualIncome?: string | null
+  workLocation?: string | null
+  familyType?: $Enums.FamilyType | null
+  familyStatus?: $Enums.FamilyStatus | null
+  familyValues?: $Enums.FamilyValues | null
+  fatherName?: string | null
+  fatherOccupation?: string | null
+  motherName?: string | null
+  motherOccupation?: string | null
+  numberOfBrothers?: number | null
+  numberOfSisters?: number | null
+  marriedSiblings?: number | null
+  nativePlace?: string | null
+  familyBackground?: string | null
+  familyLocation?: string | null
+  aboutFamily?: string | null
+  ancestralOrigin?: string | null
+  height?: number | null
+  weight?: string | null
+  bodyType?: $Enums.BodyType | null
+  complexion?: $Enums.Complexion | null
+  bloodGroup?: string | null
+  physicalDisability?: boolean | null
+  physicalDisabilityDetails?: string | null
+  diet?: $Enums.Diet | null
+  smoking?: $Enums.SmokingHabit | null
+  drinking?: $Enums.DrinkingHabit | null
+  fitnessLevel?: string | null
+  hobbiesAndInterests?: string | null
+  hobbies?: string | null
+  interests?: string | null
+  favouriteMusic?: string | null
+  favouriteSports?: string | null
+  favouriteReads?: string | null
+  favouriteMovies?: string | null
+  favouriteCuisine?: string | null
+  countryId?: number | null
+  stateId?: number | null
+  cityId?: number | null
+  currentAddress?: string | null
+  citizenship?: string | null
+  residencyStatus?: string | null
+  bio?: string | null
+  photos?: Prisma.ProfileCreatephotosInput | string[]
+  primaryPhoto?: string | null
+  createdAt?: Date | string
+  updatedAt?: Date | string
+}
+
+export type ProfileUpdateWithoutCasteInput = {
+  id?: Prisma.StringFieldUpdateOperationsInput | string
+  profileCreatedFor?: Prisma.NullableEnumProfileCreatedForFieldUpdateOperationsInput | $Enums.ProfileCreatedFor | null
+  firstName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  lastName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  gender?: Prisma.NullableEnumGenderFieldUpdateOperationsInput | $Enums.Gender | null
+  dateOfBirth?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  maritalStatus?: Prisma.NullableEnumMaritalStatusFieldUpdateOperationsInput | $Enums.MaritalStatus | null
+  numberOfChildren?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  childrenLivingWithYou?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  communityName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  gothram?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  sect?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  communityPreference?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  timeOfBirth?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  placeOfBirth?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  lagna?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  dasaBhukti?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  horoscopeChart?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  chevvaiDosham?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  starCompatibility?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  education?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  degree?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  fieldOfStudy?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  collegeUniversity?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  occupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  jobTitle?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  companyName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  industry?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  employmentType?: Prisma.NullableEnumEmploymentTypeFieldUpdateOperationsInput | $Enums.EmploymentType | null
+  annualIncome?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  workLocation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyType?: Prisma.NullableEnumFamilyTypeFieldUpdateOperationsInput | $Enums.FamilyType | null
+  familyStatus?: Prisma.NullableEnumFamilyStatusFieldUpdateOperationsInput | $Enums.FamilyStatus | null
+  familyValues?: Prisma.NullableEnumFamilyValuesFieldUpdateOperationsInput | $Enums.FamilyValues | null
+  fatherName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  fatherOccupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  motherName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  motherOccupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  numberOfBrothers?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  numberOfSisters?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  marriedSiblings?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  nativePlace?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyBackground?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyLocation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  aboutFamily?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  ancestralOrigin?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  height?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  weight?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  bodyType?: Prisma.NullableEnumBodyTypeFieldUpdateOperationsInput | $Enums.BodyType | null
+  complexion?: Prisma.NullableEnumComplexionFieldUpdateOperationsInput | $Enums.Complexion | null
+  bloodGroup?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  physicalDisability?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  physicalDisabilityDetails?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  diet?: Prisma.NullableEnumDietFieldUpdateOperationsInput | $Enums.Diet | null
+  smoking?: Prisma.NullableEnumSmokingHabitFieldUpdateOperationsInput | $Enums.SmokingHabit | null
+  drinking?: Prisma.NullableEnumDrinkingHabitFieldUpdateOperationsInput | $Enums.DrinkingHabit | null
+  fitnessLevel?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  hobbiesAndInterests?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  hobbies?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  interests?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteMusic?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteSports?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteReads?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteMovies?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteCuisine?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  currentAddress?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  citizenship?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  residencyStatus?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  bio?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  photos?: Prisma.ProfileUpdatephotosInput | string[]
+  primaryPhoto?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  user?: Prisma.UserUpdateOneRequiredWithoutProfileNestedInput
+  religion?: Prisma.ReligionUpdateOneWithoutProfilesNestedInput
+  denomination?: Prisma.DenominationUpdateOneWithoutProfilesNestedInput
+  motherTongue?: Prisma.LanguageUpdateOneWithoutProfilesMotherTongueNestedInput
+  knownLanguages?: Prisma.ProfileLanguageUpdateManyWithoutProfileNestedInput
+  rasi?: Prisma.RasiUpdateOneWithoutProfilesNestedInput
+  nakshatra?: Prisma.NakshatraUpdateOneWithoutProfilesNestedInput
+  country?: Prisma.CountryUpdateOneWithoutProfilesNestedInput
+  state?: Prisma.StateUpdateOneWithoutProfilesNestedInput
+  city?: Prisma.CityUpdateOneWithoutProfilesNestedInput
+  preference?: Prisma.PreferenceUpdateOneWithoutProfileNestedInput
+}
+
+export type ProfileUncheckedUpdateWithoutCasteInput = {
+  id?: Prisma.StringFieldUpdateOperationsInput | string
+  userId?: Prisma.StringFieldUpdateOperationsInput | string
+  profileCreatedFor?: Prisma.NullableEnumProfileCreatedForFieldUpdateOperationsInput | $Enums.ProfileCreatedFor | null
+  firstName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  lastName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  gender?: Prisma.NullableEnumGenderFieldUpdateOperationsInput | $Enums.Gender | null
+  dateOfBirth?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  maritalStatus?: Prisma.NullableEnumMaritalStatusFieldUpdateOperationsInput | $Enums.MaritalStatus | null
+  numberOfChildren?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  childrenLivingWithYou?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  religionId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  communityName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  gothram?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  denominationId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  sect?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  motherTongueId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  communityPreference?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  timeOfBirth?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  placeOfBirth?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  rasiId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  nakshatraId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  lagna?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  dasaBhukti?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  horoscopeChart?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  chevvaiDosham?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  starCompatibility?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  education?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  degree?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  fieldOfStudy?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  collegeUniversity?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  occupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  jobTitle?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  companyName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  industry?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  employmentType?: Prisma.NullableEnumEmploymentTypeFieldUpdateOperationsInput | $Enums.EmploymentType | null
+  annualIncome?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  workLocation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyType?: Prisma.NullableEnumFamilyTypeFieldUpdateOperationsInput | $Enums.FamilyType | null
+  familyStatus?: Prisma.NullableEnumFamilyStatusFieldUpdateOperationsInput | $Enums.FamilyStatus | null
+  familyValues?: Prisma.NullableEnumFamilyValuesFieldUpdateOperationsInput | $Enums.FamilyValues | null
+  fatherName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  fatherOccupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  motherName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  motherOccupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  numberOfBrothers?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  numberOfSisters?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  marriedSiblings?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  nativePlace?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyBackground?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyLocation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  aboutFamily?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  ancestralOrigin?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  height?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  weight?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  bodyType?: Prisma.NullableEnumBodyTypeFieldUpdateOperationsInput | $Enums.BodyType | null
+  complexion?: Prisma.NullableEnumComplexionFieldUpdateOperationsInput | $Enums.Complexion | null
+  bloodGroup?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  physicalDisability?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  physicalDisabilityDetails?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  diet?: Prisma.NullableEnumDietFieldUpdateOperationsInput | $Enums.Diet | null
+  smoking?: Prisma.NullableEnumSmokingHabitFieldUpdateOperationsInput | $Enums.SmokingHabit | null
+  drinking?: Prisma.NullableEnumDrinkingHabitFieldUpdateOperationsInput | $Enums.DrinkingHabit | null
+  fitnessLevel?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  hobbiesAndInterests?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  hobbies?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  interests?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteMusic?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteSports?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteReads?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteMovies?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteCuisine?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  countryId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  stateId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  cityId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  currentAddress?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  citizenship?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  residencyStatus?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  bio?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  photos?: Prisma.ProfileUpdatephotosInput | string[]
+  primaryPhoto?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  knownLanguages?: Prisma.ProfileLanguageUncheckedUpdateManyWithoutProfileNestedInput
+  preference?: Prisma.PreferenceUncheckedUpdateOneWithoutProfileNestedInput
+}
+
+export type ProfileUncheckedUpdateManyWithoutCasteInput = {
+  id?: Prisma.StringFieldUpdateOperationsInput | string
+  userId?: Prisma.StringFieldUpdateOperationsInput | string
+  profileCreatedFor?: Prisma.NullableEnumProfileCreatedForFieldUpdateOperationsInput | $Enums.ProfileCreatedFor | null
+  firstName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  lastName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  gender?: Prisma.NullableEnumGenderFieldUpdateOperationsInput | $Enums.Gender | null
+  dateOfBirth?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  maritalStatus?: Prisma.NullableEnumMaritalStatusFieldUpdateOperationsInput | $Enums.MaritalStatus | null
+  numberOfChildren?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  childrenLivingWithYou?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  religionId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  communityName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  gothram?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  denominationId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  sect?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  motherTongueId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  communityPreference?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  timeOfBirth?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  placeOfBirth?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  rasiId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  nakshatraId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  lagna?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  dasaBhukti?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  horoscopeChart?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  chevvaiDosham?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  starCompatibility?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  education?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  degree?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  fieldOfStudy?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  collegeUniversity?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  occupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  jobTitle?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  companyName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  industry?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  employmentType?: Prisma.NullableEnumEmploymentTypeFieldUpdateOperationsInput | $Enums.EmploymentType | null
+  annualIncome?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  workLocation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyType?: Prisma.NullableEnumFamilyTypeFieldUpdateOperationsInput | $Enums.FamilyType | null
+  familyStatus?: Prisma.NullableEnumFamilyStatusFieldUpdateOperationsInput | $Enums.FamilyStatus | null
+  familyValues?: Prisma.NullableEnumFamilyValuesFieldUpdateOperationsInput | $Enums.FamilyValues | null
+  fatherName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  fatherOccupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  motherName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  motherOccupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  numberOfBrothers?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  numberOfSisters?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  marriedSiblings?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  nativePlace?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyBackground?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyLocation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  aboutFamily?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  ancestralOrigin?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  height?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  weight?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  bodyType?: Prisma.NullableEnumBodyTypeFieldUpdateOperationsInput | $Enums.BodyType | null
+  complexion?: Prisma.NullableEnumComplexionFieldUpdateOperationsInput | $Enums.Complexion | null
+  bloodGroup?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  physicalDisability?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  physicalDisabilityDetails?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  diet?: Prisma.NullableEnumDietFieldUpdateOperationsInput | $Enums.Diet | null
+  smoking?: Prisma.NullableEnumSmokingHabitFieldUpdateOperationsInput | $Enums.SmokingHabit | null
+  drinking?: Prisma.NullableEnumDrinkingHabitFieldUpdateOperationsInput | $Enums.DrinkingHabit | null
+  fitnessLevel?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  hobbiesAndInterests?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  hobbies?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  interests?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteMusic?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteSports?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteReads?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteMovies?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteCuisine?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  countryId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  stateId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  cityId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  currentAddress?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  citizenship?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  residencyStatus?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  bio?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  photos?: Prisma.ProfileUpdatephotosInput | string[]
+  primaryPhoto?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+}
+
+export type ProfileCreateManyCountryInput = {
+  id?: string
+  userId: string
+  profileCreatedFor?: $Enums.ProfileCreatedFor | null
+  firstName?: string | null
+  lastName?: string | null
+  gender?: $Enums.Gender | null
+  dateOfBirth?: Date | string | null
+  maritalStatus?: $Enums.MaritalStatus | null
+  numberOfChildren?: number | null
+  childrenLivingWithYou?: boolean | null
+  religionId?: number | null
+  casteId?: number | null
+  communityName?: string | null
+  gothram?: string | null
+  denominationId?: number | null
+  sect?: string | null
+  motherTongueId?: number | null
+  communityPreference?: string | null
+  timeOfBirth?: string | null
+  placeOfBirth?: string | null
+  rasiId?: number | null
+  nakshatraId?: number | null
+  lagna?: string | null
+  dasaBhukti?: string | null
+  horoscopeChart?: string | null
+  chevvaiDosham?: boolean | null
+  starCompatibility?: string | null
+  education?: string | null
+  degree?: string | null
+  fieldOfStudy?: string | null
+  collegeUniversity?: string | null
+  occupation?: string | null
+  jobTitle?: string | null
+  companyName?: string | null
+  industry?: string | null
+  employmentType?: $Enums.EmploymentType | null
+  annualIncome?: string | null
+  workLocation?: string | null
+  familyType?: $Enums.FamilyType | null
+  familyStatus?: $Enums.FamilyStatus | null
+  familyValues?: $Enums.FamilyValues | null
+  fatherName?: string | null
+  fatherOccupation?: string | null
+  motherName?: string | null
+  motherOccupation?: string | null
+  numberOfBrothers?: number | null
+  numberOfSisters?: number | null
+  marriedSiblings?: number | null
+  nativePlace?: string | null
+  familyBackground?: string | null
+  familyLocation?: string | null
+  aboutFamily?: string | null
+  ancestralOrigin?: string | null
+  height?: number | null
+  weight?: string | null
+  bodyType?: $Enums.BodyType | null
+  complexion?: $Enums.Complexion | null
+  bloodGroup?: string | null
+  physicalDisability?: boolean | null
+  physicalDisabilityDetails?: string | null
+  diet?: $Enums.Diet | null
+  smoking?: $Enums.SmokingHabit | null
+  drinking?: $Enums.DrinkingHabit | null
+  fitnessLevel?: string | null
+  hobbiesAndInterests?: string | null
+  hobbies?: string | null
+  interests?: string | null
+  favouriteMusic?: string | null
+  favouriteSports?: string | null
+  favouriteReads?: string | null
+  favouriteMovies?: string | null
+  favouriteCuisine?: string | null
+  stateId?: number | null
+  cityId?: number | null
+  currentAddress?: string | null
+  citizenship?: string | null
+  residencyStatus?: string | null
+  bio?: string | null
+  photos?: Prisma.ProfileCreatephotosInput | string[]
+  primaryPhoto?: string | null
+  createdAt?: Date | string
+  updatedAt?: Date | string
+}
+
+export type ProfileUpdateWithoutCountryInput = {
+  id?: Prisma.StringFieldUpdateOperationsInput | string
+  profileCreatedFor?: Prisma.NullableEnumProfileCreatedForFieldUpdateOperationsInput | $Enums.ProfileCreatedFor | null
+  firstName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  lastName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  gender?: Prisma.NullableEnumGenderFieldUpdateOperationsInput | $Enums.Gender | null
+  dateOfBirth?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  maritalStatus?: Prisma.NullableEnumMaritalStatusFieldUpdateOperationsInput | $Enums.MaritalStatus | null
+  numberOfChildren?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  childrenLivingWithYou?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  communityName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  gothram?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  sect?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  communityPreference?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  timeOfBirth?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  placeOfBirth?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  lagna?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  dasaBhukti?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  horoscopeChart?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  chevvaiDosham?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  starCompatibility?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  education?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  degree?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  fieldOfStudy?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  collegeUniversity?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  occupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  jobTitle?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  companyName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  industry?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  employmentType?: Prisma.NullableEnumEmploymentTypeFieldUpdateOperationsInput | $Enums.EmploymentType | null
+  annualIncome?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  workLocation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyType?: Prisma.NullableEnumFamilyTypeFieldUpdateOperationsInput | $Enums.FamilyType | null
+  familyStatus?: Prisma.NullableEnumFamilyStatusFieldUpdateOperationsInput | $Enums.FamilyStatus | null
+  familyValues?: Prisma.NullableEnumFamilyValuesFieldUpdateOperationsInput | $Enums.FamilyValues | null
+  fatherName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  fatherOccupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  motherName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  motherOccupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  numberOfBrothers?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  numberOfSisters?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  marriedSiblings?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  nativePlace?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyBackground?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyLocation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  aboutFamily?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  ancestralOrigin?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  height?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  weight?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  bodyType?: Prisma.NullableEnumBodyTypeFieldUpdateOperationsInput | $Enums.BodyType | null
+  complexion?: Prisma.NullableEnumComplexionFieldUpdateOperationsInput | $Enums.Complexion | null
+  bloodGroup?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  physicalDisability?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  physicalDisabilityDetails?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  diet?: Prisma.NullableEnumDietFieldUpdateOperationsInput | $Enums.Diet | null
+  smoking?: Prisma.NullableEnumSmokingHabitFieldUpdateOperationsInput | $Enums.SmokingHabit | null
+  drinking?: Prisma.NullableEnumDrinkingHabitFieldUpdateOperationsInput | $Enums.DrinkingHabit | null
+  fitnessLevel?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  hobbiesAndInterests?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  hobbies?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  interests?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteMusic?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteSports?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteReads?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteMovies?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteCuisine?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  currentAddress?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  citizenship?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  residencyStatus?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  bio?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  photos?: Prisma.ProfileUpdatephotosInput | string[]
+  primaryPhoto?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  user?: Prisma.UserUpdateOneRequiredWithoutProfileNestedInput
+  religion?: Prisma.ReligionUpdateOneWithoutProfilesNestedInput
+  caste?: Prisma.CasteUpdateOneWithoutProfilesNestedInput
+  denomination?: Prisma.DenominationUpdateOneWithoutProfilesNestedInput
+  motherTongue?: Prisma.LanguageUpdateOneWithoutProfilesMotherTongueNestedInput
+  knownLanguages?: Prisma.ProfileLanguageUpdateManyWithoutProfileNestedInput
+  rasi?: Prisma.RasiUpdateOneWithoutProfilesNestedInput
+  nakshatra?: Prisma.NakshatraUpdateOneWithoutProfilesNestedInput
+  state?: Prisma.StateUpdateOneWithoutProfilesNestedInput
+  city?: Prisma.CityUpdateOneWithoutProfilesNestedInput
+  preference?: Prisma.PreferenceUpdateOneWithoutProfileNestedInput
+}
+
+export type ProfileUncheckedUpdateWithoutCountryInput = {
+  id?: Prisma.StringFieldUpdateOperationsInput | string
+  userId?: Prisma.StringFieldUpdateOperationsInput | string
+  profileCreatedFor?: Prisma.NullableEnumProfileCreatedForFieldUpdateOperationsInput | $Enums.ProfileCreatedFor | null
+  firstName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  lastName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  gender?: Prisma.NullableEnumGenderFieldUpdateOperationsInput | $Enums.Gender | null
+  dateOfBirth?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  maritalStatus?: Prisma.NullableEnumMaritalStatusFieldUpdateOperationsInput | $Enums.MaritalStatus | null
+  numberOfChildren?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  childrenLivingWithYou?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  religionId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  casteId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  communityName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  gothram?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  denominationId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  sect?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  motherTongueId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  communityPreference?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  timeOfBirth?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  placeOfBirth?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  rasiId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  nakshatraId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  lagna?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  dasaBhukti?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  horoscopeChart?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  chevvaiDosham?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  starCompatibility?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  education?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  degree?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  fieldOfStudy?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  collegeUniversity?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  occupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  jobTitle?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  companyName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  industry?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  employmentType?: Prisma.NullableEnumEmploymentTypeFieldUpdateOperationsInput | $Enums.EmploymentType | null
+  annualIncome?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  workLocation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyType?: Prisma.NullableEnumFamilyTypeFieldUpdateOperationsInput | $Enums.FamilyType | null
+  familyStatus?: Prisma.NullableEnumFamilyStatusFieldUpdateOperationsInput | $Enums.FamilyStatus | null
+  familyValues?: Prisma.NullableEnumFamilyValuesFieldUpdateOperationsInput | $Enums.FamilyValues | null
+  fatherName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  fatherOccupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  motherName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  motherOccupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  numberOfBrothers?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  numberOfSisters?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  marriedSiblings?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  nativePlace?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyBackground?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyLocation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  aboutFamily?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  ancestralOrigin?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  height?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  weight?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  bodyType?: Prisma.NullableEnumBodyTypeFieldUpdateOperationsInput | $Enums.BodyType | null
+  complexion?: Prisma.NullableEnumComplexionFieldUpdateOperationsInput | $Enums.Complexion | null
+  bloodGroup?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  physicalDisability?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  physicalDisabilityDetails?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  diet?: Prisma.NullableEnumDietFieldUpdateOperationsInput | $Enums.Diet | null
+  smoking?: Prisma.NullableEnumSmokingHabitFieldUpdateOperationsInput | $Enums.SmokingHabit | null
+  drinking?: Prisma.NullableEnumDrinkingHabitFieldUpdateOperationsInput | $Enums.DrinkingHabit | null
+  fitnessLevel?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  hobbiesAndInterests?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  hobbies?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  interests?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteMusic?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteSports?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteReads?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteMovies?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteCuisine?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  stateId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  cityId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  currentAddress?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  citizenship?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  residencyStatus?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  bio?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  photos?: Prisma.ProfileUpdatephotosInput | string[]
+  primaryPhoto?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  knownLanguages?: Prisma.ProfileLanguageUncheckedUpdateManyWithoutProfileNestedInput
+  preference?: Prisma.PreferenceUncheckedUpdateOneWithoutProfileNestedInput
+}
+
+export type ProfileUncheckedUpdateManyWithoutCountryInput = {
+  id?: Prisma.StringFieldUpdateOperationsInput | string
+  userId?: Prisma.StringFieldUpdateOperationsInput | string
+  profileCreatedFor?: Prisma.NullableEnumProfileCreatedForFieldUpdateOperationsInput | $Enums.ProfileCreatedFor | null
+  firstName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  lastName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  gender?: Prisma.NullableEnumGenderFieldUpdateOperationsInput | $Enums.Gender | null
+  dateOfBirth?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  maritalStatus?: Prisma.NullableEnumMaritalStatusFieldUpdateOperationsInput | $Enums.MaritalStatus | null
+  numberOfChildren?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  childrenLivingWithYou?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  religionId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  casteId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  communityName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  gothram?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  denominationId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  sect?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  motherTongueId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  communityPreference?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  timeOfBirth?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  placeOfBirth?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  rasiId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  nakshatraId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  lagna?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  dasaBhukti?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  horoscopeChart?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  chevvaiDosham?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  starCompatibility?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  education?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  degree?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  fieldOfStudy?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  collegeUniversity?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  occupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  jobTitle?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  companyName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  industry?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  employmentType?: Prisma.NullableEnumEmploymentTypeFieldUpdateOperationsInput | $Enums.EmploymentType | null
+  annualIncome?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  workLocation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyType?: Prisma.NullableEnumFamilyTypeFieldUpdateOperationsInput | $Enums.FamilyType | null
+  familyStatus?: Prisma.NullableEnumFamilyStatusFieldUpdateOperationsInput | $Enums.FamilyStatus | null
+  familyValues?: Prisma.NullableEnumFamilyValuesFieldUpdateOperationsInput | $Enums.FamilyValues | null
+  fatherName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  fatherOccupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  motherName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  motherOccupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  numberOfBrothers?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  numberOfSisters?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  marriedSiblings?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  nativePlace?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyBackground?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyLocation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  aboutFamily?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  ancestralOrigin?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  height?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  weight?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  bodyType?: Prisma.NullableEnumBodyTypeFieldUpdateOperationsInput | $Enums.BodyType | null
+  complexion?: Prisma.NullableEnumComplexionFieldUpdateOperationsInput | $Enums.Complexion | null
+  bloodGroup?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  physicalDisability?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  physicalDisabilityDetails?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  diet?: Prisma.NullableEnumDietFieldUpdateOperationsInput | $Enums.Diet | null
+  smoking?: Prisma.NullableEnumSmokingHabitFieldUpdateOperationsInput | $Enums.SmokingHabit | null
+  drinking?: Prisma.NullableEnumDrinkingHabitFieldUpdateOperationsInput | $Enums.DrinkingHabit | null
+  fitnessLevel?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  hobbiesAndInterests?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  hobbies?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  interests?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteMusic?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteSports?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteReads?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteMovies?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteCuisine?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  stateId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  cityId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  currentAddress?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  citizenship?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  residencyStatus?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  bio?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  photos?: Prisma.ProfileUpdatephotosInput | string[]
+  primaryPhoto?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+}
+
+export type ProfileCreateManyStateInput = {
+  id?: string
+  userId: string
+  profileCreatedFor?: $Enums.ProfileCreatedFor | null
+  firstName?: string | null
+  lastName?: string | null
+  gender?: $Enums.Gender | null
+  dateOfBirth?: Date | string | null
+  maritalStatus?: $Enums.MaritalStatus | null
+  numberOfChildren?: number | null
+  childrenLivingWithYou?: boolean | null
+  religionId?: number | null
+  casteId?: number | null
+  communityName?: string | null
+  gothram?: string | null
+  denominationId?: number | null
+  sect?: string | null
+  motherTongueId?: number | null
+  communityPreference?: string | null
+  timeOfBirth?: string | null
+  placeOfBirth?: string | null
+  rasiId?: number | null
+  nakshatraId?: number | null
+  lagna?: string | null
+  dasaBhukti?: string | null
+  horoscopeChart?: string | null
+  chevvaiDosham?: boolean | null
+  starCompatibility?: string | null
+  education?: string | null
+  degree?: string | null
+  fieldOfStudy?: string | null
+  collegeUniversity?: string | null
+  occupation?: string | null
+  jobTitle?: string | null
+  companyName?: string | null
+  industry?: string | null
+  employmentType?: $Enums.EmploymentType | null
+  annualIncome?: string | null
+  workLocation?: string | null
+  familyType?: $Enums.FamilyType | null
+  familyStatus?: $Enums.FamilyStatus | null
+  familyValues?: $Enums.FamilyValues | null
+  fatherName?: string | null
+  fatherOccupation?: string | null
+  motherName?: string | null
+  motherOccupation?: string | null
+  numberOfBrothers?: number | null
+  numberOfSisters?: number | null
+  marriedSiblings?: number | null
+  nativePlace?: string | null
+  familyBackground?: string | null
+  familyLocation?: string | null
+  aboutFamily?: string | null
+  ancestralOrigin?: string | null
+  height?: number | null
+  weight?: string | null
+  bodyType?: $Enums.BodyType | null
+  complexion?: $Enums.Complexion | null
+  bloodGroup?: string | null
+  physicalDisability?: boolean | null
+  physicalDisabilityDetails?: string | null
+  diet?: $Enums.Diet | null
+  smoking?: $Enums.SmokingHabit | null
+  drinking?: $Enums.DrinkingHabit | null
+  fitnessLevel?: string | null
+  hobbiesAndInterests?: string | null
+  hobbies?: string | null
+  interests?: string | null
+  favouriteMusic?: string | null
+  favouriteSports?: string | null
+  favouriteReads?: string | null
+  favouriteMovies?: string | null
+  favouriteCuisine?: string | null
+  countryId?: number | null
+  cityId?: number | null
+  currentAddress?: string | null
+  citizenship?: string | null
+  residencyStatus?: string | null
+  bio?: string | null
+  photos?: Prisma.ProfileCreatephotosInput | string[]
+  primaryPhoto?: string | null
+  createdAt?: Date | string
+  updatedAt?: Date | string
+}
+
+export type ProfileUpdateWithoutStateInput = {
+  id?: Prisma.StringFieldUpdateOperationsInput | string
+  profileCreatedFor?: Prisma.NullableEnumProfileCreatedForFieldUpdateOperationsInput | $Enums.ProfileCreatedFor | null
+  firstName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  lastName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  gender?: Prisma.NullableEnumGenderFieldUpdateOperationsInput | $Enums.Gender | null
+  dateOfBirth?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  maritalStatus?: Prisma.NullableEnumMaritalStatusFieldUpdateOperationsInput | $Enums.MaritalStatus | null
+  numberOfChildren?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  childrenLivingWithYou?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  communityName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  gothram?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  sect?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  communityPreference?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  timeOfBirth?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  placeOfBirth?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  lagna?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  dasaBhukti?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  horoscopeChart?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  chevvaiDosham?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  starCompatibility?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  education?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  degree?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  fieldOfStudy?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  collegeUniversity?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  occupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  jobTitle?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  companyName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  industry?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  employmentType?: Prisma.NullableEnumEmploymentTypeFieldUpdateOperationsInput | $Enums.EmploymentType | null
+  annualIncome?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  workLocation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyType?: Prisma.NullableEnumFamilyTypeFieldUpdateOperationsInput | $Enums.FamilyType | null
+  familyStatus?: Prisma.NullableEnumFamilyStatusFieldUpdateOperationsInput | $Enums.FamilyStatus | null
+  familyValues?: Prisma.NullableEnumFamilyValuesFieldUpdateOperationsInput | $Enums.FamilyValues | null
+  fatherName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  fatherOccupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  motherName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  motherOccupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  numberOfBrothers?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  numberOfSisters?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  marriedSiblings?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  nativePlace?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyBackground?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyLocation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  aboutFamily?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  ancestralOrigin?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  height?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  weight?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  bodyType?: Prisma.NullableEnumBodyTypeFieldUpdateOperationsInput | $Enums.BodyType | null
+  complexion?: Prisma.NullableEnumComplexionFieldUpdateOperationsInput | $Enums.Complexion | null
+  bloodGroup?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  physicalDisability?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  physicalDisabilityDetails?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  diet?: Prisma.NullableEnumDietFieldUpdateOperationsInput | $Enums.Diet | null
+  smoking?: Prisma.NullableEnumSmokingHabitFieldUpdateOperationsInput | $Enums.SmokingHabit | null
+  drinking?: Prisma.NullableEnumDrinkingHabitFieldUpdateOperationsInput | $Enums.DrinkingHabit | null
+  fitnessLevel?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  hobbiesAndInterests?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  hobbies?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  interests?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteMusic?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteSports?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteReads?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteMovies?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteCuisine?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  currentAddress?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  citizenship?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  residencyStatus?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  bio?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  photos?: Prisma.ProfileUpdatephotosInput | string[]
+  primaryPhoto?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  user?: Prisma.UserUpdateOneRequiredWithoutProfileNestedInput
+  religion?: Prisma.ReligionUpdateOneWithoutProfilesNestedInput
+  caste?: Prisma.CasteUpdateOneWithoutProfilesNestedInput
+  denomination?: Prisma.DenominationUpdateOneWithoutProfilesNestedInput
+  motherTongue?: Prisma.LanguageUpdateOneWithoutProfilesMotherTongueNestedInput
+  knownLanguages?: Prisma.ProfileLanguageUpdateManyWithoutProfileNestedInput
+  rasi?: Prisma.RasiUpdateOneWithoutProfilesNestedInput
+  nakshatra?: Prisma.NakshatraUpdateOneWithoutProfilesNestedInput
+  country?: Prisma.CountryUpdateOneWithoutProfilesNestedInput
+  city?: Prisma.CityUpdateOneWithoutProfilesNestedInput
+  preference?: Prisma.PreferenceUpdateOneWithoutProfileNestedInput
+}
+
+export type ProfileUncheckedUpdateWithoutStateInput = {
+  id?: Prisma.StringFieldUpdateOperationsInput | string
+  userId?: Prisma.StringFieldUpdateOperationsInput | string
+  profileCreatedFor?: Prisma.NullableEnumProfileCreatedForFieldUpdateOperationsInput | $Enums.ProfileCreatedFor | null
+  firstName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  lastName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  gender?: Prisma.NullableEnumGenderFieldUpdateOperationsInput | $Enums.Gender | null
+  dateOfBirth?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  maritalStatus?: Prisma.NullableEnumMaritalStatusFieldUpdateOperationsInput | $Enums.MaritalStatus | null
+  numberOfChildren?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  childrenLivingWithYou?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  religionId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  casteId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  communityName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  gothram?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  denominationId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  sect?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  motherTongueId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  communityPreference?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  timeOfBirth?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  placeOfBirth?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  rasiId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  nakshatraId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  lagna?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  dasaBhukti?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  horoscopeChart?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  chevvaiDosham?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  starCompatibility?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  education?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  degree?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  fieldOfStudy?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  collegeUniversity?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  occupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  jobTitle?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  companyName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  industry?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  employmentType?: Prisma.NullableEnumEmploymentTypeFieldUpdateOperationsInput | $Enums.EmploymentType | null
+  annualIncome?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  workLocation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyType?: Prisma.NullableEnumFamilyTypeFieldUpdateOperationsInput | $Enums.FamilyType | null
+  familyStatus?: Prisma.NullableEnumFamilyStatusFieldUpdateOperationsInput | $Enums.FamilyStatus | null
+  familyValues?: Prisma.NullableEnumFamilyValuesFieldUpdateOperationsInput | $Enums.FamilyValues | null
+  fatherName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  fatherOccupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  motherName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  motherOccupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  numberOfBrothers?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  numberOfSisters?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  marriedSiblings?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  nativePlace?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyBackground?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyLocation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  aboutFamily?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  ancestralOrigin?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  height?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  weight?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  bodyType?: Prisma.NullableEnumBodyTypeFieldUpdateOperationsInput | $Enums.BodyType | null
+  complexion?: Prisma.NullableEnumComplexionFieldUpdateOperationsInput | $Enums.Complexion | null
+  bloodGroup?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  physicalDisability?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  physicalDisabilityDetails?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  diet?: Prisma.NullableEnumDietFieldUpdateOperationsInput | $Enums.Diet | null
+  smoking?: Prisma.NullableEnumSmokingHabitFieldUpdateOperationsInput | $Enums.SmokingHabit | null
+  drinking?: Prisma.NullableEnumDrinkingHabitFieldUpdateOperationsInput | $Enums.DrinkingHabit | null
+  fitnessLevel?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  hobbiesAndInterests?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  hobbies?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  interests?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteMusic?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteSports?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteReads?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteMovies?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteCuisine?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  countryId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  cityId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  currentAddress?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  citizenship?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  residencyStatus?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  bio?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  photos?: Prisma.ProfileUpdatephotosInput | string[]
+  primaryPhoto?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  knownLanguages?: Prisma.ProfileLanguageUncheckedUpdateManyWithoutProfileNestedInput
+  preference?: Prisma.PreferenceUncheckedUpdateOneWithoutProfileNestedInput
+}
+
+export type ProfileUncheckedUpdateManyWithoutStateInput = {
+  id?: Prisma.StringFieldUpdateOperationsInput | string
+  userId?: Prisma.StringFieldUpdateOperationsInput | string
+  profileCreatedFor?: Prisma.NullableEnumProfileCreatedForFieldUpdateOperationsInput | $Enums.ProfileCreatedFor | null
+  firstName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  lastName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  gender?: Prisma.NullableEnumGenderFieldUpdateOperationsInput | $Enums.Gender | null
+  dateOfBirth?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  maritalStatus?: Prisma.NullableEnumMaritalStatusFieldUpdateOperationsInput | $Enums.MaritalStatus | null
+  numberOfChildren?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  childrenLivingWithYou?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  religionId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  casteId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  communityName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  gothram?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  denominationId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  sect?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  motherTongueId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  communityPreference?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  timeOfBirth?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  placeOfBirth?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  rasiId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  nakshatraId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  lagna?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  dasaBhukti?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  horoscopeChart?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  chevvaiDosham?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  starCompatibility?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  education?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  degree?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  fieldOfStudy?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  collegeUniversity?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  occupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  jobTitle?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  companyName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  industry?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  employmentType?: Prisma.NullableEnumEmploymentTypeFieldUpdateOperationsInput | $Enums.EmploymentType | null
+  annualIncome?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  workLocation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyType?: Prisma.NullableEnumFamilyTypeFieldUpdateOperationsInput | $Enums.FamilyType | null
+  familyStatus?: Prisma.NullableEnumFamilyStatusFieldUpdateOperationsInput | $Enums.FamilyStatus | null
+  familyValues?: Prisma.NullableEnumFamilyValuesFieldUpdateOperationsInput | $Enums.FamilyValues | null
+  fatherName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  fatherOccupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  motherName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  motherOccupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  numberOfBrothers?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  numberOfSisters?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  marriedSiblings?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  nativePlace?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyBackground?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyLocation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  aboutFamily?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  ancestralOrigin?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  height?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  weight?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  bodyType?: Prisma.NullableEnumBodyTypeFieldUpdateOperationsInput | $Enums.BodyType | null
+  complexion?: Prisma.NullableEnumComplexionFieldUpdateOperationsInput | $Enums.Complexion | null
+  bloodGroup?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  physicalDisability?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  physicalDisabilityDetails?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  diet?: Prisma.NullableEnumDietFieldUpdateOperationsInput | $Enums.Diet | null
+  smoking?: Prisma.NullableEnumSmokingHabitFieldUpdateOperationsInput | $Enums.SmokingHabit | null
+  drinking?: Prisma.NullableEnumDrinkingHabitFieldUpdateOperationsInput | $Enums.DrinkingHabit | null
+  fitnessLevel?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  hobbiesAndInterests?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  hobbies?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  interests?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteMusic?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteSports?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteReads?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteMovies?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteCuisine?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  countryId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  cityId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  currentAddress?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  citizenship?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  residencyStatus?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  bio?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  photos?: Prisma.ProfileUpdatephotosInput | string[]
+  primaryPhoto?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+}
+
+export type ProfileCreateManyCityInput = {
+  id?: string
+  userId: string
+  profileCreatedFor?: $Enums.ProfileCreatedFor | null
+  firstName?: string | null
+  lastName?: string | null
+  gender?: $Enums.Gender | null
+  dateOfBirth?: Date | string | null
+  maritalStatus?: $Enums.MaritalStatus | null
+  numberOfChildren?: number | null
+  childrenLivingWithYou?: boolean | null
+  religionId?: number | null
+  casteId?: number | null
+  communityName?: string | null
+  gothram?: string | null
+  denominationId?: number | null
+  sect?: string | null
+  motherTongueId?: number | null
+  communityPreference?: string | null
+  timeOfBirth?: string | null
+  placeOfBirth?: string | null
+  rasiId?: number | null
+  nakshatraId?: number | null
+  lagna?: string | null
+  dasaBhukti?: string | null
+  horoscopeChart?: string | null
+  chevvaiDosham?: boolean | null
+  starCompatibility?: string | null
+  education?: string | null
+  degree?: string | null
+  fieldOfStudy?: string | null
+  collegeUniversity?: string | null
+  occupation?: string | null
+  jobTitle?: string | null
+  companyName?: string | null
+  industry?: string | null
+  employmentType?: $Enums.EmploymentType | null
+  annualIncome?: string | null
+  workLocation?: string | null
+  familyType?: $Enums.FamilyType | null
+  familyStatus?: $Enums.FamilyStatus | null
+  familyValues?: $Enums.FamilyValues | null
+  fatherName?: string | null
+  fatherOccupation?: string | null
+  motherName?: string | null
+  motherOccupation?: string | null
+  numberOfBrothers?: number | null
+  numberOfSisters?: number | null
+  marriedSiblings?: number | null
+  nativePlace?: string | null
+  familyBackground?: string | null
+  familyLocation?: string | null
+  aboutFamily?: string | null
+  ancestralOrigin?: string | null
+  height?: number | null
+  weight?: string | null
+  bodyType?: $Enums.BodyType | null
+  complexion?: $Enums.Complexion | null
+  bloodGroup?: string | null
+  physicalDisability?: boolean | null
+  physicalDisabilityDetails?: string | null
+  diet?: $Enums.Diet | null
+  smoking?: $Enums.SmokingHabit | null
+  drinking?: $Enums.DrinkingHabit | null
+  fitnessLevel?: string | null
+  hobbiesAndInterests?: string | null
+  hobbies?: string | null
+  interests?: string | null
+  favouriteMusic?: string | null
+  favouriteSports?: string | null
+  favouriteReads?: string | null
+  favouriteMovies?: string | null
+  favouriteCuisine?: string | null
+  countryId?: number | null
+  stateId?: number | null
+  currentAddress?: string | null
+  citizenship?: string | null
+  residencyStatus?: string | null
+  bio?: string | null
+  photos?: Prisma.ProfileCreatephotosInput | string[]
+  primaryPhoto?: string | null
+  createdAt?: Date | string
+  updatedAt?: Date | string
+}
+
+export type ProfileUpdateWithoutCityInput = {
+  id?: Prisma.StringFieldUpdateOperationsInput | string
+  profileCreatedFor?: Prisma.NullableEnumProfileCreatedForFieldUpdateOperationsInput | $Enums.ProfileCreatedFor | null
+  firstName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  lastName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  gender?: Prisma.NullableEnumGenderFieldUpdateOperationsInput | $Enums.Gender | null
+  dateOfBirth?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  maritalStatus?: Prisma.NullableEnumMaritalStatusFieldUpdateOperationsInput | $Enums.MaritalStatus | null
+  numberOfChildren?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  childrenLivingWithYou?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  communityName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  gothram?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  sect?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  communityPreference?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  timeOfBirth?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  placeOfBirth?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  lagna?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  dasaBhukti?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  horoscopeChart?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  chevvaiDosham?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  starCompatibility?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  education?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  degree?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  fieldOfStudy?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  collegeUniversity?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  occupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  jobTitle?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  companyName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  industry?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  employmentType?: Prisma.NullableEnumEmploymentTypeFieldUpdateOperationsInput | $Enums.EmploymentType | null
+  annualIncome?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  workLocation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyType?: Prisma.NullableEnumFamilyTypeFieldUpdateOperationsInput | $Enums.FamilyType | null
+  familyStatus?: Prisma.NullableEnumFamilyStatusFieldUpdateOperationsInput | $Enums.FamilyStatus | null
+  familyValues?: Prisma.NullableEnumFamilyValuesFieldUpdateOperationsInput | $Enums.FamilyValues | null
+  fatherName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  fatherOccupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  motherName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  motherOccupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  numberOfBrothers?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  numberOfSisters?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  marriedSiblings?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  nativePlace?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyBackground?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyLocation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  aboutFamily?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  ancestralOrigin?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  height?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  weight?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  bodyType?: Prisma.NullableEnumBodyTypeFieldUpdateOperationsInput | $Enums.BodyType | null
+  complexion?: Prisma.NullableEnumComplexionFieldUpdateOperationsInput | $Enums.Complexion | null
+  bloodGroup?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  physicalDisability?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  physicalDisabilityDetails?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  diet?: Prisma.NullableEnumDietFieldUpdateOperationsInput | $Enums.Diet | null
+  smoking?: Prisma.NullableEnumSmokingHabitFieldUpdateOperationsInput | $Enums.SmokingHabit | null
+  drinking?: Prisma.NullableEnumDrinkingHabitFieldUpdateOperationsInput | $Enums.DrinkingHabit | null
+  fitnessLevel?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  hobbiesAndInterests?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  hobbies?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  interests?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteMusic?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteSports?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteReads?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteMovies?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteCuisine?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  currentAddress?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  citizenship?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  residencyStatus?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  bio?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  photos?: Prisma.ProfileUpdatephotosInput | string[]
+  primaryPhoto?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  user?: Prisma.UserUpdateOneRequiredWithoutProfileNestedInput
+  religion?: Prisma.ReligionUpdateOneWithoutProfilesNestedInput
+  caste?: Prisma.CasteUpdateOneWithoutProfilesNestedInput
+  denomination?: Prisma.DenominationUpdateOneWithoutProfilesNestedInput
+  motherTongue?: Prisma.LanguageUpdateOneWithoutProfilesMotherTongueNestedInput
+  knownLanguages?: Prisma.ProfileLanguageUpdateManyWithoutProfileNestedInput
+  rasi?: Prisma.RasiUpdateOneWithoutProfilesNestedInput
+  nakshatra?: Prisma.NakshatraUpdateOneWithoutProfilesNestedInput
+  country?: Prisma.CountryUpdateOneWithoutProfilesNestedInput
+  state?: Prisma.StateUpdateOneWithoutProfilesNestedInput
+  preference?: Prisma.PreferenceUpdateOneWithoutProfileNestedInput
+}
+
+export type ProfileUncheckedUpdateWithoutCityInput = {
+  id?: Prisma.StringFieldUpdateOperationsInput | string
+  userId?: Prisma.StringFieldUpdateOperationsInput | string
+  profileCreatedFor?: Prisma.NullableEnumProfileCreatedForFieldUpdateOperationsInput | $Enums.ProfileCreatedFor | null
+  firstName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  lastName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  gender?: Prisma.NullableEnumGenderFieldUpdateOperationsInput | $Enums.Gender | null
+  dateOfBirth?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  maritalStatus?: Prisma.NullableEnumMaritalStatusFieldUpdateOperationsInput | $Enums.MaritalStatus | null
+  numberOfChildren?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  childrenLivingWithYou?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  religionId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  casteId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  communityName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  gothram?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  denominationId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  sect?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  motherTongueId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  communityPreference?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  timeOfBirth?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  placeOfBirth?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  rasiId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  nakshatraId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  lagna?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  dasaBhukti?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  horoscopeChart?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  chevvaiDosham?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  starCompatibility?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  education?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  degree?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  fieldOfStudy?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  collegeUniversity?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  occupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  jobTitle?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  companyName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  industry?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  employmentType?: Prisma.NullableEnumEmploymentTypeFieldUpdateOperationsInput | $Enums.EmploymentType | null
+  annualIncome?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  workLocation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyType?: Prisma.NullableEnumFamilyTypeFieldUpdateOperationsInput | $Enums.FamilyType | null
+  familyStatus?: Prisma.NullableEnumFamilyStatusFieldUpdateOperationsInput | $Enums.FamilyStatus | null
+  familyValues?: Prisma.NullableEnumFamilyValuesFieldUpdateOperationsInput | $Enums.FamilyValues | null
+  fatherName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  fatherOccupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  motherName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  motherOccupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  numberOfBrothers?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  numberOfSisters?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  marriedSiblings?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  nativePlace?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyBackground?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyLocation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  aboutFamily?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  ancestralOrigin?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  height?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  weight?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  bodyType?: Prisma.NullableEnumBodyTypeFieldUpdateOperationsInput | $Enums.BodyType | null
+  complexion?: Prisma.NullableEnumComplexionFieldUpdateOperationsInput | $Enums.Complexion | null
+  bloodGroup?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  physicalDisability?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  physicalDisabilityDetails?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  diet?: Prisma.NullableEnumDietFieldUpdateOperationsInput | $Enums.Diet | null
+  smoking?: Prisma.NullableEnumSmokingHabitFieldUpdateOperationsInput | $Enums.SmokingHabit | null
+  drinking?: Prisma.NullableEnumDrinkingHabitFieldUpdateOperationsInput | $Enums.DrinkingHabit | null
+  fitnessLevel?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  hobbiesAndInterests?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  hobbies?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  interests?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteMusic?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteSports?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteReads?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteMovies?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteCuisine?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  countryId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  stateId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  currentAddress?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  citizenship?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  residencyStatus?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  bio?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  photos?: Prisma.ProfileUpdatephotosInput | string[]
+  primaryPhoto?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  knownLanguages?: Prisma.ProfileLanguageUncheckedUpdateManyWithoutProfileNestedInput
+  preference?: Prisma.PreferenceUncheckedUpdateOneWithoutProfileNestedInput
+}
+
+export type ProfileUncheckedUpdateManyWithoutCityInput = {
+  id?: Prisma.StringFieldUpdateOperationsInput | string
+  userId?: Prisma.StringFieldUpdateOperationsInput | string
+  profileCreatedFor?: Prisma.NullableEnumProfileCreatedForFieldUpdateOperationsInput | $Enums.ProfileCreatedFor | null
+  firstName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  lastName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  gender?: Prisma.NullableEnumGenderFieldUpdateOperationsInput | $Enums.Gender | null
+  dateOfBirth?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  maritalStatus?: Prisma.NullableEnumMaritalStatusFieldUpdateOperationsInput | $Enums.MaritalStatus | null
+  numberOfChildren?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  childrenLivingWithYou?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  religionId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  casteId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  communityName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  gothram?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  denominationId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  sect?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  motherTongueId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  communityPreference?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  timeOfBirth?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  placeOfBirth?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  rasiId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  nakshatraId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  lagna?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  dasaBhukti?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  horoscopeChart?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  chevvaiDosham?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  starCompatibility?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  education?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  degree?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  fieldOfStudy?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  collegeUniversity?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  occupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  jobTitle?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  companyName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  industry?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  employmentType?: Prisma.NullableEnumEmploymentTypeFieldUpdateOperationsInput | $Enums.EmploymentType | null
+  annualIncome?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  workLocation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyType?: Prisma.NullableEnumFamilyTypeFieldUpdateOperationsInput | $Enums.FamilyType | null
+  familyStatus?: Prisma.NullableEnumFamilyStatusFieldUpdateOperationsInput | $Enums.FamilyStatus | null
+  familyValues?: Prisma.NullableEnumFamilyValuesFieldUpdateOperationsInput | $Enums.FamilyValues | null
+  fatherName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  fatherOccupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  motherName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  motherOccupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  numberOfBrothers?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  numberOfSisters?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  marriedSiblings?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  nativePlace?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyBackground?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyLocation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  aboutFamily?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  ancestralOrigin?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  height?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  weight?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  bodyType?: Prisma.NullableEnumBodyTypeFieldUpdateOperationsInput | $Enums.BodyType | null
+  complexion?: Prisma.NullableEnumComplexionFieldUpdateOperationsInput | $Enums.Complexion | null
+  bloodGroup?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  physicalDisability?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  physicalDisabilityDetails?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  diet?: Prisma.NullableEnumDietFieldUpdateOperationsInput | $Enums.Diet | null
+  smoking?: Prisma.NullableEnumSmokingHabitFieldUpdateOperationsInput | $Enums.SmokingHabit | null
+  drinking?: Prisma.NullableEnumDrinkingHabitFieldUpdateOperationsInput | $Enums.DrinkingHabit | null
+  fitnessLevel?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  hobbiesAndInterests?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  hobbies?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  interests?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteMusic?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteSports?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteReads?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteMovies?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteCuisine?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  countryId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  stateId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  currentAddress?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  citizenship?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  residencyStatus?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  bio?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  photos?: Prisma.ProfileUpdatephotosInput | string[]
+  primaryPhoto?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+}
+
+export type ProfileCreateManyNakshatraInput = {
+  id?: string
+  userId: string
+  profileCreatedFor?: $Enums.ProfileCreatedFor | null
+  firstName?: string | null
+  lastName?: string | null
+  gender?: $Enums.Gender | null
+  dateOfBirth?: Date | string | null
+  maritalStatus?: $Enums.MaritalStatus | null
+  numberOfChildren?: number | null
+  childrenLivingWithYou?: boolean | null
+  religionId?: number | null
+  casteId?: number | null
+  communityName?: string | null
+  gothram?: string | null
+  denominationId?: number | null
+  sect?: string | null
+  motherTongueId?: number | null
+  communityPreference?: string | null
+  timeOfBirth?: string | null
+  placeOfBirth?: string | null
+  rasiId?: number | null
+  lagna?: string | null
+  dasaBhukti?: string | null
+  horoscopeChart?: string | null
+  chevvaiDosham?: boolean | null
+  starCompatibility?: string | null
+  education?: string | null
+  degree?: string | null
+  fieldOfStudy?: string | null
+  collegeUniversity?: string | null
+  occupation?: string | null
+  jobTitle?: string | null
+  companyName?: string | null
+  industry?: string | null
+  employmentType?: $Enums.EmploymentType | null
+  annualIncome?: string | null
+  workLocation?: string | null
+  familyType?: $Enums.FamilyType | null
+  familyStatus?: $Enums.FamilyStatus | null
+  familyValues?: $Enums.FamilyValues | null
+  fatherName?: string | null
+  fatherOccupation?: string | null
+  motherName?: string | null
+  motherOccupation?: string | null
+  numberOfBrothers?: number | null
+  numberOfSisters?: number | null
+  marriedSiblings?: number | null
+  nativePlace?: string | null
+  familyBackground?: string | null
+  familyLocation?: string | null
+  aboutFamily?: string | null
+  ancestralOrigin?: string | null
+  height?: number | null
+  weight?: string | null
+  bodyType?: $Enums.BodyType | null
+  complexion?: $Enums.Complexion | null
+  bloodGroup?: string | null
+  physicalDisability?: boolean | null
+  physicalDisabilityDetails?: string | null
+  diet?: $Enums.Diet | null
+  smoking?: $Enums.SmokingHabit | null
+  drinking?: $Enums.DrinkingHabit | null
+  fitnessLevel?: string | null
+  hobbiesAndInterests?: string | null
+  hobbies?: string | null
+  interests?: string | null
+  favouriteMusic?: string | null
+  favouriteSports?: string | null
+  favouriteReads?: string | null
+  favouriteMovies?: string | null
+  favouriteCuisine?: string | null
+  countryId?: number | null
+  stateId?: number | null
+  cityId?: number | null
+  currentAddress?: string | null
+  citizenship?: string | null
+  residencyStatus?: string | null
+  bio?: string | null
+  photos?: Prisma.ProfileCreatephotosInput | string[]
+  primaryPhoto?: string | null
+  createdAt?: Date | string
+  updatedAt?: Date | string
+}
+
+export type ProfileUpdateWithoutNakshatraInput = {
+  id?: Prisma.StringFieldUpdateOperationsInput | string
+  profileCreatedFor?: Prisma.NullableEnumProfileCreatedForFieldUpdateOperationsInput | $Enums.ProfileCreatedFor | null
+  firstName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  lastName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  gender?: Prisma.NullableEnumGenderFieldUpdateOperationsInput | $Enums.Gender | null
+  dateOfBirth?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  maritalStatus?: Prisma.NullableEnumMaritalStatusFieldUpdateOperationsInput | $Enums.MaritalStatus | null
+  numberOfChildren?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  childrenLivingWithYou?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  communityName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  gothram?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  sect?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  communityPreference?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  timeOfBirth?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  placeOfBirth?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  lagna?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  dasaBhukti?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  horoscopeChart?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  chevvaiDosham?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  starCompatibility?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  education?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  degree?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  fieldOfStudy?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  collegeUniversity?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  occupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  jobTitle?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  companyName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  industry?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  employmentType?: Prisma.NullableEnumEmploymentTypeFieldUpdateOperationsInput | $Enums.EmploymentType | null
+  annualIncome?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  workLocation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyType?: Prisma.NullableEnumFamilyTypeFieldUpdateOperationsInput | $Enums.FamilyType | null
+  familyStatus?: Prisma.NullableEnumFamilyStatusFieldUpdateOperationsInput | $Enums.FamilyStatus | null
+  familyValues?: Prisma.NullableEnumFamilyValuesFieldUpdateOperationsInput | $Enums.FamilyValues | null
+  fatherName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  fatherOccupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  motherName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  motherOccupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  numberOfBrothers?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  numberOfSisters?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  marriedSiblings?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  nativePlace?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyBackground?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyLocation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  aboutFamily?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  ancestralOrigin?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  height?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  weight?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  bodyType?: Prisma.NullableEnumBodyTypeFieldUpdateOperationsInput | $Enums.BodyType | null
+  complexion?: Prisma.NullableEnumComplexionFieldUpdateOperationsInput | $Enums.Complexion | null
+  bloodGroup?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  physicalDisability?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  physicalDisabilityDetails?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  diet?: Prisma.NullableEnumDietFieldUpdateOperationsInput | $Enums.Diet | null
+  smoking?: Prisma.NullableEnumSmokingHabitFieldUpdateOperationsInput | $Enums.SmokingHabit | null
+  drinking?: Prisma.NullableEnumDrinkingHabitFieldUpdateOperationsInput | $Enums.DrinkingHabit | null
+  fitnessLevel?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  hobbiesAndInterests?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  hobbies?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  interests?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteMusic?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteSports?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteReads?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteMovies?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteCuisine?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  currentAddress?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  citizenship?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  residencyStatus?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  bio?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  photos?: Prisma.ProfileUpdatephotosInput | string[]
+  primaryPhoto?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  user?: Prisma.UserUpdateOneRequiredWithoutProfileNestedInput
+  religion?: Prisma.ReligionUpdateOneWithoutProfilesNestedInput
+  caste?: Prisma.CasteUpdateOneWithoutProfilesNestedInput
+  denomination?: Prisma.DenominationUpdateOneWithoutProfilesNestedInput
+  motherTongue?: Prisma.LanguageUpdateOneWithoutProfilesMotherTongueNestedInput
+  knownLanguages?: Prisma.ProfileLanguageUpdateManyWithoutProfileNestedInput
+  rasi?: Prisma.RasiUpdateOneWithoutProfilesNestedInput
+  country?: Prisma.CountryUpdateOneWithoutProfilesNestedInput
+  state?: Prisma.StateUpdateOneWithoutProfilesNestedInput
+  city?: Prisma.CityUpdateOneWithoutProfilesNestedInput
+  preference?: Prisma.PreferenceUpdateOneWithoutProfileNestedInput
+}
+
+export type ProfileUncheckedUpdateWithoutNakshatraInput = {
+  id?: Prisma.StringFieldUpdateOperationsInput | string
+  userId?: Prisma.StringFieldUpdateOperationsInput | string
+  profileCreatedFor?: Prisma.NullableEnumProfileCreatedForFieldUpdateOperationsInput | $Enums.ProfileCreatedFor | null
+  firstName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  lastName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  gender?: Prisma.NullableEnumGenderFieldUpdateOperationsInput | $Enums.Gender | null
+  dateOfBirth?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  maritalStatus?: Prisma.NullableEnumMaritalStatusFieldUpdateOperationsInput | $Enums.MaritalStatus | null
+  numberOfChildren?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  childrenLivingWithYou?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  religionId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  casteId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  communityName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  gothram?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  denominationId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  sect?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  motherTongueId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  communityPreference?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  timeOfBirth?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  placeOfBirth?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  rasiId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  lagna?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  dasaBhukti?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  horoscopeChart?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  chevvaiDosham?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  starCompatibility?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  education?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  degree?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  fieldOfStudy?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  collegeUniversity?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  occupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  jobTitle?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  companyName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  industry?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  employmentType?: Prisma.NullableEnumEmploymentTypeFieldUpdateOperationsInput | $Enums.EmploymentType | null
+  annualIncome?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  workLocation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyType?: Prisma.NullableEnumFamilyTypeFieldUpdateOperationsInput | $Enums.FamilyType | null
+  familyStatus?: Prisma.NullableEnumFamilyStatusFieldUpdateOperationsInput | $Enums.FamilyStatus | null
+  familyValues?: Prisma.NullableEnumFamilyValuesFieldUpdateOperationsInput | $Enums.FamilyValues | null
+  fatherName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  fatherOccupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  motherName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  motherOccupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  numberOfBrothers?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  numberOfSisters?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  marriedSiblings?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  nativePlace?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyBackground?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyLocation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  aboutFamily?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  ancestralOrigin?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  height?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  weight?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  bodyType?: Prisma.NullableEnumBodyTypeFieldUpdateOperationsInput | $Enums.BodyType | null
+  complexion?: Prisma.NullableEnumComplexionFieldUpdateOperationsInput | $Enums.Complexion | null
+  bloodGroup?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  physicalDisability?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  physicalDisabilityDetails?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  diet?: Prisma.NullableEnumDietFieldUpdateOperationsInput | $Enums.Diet | null
+  smoking?: Prisma.NullableEnumSmokingHabitFieldUpdateOperationsInput | $Enums.SmokingHabit | null
+  drinking?: Prisma.NullableEnumDrinkingHabitFieldUpdateOperationsInput | $Enums.DrinkingHabit | null
+  fitnessLevel?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  hobbiesAndInterests?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  hobbies?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  interests?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteMusic?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteSports?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteReads?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteMovies?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteCuisine?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  countryId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  stateId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  cityId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  currentAddress?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  citizenship?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  residencyStatus?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  bio?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  photos?: Prisma.ProfileUpdatephotosInput | string[]
+  primaryPhoto?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  knownLanguages?: Prisma.ProfileLanguageUncheckedUpdateManyWithoutProfileNestedInput
+  preference?: Prisma.PreferenceUncheckedUpdateOneWithoutProfileNestedInput
+}
+
+export type ProfileUncheckedUpdateManyWithoutNakshatraInput = {
+  id?: Prisma.StringFieldUpdateOperationsInput | string
+  userId?: Prisma.StringFieldUpdateOperationsInput | string
+  profileCreatedFor?: Prisma.NullableEnumProfileCreatedForFieldUpdateOperationsInput | $Enums.ProfileCreatedFor | null
+  firstName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  lastName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  gender?: Prisma.NullableEnumGenderFieldUpdateOperationsInput | $Enums.Gender | null
+  dateOfBirth?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  maritalStatus?: Prisma.NullableEnumMaritalStatusFieldUpdateOperationsInput | $Enums.MaritalStatus | null
+  numberOfChildren?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  childrenLivingWithYou?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  religionId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  casteId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  communityName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  gothram?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  denominationId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  sect?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  motherTongueId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  communityPreference?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  timeOfBirth?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  placeOfBirth?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  rasiId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  lagna?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  dasaBhukti?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  horoscopeChart?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  chevvaiDosham?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  starCompatibility?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  education?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  degree?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  fieldOfStudy?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  collegeUniversity?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  occupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  jobTitle?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  companyName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  industry?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  employmentType?: Prisma.NullableEnumEmploymentTypeFieldUpdateOperationsInput | $Enums.EmploymentType | null
+  annualIncome?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  workLocation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyType?: Prisma.NullableEnumFamilyTypeFieldUpdateOperationsInput | $Enums.FamilyType | null
+  familyStatus?: Prisma.NullableEnumFamilyStatusFieldUpdateOperationsInput | $Enums.FamilyStatus | null
+  familyValues?: Prisma.NullableEnumFamilyValuesFieldUpdateOperationsInput | $Enums.FamilyValues | null
+  fatherName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  fatherOccupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  motherName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  motherOccupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  numberOfBrothers?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  numberOfSisters?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  marriedSiblings?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  nativePlace?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyBackground?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyLocation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  aboutFamily?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  ancestralOrigin?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  height?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  weight?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  bodyType?: Prisma.NullableEnumBodyTypeFieldUpdateOperationsInput | $Enums.BodyType | null
+  complexion?: Prisma.NullableEnumComplexionFieldUpdateOperationsInput | $Enums.Complexion | null
+  bloodGroup?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  physicalDisability?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  physicalDisabilityDetails?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  diet?: Prisma.NullableEnumDietFieldUpdateOperationsInput | $Enums.Diet | null
+  smoking?: Prisma.NullableEnumSmokingHabitFieldUpdateOperationsInput | $Enums.SmokingHabit | null
+  drinking?: Prisma.NullableEnumDrinkingHabitFieldUpdateOperationsInput | $Enums.DrinkingHabit | null
+  fitnessLevel?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  hobbiesAndInterests?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  hobbies?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  interests?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteMusic?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteSports?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteReads?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteMovies?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteCuisine?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  countryId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  stateId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  cityId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  currentAddress?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  citizenship?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  residencyStatus?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  bio?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  photos?: Prisma.ProfileUpdatephotosInput | string[]
+  primaryPhoto?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+}
+
+export type ProfileCreateManyRasiInput = {
+  id?: string
+  userId: string
+  profileCreatedFor?: $Enums.ProfileCreatedFor | null
+  firstName?: string | null
+  lastName?: string | null
+  gender?: $Enums.Gender | null
+  dateOfBirth?: Date | string | null
+  maritalStatus?: $Enums.MaritalStatus | null
+  numberOfChildren?: number | null
+  childrenLivingWithYou?: boolean | null
+  religionId?: number | null
+  casteId?: number | null
+  communityName?: string | null
+  gothram?: string | null
+  denominationId?: number | null
+  sect?: string | null
+  motherTongueId?: number | null
+  communityPreference?: string | null
+  timeOfBirth?: string | null
+  placeOfBirth?: string | null
+  nakshatraId?: number | null
+  lagna?: string | null
+  dasaBhukti?: string | null
+  horoscopeChart?: string | null
+  chevvaiDosham?: boolean | null
+  starCompatibility?: string | null
+  education?: string | null
+  degree?: string | null
+  fieldOfStudy?: string | null
+  collegeUniversity?: string | null
+  occupation?: string | null
+  jobTitle?: string | null
+  companyName?: string | null
+  industry?: string | null
+  employmentType?: $Enums.EmploymentType | null
+  annualIncome?: string | null
+  workLocation?: string | null
+  familyType?: $Enums.FamilyType | null
+  familyStatus?: $Enums.FamilyStatus | null
+  familyValues?: $Enums.FamilyValues | null
+  fatherName?: string | null
+  fatherOccupation?: string | null
+  motherName?: string | null
+  motherOccupation?: string | null
+  numberOfBrothers?: number | null
+  numberOfSisters?: number | null
+  marriedSiblings?: number | null
+  nativePlace?: string | null
+  familyBackground?: string | null
+  familyLocation?: string | null
+  aboutFamily?: string | null
+  ancestralOrigin?: string | null
+  height?: number | null
+  weight?: string | null
+  bodyType?: $Enums.BodyType | null
+  complexion?: $Enums.Complexion | null
+  bloodGroup?: string | null
+  physicalDisability?: boolean | null
+  physicalDisabilityDetails?: string | null
+  diet?: $Enums.Diet | null
+  smoking?: $Enums.SmokingHabit | null
+  drinking?: $Enums.DrinkingHabit | null
+  fitnessLevel?: string | null
+  hobbiesAndInterests?: string | null
+  hobbies?: string | null
+  interests?: string | null
+  favouriteMusic?: string | null
+  favouriteSports?: string | null
+  favouriteReads?: string | null
+  favouriteMovies?: string | null
+  favouriteCuisine?: string | null
+  countryId?: number | null
+  stateId?: number | null
+  cityId?: number | null
+  currentAddress?: string | null
+  citizenship?: string | null
+  residencyStatus?: string | null
+  bio?: string | null
+  photos?: Prisma.ProfileCreatephotosInput | string[]
+  primaryPhoto?: string | null
+  createdAt?: Date | string
+  updatedAt?: Date | string
+}
+
+export type ProfileUpdateWithoutRasiInput = {
+  id?: Prisma.StringFieldUpdateOperationsInput | string
+  profileCreatedFor?: Prisma.NullableEnumProfileCreatedForFieldUpdateOperationsInput | $Enums.ProfileCreatedFor | null
+  firstName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  lastName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  gender?: Prisma.NullableEnumGenderFieldUpdateOperationsInput | $Enums.Gender | null
+  dateOfBirth?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  maritalStatus?: Prisma.NullableEnumMaritalStatusFieldUpdateOperationsInput | $Enums.MaritalStatus | null
+  numberOfChildren?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  childrenLivingWithYou?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  communityName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  gothram?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  sect?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  communityPreference?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  timeOfBirth?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  placeOfBirth?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  lagna?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  dasaBhukti?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  horoscopeChart?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  chevvaiDosham?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  starCompatibility?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  education?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  degree?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  fieldOfStudy?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  collegeUniversity?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  occupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  jobTitle?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  companyName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  industry?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  employmentType?: Prisma.NullableEnumEmploymentTypeFieldUpdateOperationsInput | $Enums.EmploymentType | null
+  annualIncome?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  workLocation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyType?: Prisma.NullableEnumFamilyTypeFieldUpdateOperationsInput | $Enums.FamilyType | null
+  familyStatus?: Prisma.NullableEnumFamilyStatusFieldUpdateOperationsInput | $Enums.FamilyStatus | null
+  familyValues?: Prisma.NullableEnumFamilyValuesFieldUpdateOperationsInput | $Enums.FamilyValues | null
+  fatherName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  fatherOccupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  motherName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  motherOccupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  numberOfBrothers?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  numberOfSisters?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  marriedSiblings?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  nativePlace?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyBackground?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyLocation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  aboutFamily?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  ancestralOrigin?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  height?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  weight?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  bodyType?: Prisma.NullableEnumBodyTypeFieldUpdateOperationsInput | $Enums.BodyType | null
+  complexion?: Prisma.NullableEnumComplexionFieldUpdateOperationsInput | $Enums.Complexion | null
+  bloodGroup?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  physicalDisability?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  physicalDisabilityDetails?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  diet?: Prisma.NullableEnumDietFieldUpdateOperationsInput | $Enums.Diet | null
+  smoking?: Prisma.NullableEnumSmokingHabitFieldUpdateOperationsInput | $Enums.SmokingHabit | null
+  drinking?: Prisma.NullableEnumDrinkingHabitFieldUpdateOperationsInput | $Enums.DrinkingHabit | null
+  fitnessLevel?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  hobbiesAndInterests?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  hobbies?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  interests?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteMusic?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteSports?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteReads?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteMovies?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteCuisine?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  currentAddress?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  citizenship?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  residencyStatus?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  bio?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  photos?: Prisma.ProfileUpdatephotosInput | string[]
+  primaryPhoto?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  user?: Prisma.UserUpdateOneRequiredWithoutProfileNestedInput
+  religion?: Prisma.ReligionUpdateOneWithoutProfilesNestedInput
+  caste?: Prisma.CasteUpdateOneWithoutProfilesNestedInput
+  denomination?: Prisma.DenominationUpdateOneWithoutProfilesNestedInput
+  motherTongue?: Prisma.LanguageUpdateOneWithoutProfilesMotherTongueNestedInput
+  knownLanguages?: Prisma.ProfileLanguageUpdateManyWithoutProfileNestedInput
+  nakshatra?: Prisma.NakshatraUpdateOneWithoutProfilesNestedInput
+  country?: Prisma.CountryUpdateOneWithoutProfilesNestedInput
+  state?: Prisma.StateUpdateOneWithoutProfilesNestedInput
+  city?: Prisma.CityUpdateOneWithoutProfilesNestedInput
+  preference?: Prisma.PreferenceUpdateOneWithoutProfileNestedInput
+}
+
+export type ProfileUncheckedUpdateWithoutRasiInput = {
+  id?: Prisma.StringFieldUpdateOperationsInput | string
+  userId?: Prisma.StringFieldUpdateOperationsInput | string
+  profileCreatedFor?: Prisma.NullableEnumProfileCreatedForFieldUpdateOperationsInput | $Enums.ProfileCreatedFor | null
+  firstName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  lastName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  gender?: Prisma.NullableEnumGenderFieldUpdateOperationsInput | $Enums.Gender | null
+  dateOfBirth?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  maritalStatus?: Prisma.NullableEnumMaritalStatusFieldUpdateOperationsInput | $Enums.MaritalStatus | null
+  numberOfChildren?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  childrenLivingWithYou?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  religionId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  casteId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  communityName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  gothram?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  denominationId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  sect?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  motherTongueId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  communityPreference?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  timeOfBirth?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  placeOfBirth?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  nakshatraId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  lagna?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  dasaBhukti?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  horoscopeChart?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  chevvaiDosham?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  starCompatibility?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  education?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  degree?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  fieldOfStudy?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  collegeUniversity?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  occupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  jobTitle?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  companyName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  industry?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  employmentType?: Prisma.NullableEnumEmploymentTypeFieldUpdateOperationsInput | $Enums.EmploymentType | null
+  annualIncome?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  workLocation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyType?: Prisma.NullableEnumFamilyTypeFieldUpdateOperationsInput | $Enums.FamilyType | null
+  familyStatus?: Prisma.NullableEnumFamilyStatusFieldUpdateOperationsInput | $Enums.FamilyStatus | null
+  familyValues?: Prisma.NullableEnumFamilyValuesFieldUpdateOperationsInput | $Enums.FamilyValues | null
+  fatherName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  fatherOccupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  motherName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  motherOccupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  numberOfBrothers?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  numberOfSisters?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  marriedSiblings?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  nativePlace?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyBackground?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyLocation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  aboutFamily?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  ancestralOrigin?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  height?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  weight?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  bodyType?: Prisma.NullableEnumBodyTypeFieldUpdateOperationsInput | $Enums.BodyType | null
+  complexion?: Prisma.NullableEnumComplexionFieldUpdateOperationsInput | $Enums.Complexion | null
+  bloodGroup?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  physicalDisability?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  physicalDisabilityDetails?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  diet?: Prisma.NullableEnumDietFieldUpdateOperationsInput | $Enums.Diet | null
+  smoking?: Prisma.NullableEnumSmokingHabitFieldUpdateOperationsInput | $Enums.SmokingHabit | null
+  drinking?: Prisma.NullableEnumDrinkingHabitFieldUpdateOperationsInput | $Enums.DrinkingHabit | null
+  fitnessLevel?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  hobbiesAndInterests?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  hobbies?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  interests?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteMusic?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteSports?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteReads?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteMovies?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteCuisine?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  countryId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  stateId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  cityId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  currentAddress?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  citizenship?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  residencyStatus?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  bio?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  photos?: Prisma.ProfileUpdatephotosInput | string[]
+  primaryPhoto?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  knownLanguages?: Prisma.ProfileLanguageUncheckedUpdateManyWithoutProfileNestedInput
+  preference?: Prisma.PreferenceUncheckedUpdateOneWithoutProfileNestedInput
+}
+
+export type ProfileUncheckedUpdateManyWithoutRasiInput = {
+  id?: Prisma.StringFieldUpdateOperationsInput | string
+  userId?: Prisma.StringFieldUpdateOperationsInput | string
+  profileCreatedFor?: Prisma.NullableEnumProfileCreatedForFieldUpdateOperationsInput | $Enums.ProfileCreatedFor | null
+  firstName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  lastName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  gender?: Prisma.NullableEnumGenderFieldUpdateOperationsInput | $Enums.Gender | null
+  dateOfBirth?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  maritalStatus?: Prisma.NullableEnumMaritalStatusFieldUpdateOperationsInput | $Enums.MaritalStatus | null
+  numberOfChildren?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  childrenLivingWithYou?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  religionId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  casteId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  communityName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  gothram?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  denominationId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  sect?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  motherTongueId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  communityPreference?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  timeOfBirth?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  placeOfBirth?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  nakshatraId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  lagna?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  dasaBhukti?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  horoscopeChart?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  chevvaiDosham?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  starCompatibility?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  education?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  degree?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  fieldOfStudy?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  collegeUniversity?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  occupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  jobTitle?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  companyName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  industry?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  employmentType?: Prisma.NullableEnumEmploymentTypeFieldUpdateOperationsInput | $Enums.EmploymentType | null
+  annualIncome?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  workLocation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyType?: Prisma.NullableEnumFamilyTypeFieldUpdateOperationsInput | $Enums.FamilyType | null
+  familyStatus?: Prisma.NullableEnumFamilyStatusFieldUpdateOperationsInput | $Enums.FamilyStatus | null
+  familyValues?: Prisma.NullableEnumFamilyValuesFieldUpdateOperationsInput | $Enums.FamilyValues | null
+  fatherName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  fatherOccupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  motherName?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  motherOccupation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  numberOfBrothers?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  numberOfSisters?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  marriedSiblings?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  nativePlace?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyBackground?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  familyLocation?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  aboutFamily?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  ancestralOrigin?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  height?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  weight?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  bodyType?: Prisma.NullableEnumBodyTypeFieldUpdateOperationsInput | $Enums.BodyType | null
+  complexion?: Prisma.NullableEnumComplexionFieldUpdateOperationsInput | $Enums.Complexion | null
+  bloodGroup?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  physicalDisability?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  physicalDisabilityDetails?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  diet?: Prisma.NullableEnumDietFieldUpdateOperationsInput | $Enums.Diet | null
+  smoking?: Prisma.NullableEnumSmokingHabitFieldUpdateOperationsInput | $Enums.SmokingHabit | null
+  drinking?: Prisma.NullableEnumDrinkingHabitFieldUpdateOperationsInput | $Enums.DrinkingHabit | null
+  fitnessLevel?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  hobbiesAndInterests?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  hobbies?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  interests?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteMusic?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteSports?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteReads?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteMovies?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  favouriteCuisine?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  countryId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  stateId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  cityId?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  currentAddress?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  citizenship?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  residencyStatus?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   bio?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   photos?: Prisma.ProfileUpdatephotosInput | string[]
   primaryPhoto?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
@@ -970,92 +8792,406 @@ export type ProfileUncheckedUpdateWithoutPreferenceInput = {
 }
 
 
+/**
+ * Count Type ProfileCountOutputType
+ */
+
+export type ProfileCountOutputType = {
+  knownLanguages: number
+}
+
+export type ProfileCountOutputTypeSelect<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
+  knownLanguages?: boolean | ProfileCountOutputTypeCountKnownLanguagesArgs
+}
+
+/**
+ * ProfileCountOutputType without action
+ */
+export type ProfileCountOutputTypeDefaultArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
+  /**
+   * Select specific fields to fetch from the ProfileCountOutputType
+   */
+  select?: Prisma.ProfileCountOutputTypeSelect<ExtArgs> | null
+}
+
+/**
+ * ProfileCountOutputType without action
+ */
+export type ProfileCountOutputTypeCountKnownLanguagesArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
+  where?: Prisma.ProfileLanguageWhereInput
+}
+
 
 export type ProfileSelect<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = runtime.Types.Extensions.GetSelect<{
   id?: boolean
   userId?: boolean
-  age?: boolean
+  profileCreatedFor?: boolean
+  firstName?: boolean
+  lastName?: boolean
   gender?: boolean
-  religion?: boolean
-  denomination?: boolean
-  caste?: boolean
-  motherTongue?: boolean
+  dateOfBirth?: boolean
+  maritalStatus?: boolean
+  numberOfChildren?: boolean
+  childrenLivingWithYou?: boolean
+  religionId?: boolean
+  casteId?: boolean
+  communityName?: boolean
+  gothram?: boolean
+  denominationId?: boolean
+  sect?: boolean
+  motherTongueId?: boolean
+  communityPreference?: boolean
+  timeOfBirth?: boolean
+  placeOfBirth?: boolean
+  rasiId?: boolean
+  nakshatraId?: boolean
+  lagna?: boolean
+  dasaBhukti?: boolean
+  horoscopeChart?: boolean
+  chevvaiDosham?: boolean
+  starCompatibility?: boolean
   education?: boolean
+  degree?: boolean
+  fieldOfStudy?: boolean
+  collegeUniversity?: boolean
   occupation?: boolean
+  jobTitle?: boolean
+  companyName?: boolean
+  industry?: boolean
+  employmentType?: boolean
   annualIncome?: boolean
-  city?: boolean
-  state?: boolean
-  country?: boolean
+  workLocation?: boolean
+  familyType?: boolean
+  familyStatus?: boolean
+  familyValues?: boolean
+  fatherName?: boolean
+  fatherOccupation?: boolean
+  motherName?: boolean
+  motherOccupation?: boolean
+  numberOfBrothers?: boolean
+  numberOfSisters?: boolean
+  marriedSiblings?: boolean
+  nativePlace?: boolean
+  familyBackground?: boolean
+  familyLocation?: boolean
+  aboutFamily?: boolean
+  ancestralOrigin?: boolean
+  height?: boolean
+  weight?: boolean
+  bodyType?: boolean
+  complexion?: boolean
+  bloodGroup?: boolean
+  physicalDisability?: boolean
+  physicalDisabilityDetails?: boolean
+  diet?: boolean
+  smoking?: boolean
+  drinking?: boolean
+  fitnessLevel?: boolean
+  hobbiesAndInterests?: boolean
+  hobbies?: boolean
+  interests?: boolean
+  favouriteMusic?: boolean
+  favouriteSports?: boolean
+  favouriteReads?: boolean
+  favouriteMovies?: boolean
+  favouriteCuisine?: boolean
+  countryId?: boolean
+  stateId?: boolean
+  cityId?: boolean
+  currentAddress?: boolean
+  citizenship?: boolean
+  residencyStatus?: boolean
   bio?: boolean
   photos?: boolean
   primaryPhoto?: boolean
   createdAt?: boolean
   updatedAt?: boolean
   user?: boolean | Prisma.UserDefaultArgs<ExtArgs>
+  religion?: boolean | Prisma.Profile$religionArgs<ExtArgs>
+  caste?: boolean | Prisma.Profile$casteArgs<ExtArgs>
+  denomination?: boolean | Prisma.Profile$denominationArgs<ExtArgs>
+  motherTongue?: boolean | Prisma.Profile$motherTongueArgs<ExtArgs>
+  knownLanguages?: boolean | Prisma.Profile$knownLanguagesArgs<ExtArgs>
+  rasi?: boolean | Prisma.Profile$rasiArgs<ExtArgs>
+  nakshatra?: boolean | Prisma.Profile$nakshatraArgs<ExtArgs>
+  country?: boolean | Prisma.Profile$countryArgs<ExtArgs>
+  state?: boolean | Prisma.Profile$stateArgs<ExtArgs>
+  city?: boolean | Prisma.Profile$cityArgs<ExtArgs>
   preference?: boolean | Prisma.Profile$preferenceArgs<ExtArgs>
+  _count?: boolean | Prisma.ProfileCountOutputTypeDefaultArgs<ExtArgs>
 }, ExtArgs["result"]["profile"]>
 
 export type ProfileSelectCreateManyAndReturn<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = runtime.Types.Extensions.GetSelect<{
   id?: boolean
   userId?: boolean
-  age?: boolean
+  profileCreatedFor?: boolean
+  firstName?: boolean
+  lastName?: boolean
   gender?: boolean
-  religion?: boolean
-  denomination?: boolean
-  caste?: boolean
-  motherTongue?: boolean
+  dateOfBirth?: boolean
+  maritalStatus?: boolean
+  numberOfChildren?: boolean
+  childrenLivingWithYou?: boolean
+  religionId?: boolean
+  casteId?: boolean
+  communityName?: boolean
+  gothram?: boolean
+  denominationId?: boolean
+  sect?: boolean
+  motherTongueId?: boolean
+  communityPreference?: boolean
+  timeOfBirth?: boolean
+  placeOfBirth?: boolean
+  rasiId?: boolean
+  nakshatraId?: boolean
+  lagna?: boolean
+  dasaBhukti?: boolean
+  horoscopeChart?: boolean
+  chevvaiDosham?: boolean
+  starCompatibility?: boolean
   education?: boolean
+  degree?: boolean
+  fieldOfStudy?: boolean
+  collegeUniversity?: boolean
   occupation?: boolean
+  jobTitle?: boolean
+  companyName?: boolean
+  industry?: boolean
+  employmentType?: boolean
   annualIncome?: boolean
-  city?: boolean
-  state?: boolean
-  country?: boolean
+  workLocation?: boolean
+  familyType?: boolean
+  familyStatus?: boolean
+  familyValues?: boolean
+  fatherName?: boolean
+  fatherOccupation?: boolean
+  motherName?: boolean
+  motherOccupation?: boolean
+  numberOfBrothers?: boolean
+  numberOfSisters?: boolean
+  marriedSiblings?: boolean
+  nativePlace?: boolean
+  familyBackground?: boolean
+  familyLocation?: boolean
+  aboutFamily?: boolean
+  ancestralOrigin?: boolean
+  height?: boolean
+  weight?: boolean
+  bodyType?: boolean
+  complexion?: boolean
+  bloodGroup?: boolean
+  physicalDisability?: boolean
+  physicalDisabilityDetails?: boolean
+  diet?: boolean
+  smoking?: boolean
+  drinking?: boolean
+  fitnessLevel?: boolean
+  hobbiesAndInterests?: boolean
+  hobbies?: boolean
+  interests?: boolean
+  favouriteMusic?: boolean
+  favouriteSports?: boolean
+  favouriteReads?: boolean
+  favouriteMovies?: boolean
+  favouriteCuisine?: boolean
+  countryId?: boolean
+  stateId?: boolean
+  cityId?: boolean
+  currentAddress?: boolean
+  citizenship?: boolean
+  residencyStatus?: boolean
   bio?: boolean
   photos?: boolean
   primaryPhoto?: boolean
   createdAt?: boolean
   updatedAt?: boolean
   user?: boolean | Prisma.UserDefaultArgs<ExtArgs>
+  religion?: boolean | Prisma.Profile$religionArgs<ExtArgs>
+  caste?: boolean | Prisma.Profile$casteArgs<ExtArgs>
+  denomination?: boolean | Prisma.Profile$denominationArgs<ExtArgs>
+  motherTongue?: boolean | Prisma.Profile$motherTongueArgs<ExtArgs>
+  rasi?: boolean | Prisma.Profile$rasiArgs<ExtArgs>
+  nakshatra?: boolean | Prisma.Profile$nakshatraArgs<ExtArgs>
+  country?: boolean | Prisma.Profile$countryArgs<ExtArgs>
+  state?: boolean | Prisma.Profile$stateArgs<ExtArgs>
+  city?: boolean | Prisma.Profile$cityArgs<ExtArgs>
 }, ExtArgs["result"]["profile"]>
 
 export type ProfileSelectUpdateManyAndReturn<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = runtime.Types.Extensions.GetSelect<{
   id?: boolean
   userId?: boolean
-  age?: boolean
+  profileCreatedFor?: boolean
+  firstName?: boolean
+  lastName?: boolean
   gender?: boolean
-  religion?: boolean
-  denomination?: boolean
-  caste?: boolean
-  motherTongue?: boolean
+  dateOfBirth?: boolean
+  maritalStatus?: boolean
+  numberOfChildren?: boolean
+  childrenLivingWithYou?: boolean
+  religionId?: boolean
+  casteId?: boolean
+  communityName?: boolean
+  gothram?: boolean
+  denominationId?: boolean
+  sect?: boolean
+  motherTongueId?: boolean
+  communityPreference?: boolean
+  timeOfBirth?: boolean
+  placeOfBirth?: boolean
+  rasiId?: boolean
+  nakshatraId?: boolean
+  lagna?: boolean
+  dasaBhukti?: boolean
+  horoscopeChart?: boolean
+  chevvaiDosham?: boolean
+  starCompatibility?: boolean
   education?: boolean
+  degree?: boolean
+  fieldOfStudy?: boolean
+  collegeUniversity?: boolean
   occupation?: boolean
+  jobTitle?: boolean
+  companyName?: boolean
+  industry?: boolean
+  employmentType?: boolean
   annualIncome?: boolean
-  city?: boolean
-  state?: boolean
-  country?: boolean
+  workLocation?: boolean
+  familyType?: boolean
+  familyStatus?: boolean
+  familyValues?: boolean
+  fatherName?: boolean
+  fatherOccupation?: boolean
+  motherName?: boolean
+  motherOccupation?: boolean
+  numberOfBrothers?: boolean
+  numberOfSisters?: boolean
+  marriedSiblings?: boolean
+  nativePlace?: boolean
+  familyBackground?: boolean
+  familyLocation?: boolean
+  aboutFamily?: boolean
+  ancestralOrigin?: boolean
+  height?: boolean
+  weight?: boolean
+  bodyType?: boolean
+  complexion?: boolean
+  bloodGroup?: boolean
+  physicalDisability?: boolean
+  physicalDisabilityDetails?: boolean
+  diet?: boolean
+  smoking?: boolean
+  drinking?: boolean
+  fitnessLevel?: boolean
+  hobbiesAndInterests?: boolean
+  hobbies?: boolean
+  interests?: boolean
+  favouriteMusic?: boolean
+  favouriteSports?: boolean
+  favouriteReads?: boolean
+  favouriteMovies?: boolean
+  favouriteCuisine?: boolean
+  countryId?: boolean
+  stateId?: boolean
+  cityId?: boolean
+  currentAddress?: boolean
+  citizenship?: boolean
+  residencyStatus?: boolean
   bio?: boolean
   photos?: boolean
   primaryPhoto?: boolean
   createdAt?: boolean
   updatedAt?: boolean
   user?: boolean | Prisma.UserDefaultArgs<ExtArgs>
+  religion?: boolean | Prisma.Profile$religionArgs<ExtArgs>
+  caste?: boolean | Prisma.Profile$casteArgs<ExtArgs>
+  denomination?: boolean | Prisma.Profile$denominationArgs<ExtArgs>
+  motherTongue?: boolean | Prisma.Profile$motherTongueArgs<ExtArgs>
+  rasi?: boolean | Prisma.Profile$rasiArgs<ExtArgs>
+  nakshatra?: boolean | Prisma.Profile$nakshatraArgs<ExtArgs>
+  country?: boolean | Prisma.Profile$countryArgs<ExtArgs>
+  state?: boolean | Prisma.Profile$stateArgs<ExtArgs>
+  city?: boolean | Prisma.Profile$cityArgs<ExtArgs>
 }, ExtArgs["result"]["profile"]>
 
 export type ProfileSelectScalar = {
   id?: boolean
   userId?: boolean
-  age?: boolean
+  profileCreatedFor?: boolean
+  firstName?: boolean
+  lastName?: boolean
   gender?: boolean
-  religion?: boolean
-  denomination?: boolean
-  caste?: boolean
-  motherTongue?: boolean
+  dateOfBirth?: boolean
+  maritalStatus?: boolean
+  numberOfChildren?: boolean
+  childrenLivingWithYou?: boolean
+  religionId?: boolean
+  casteId?: boolean
+  communityName?: boolean
+  gothram?: boolean
+  denominationId?: boolean
+  sect?: boolean
+  motherTongueId?: boolean
+  communityPreference?: boolean
+  timeOfBirth?: boolean
+  placeOfBirth?: boolean
+  rasiId?: boolean
+  nakshatraId?: boolean
+  lagna?: boolean
+  dasaBhukti?: boolean
+  horoscopeChart?: boolean
+  chevvaiDosham?: boolean
+  starCompatibility?: boolean
   education?: boolean
+  degree?: boolean
+  fieldOfStudy?: boolean
+  collegeUniversity?: boolean
   occupation?: boolean
+  jobTitle?: boolean
+  companyName?: boolean
+  industry?: boolean
+  employmentType?: boolean
   annualIncome?: boolean
-  city?: boolean
-  state?: boolean
-  country?: boolean
+  workLocation?: boolean
+  familyType?: boolean
+  familyStatus?: boolean
+  familyValues?: boolean
+  fatherName?: boolean
+  fatherOccupation?: boolean
+  motherName?: boolean
+  motherOccupation?: boolean
+  numberOfBrothers?: boolean
+  numberOfSisters?: boolean
+  marriedSiblings?: boolean
+  nativePlace?: boolean
+  familyBackground?: boolean
+  familyLocation?: boolean
+  aboutFamily?: boolean
+  ancestralOrigin?: boolean
+  height?: boolean
+  weight?: boolean
+  bodyType?: boolean
+  complexion?: boolean
+  bloodGroup?: boolean
+  physicalDisability?: boolean
+  physicalDisabilityDetails?: boolean
+  diet?: boolean
+  smoking?: boolean
+  drinking?: boolean
+  fitnessLevel?: boolean
+  hobbiesAndInterests?: boolean
+  hobbies?: boolean
+  interests?: boolean
+  favouriteMusic?: boolean
+  favouriteSports?: boolean
+  favouriteReads?: boolean
+  favouriteMovies?: boolean
+  favouriteCuisine?: boolean
+  countryId?: boolean
+  stateId?: boolean
+  cityId?: boolean
+  currentAddress?: boolean
+  citizenship?: boolean
+  residencyStatus?: boolean
   bio?: boolean
   photos?: boolean
   primaryPhoto?: boolean
@@ -1063,39 +9199,142 @@ export type ProfileSelectScalar = {
   updatedAt?: boolean
 }
 
-export type ProfileOmit<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = runtime.Types.Extensions.GetOmit<"id" | "userId" | "age" | "gender" | "religion" | "denomination" | "caste" | "motherTongue" | "education" | "occupation" | "annualIncome" | "city" | "state" | "country" | "bio" | "photos" | "primaryPhoto" | "createdAt" | "updatedAt", ExtArgs["result"]["profile"]>
+export type ProfileOmit<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = runtime.Types.Extensions.GetOmit<"id" | "userId" | "profileCreatedFor" | "firstName" | "lastName" | "gender" | "dateOfBirth" | "maritalStatus" | "numberOfChildren" | "childrenLivingWithYou" | "religionId" | "casteId" | "communityName" | "gothram" | "denominationId" | "sect" | "motherTongueId" | "communityPreference" | "timeOfBirth" | "placeOfBirth" | "rasiId" | "nakshatraId" | "lagna" | "dasaBhukti" | "horoscopeChart" | "chevvaiDosham" | "starCompatibility" | "education" | "degree" | "fieldOfStudy" | "collegeUniversity" | "occupation" | "jobTitle" | "companyName" | "industry" | "employmentType" | "annualIncome" | "workLocation" | "familyType" | "familyStatus" | "familyValues" | "fatherName" | "fatherOccupation" | "motherName" | "motherOccupation" | "numberOfBrothers" | "numberOfSisters" | "marriedSiblings" | "nativePlace" | "familyBackground" | "familyLocation" | "aboutFamily" | "ancestralOrigin" | "height" | "weight" | "bodyType" | "complexion" | "bloodGroup" | "physicalDisability" | "physicalDisabilityDetails" | "diet" | "smoking" | "drinking" | "fitnessLevel" | "hobbiesAndInterests" | "hobbies" | "interests" | "favouriteMusic" | "favouriteSports" | "favouriteReads" | "favouriteMovies" | "favouriteCuisine" | "countryId" | "stateId" | "cityId" | "currentAddress" | "citizenship" | "residencyStatus" | "bio" | "photos" | "primaryPhoto" | "createdAt" | "updatedAt", ExtArgs["result"]["profile"]>
 export type ProfileInclude<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
   user?: boolean | Prisma.UserDefaultArgs<ExtArgs>
+  religion?: boolean | Prisma.Profile$religionArgs<ExtArgs>
+  caste?: boolean | Prisma.Profile$casteArgs<ExtArgs>
+  denomination?: boolean | Prisma.Profile$denominationArgs<ExtArgs>
+  motherTongue?: boolean | Prisma.Profile$motherTongueArgs<ExtArgs>
+  knownLanguages?: boolean | Prisma.Profile$knownLanguagesArgs<ExtArgs>
+  rasi?: boolean | Prisma.Profile$rasiArgs<ExtArgs>
+  nakshatra?: boolean | Prisma.Profile$nakshatraArgs<ExtArgs>
+  country?: boolean | Prisma.Profile$countryArgs<ExtArgs>
+  state?: boolean | Prisma.Profile$stateArgs<ExtArgs>
+  city?: boolean | Prisma.Profile$cityArgs<ExtArgs>
   preference?: boolean | Prisma.Profile$preferenceArgs<ExtArgs>
+  _count?: boolean | Prisma.ProfileCountOutputTypeDefaultArgs<ExtArgs>
 }
 export type ProfileIncludeCreateManyAndReturn<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
   user?: boolean | Prisma.UserDefaultArgs<ExtArgs>
+  religion?: boolean | Prisma.Profile$religionArgs<ExtArgs>
+  caste?: boolean | Prisma.Profile$casteArgs<ExtArgs>
+  denomination?: boolean | Prisma.Profile$denominationArgs<ExtArgs>
+  motherTongue?: boolean | Prisma.Profile$motherTongueArgs<ExtArgs>
+  rasi?: boolean | Prisma.Profile$rasiArgs<ExtArgs>
+  nakshatra?: boolean | Prisma.Profile$nakshatraArgs<ExtArgs>
+  country?: boolean | Prisma.Profile$countryArgs<ExtArgs>
+  state?: boolean | Prisma.Profile$stateArgs<ExtArgs>
+  city?: boolean | Prisma.Profile$cityArgs<ExtArgs>
 }
 export type ProfileIncludeUpdateManyAndReturn<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
   user?: boolean | Prisma.UserDefaultArgs<ExtArgs>
+  religion?: boolean | Prisma.Profile$religionArgs<ExtArgs>
+  caste?: boolean | Prisma.Profile$casteArgs<ExtArgs>
+  denomination?: boolean | Prisma.Profile$denominationArgs<ExtArgs>
+  motherTongue?: boolean | Prisma.Profile$motherTongueArgs<ExtArgs>
+  rasi?: boolean | Prisma.Profile$rasiArgs<ExtArgs>
+  nakshatra?: boolean | Prisma.Profile$nakshatraArgs<ExtArgs>
+  country?: boolean | Prisma.Profile$countryArgs<ExtArgs>
+  state?: boolean | Prisma.Profile$stateArgs<ExtArgs>
+  city?: boolean | Prisma.Profile$cityArgs<ExtArgs>
 }
 
 export type $ProfilePayload<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
   name: "Profile"
   objects: {
     user: Prisma.$UserPayload<ExtArgs>
+    religion: Prisma.$ReligionPayload<ExtArgs> | null
+    caste: Prisma.$CastePayload<ExtArgs> | null
+    denomination: Prisma.$DenominationPayload<ExtArgs> | null
+    motherTongue: Prisma.$LanguagePayload<ExtArgs> | null
+    knownLanguages: Prisma.$ProfileLanguagePayload<ExtArgs>[]
+    rasi: Prisma.$RasiPayload<ExtArgs> | null
+    nakshatra: Prisma.$NakshatraPayload<ExtArgs> | null
+    country: Prisma.$CountryPayload<ExtArgs> | null
+    state: Prisma.$StatePayload<ExtArgs> | null
+    city: Prisma.$CityPayload<ExtArgs> | null
     preference: Prisma.$PreferencePayload<ExtArgs> | null
   }
   scalars: runtime.Types.Extensions.GetPayloadResult<{
     id: string
     userId: string
-    age: number | null
+    profileCreatedFor: $Enums.ProfileCreatedFor | null
+    firstName: string | null
+    lastName: string | null
     gender: $Enums.Gender | null
-    religion: $Enums.Religion | null
-    denomination: $Enums.ChristianDenomination | null
-    caste: string | null
-    motherTongue: $Enums.Language | null
+    dateOfBirth: Date | null
+    maritalStatus: $Enums.MaritalStatus | null
+    numberOfChildren: number | null
+    childrenLivingWithYou: boolean | null
+    religionId: number | null
+    casteId: number | null
+    communityName: string | null
+    gothram: string | null
+    denominationId: number | null
+    sect: string | null
+    motherTongueId: number | null
+    communityPreference: string | null
+    timeOfBirth: string | null
+    placeOfBirth: string | null
+    rasiId: number | null
+    nakshatraId: number | null
+    lagna: string | null
+    dasaBhukti: string | null
+    horoscopeChart: string | null
+    chevvaiDosham: boolean | null
+    starCompatibility: string | null
     education: string | null
+    degree: string | null
+    fieldOfStudy: string | null
+    collegeUniversity: string | null
     occupation: string | null
+    jobTitle: string | null
+    companyName: string | null
+    industry: string | null
+    employmentType: $Enums.EmploymentType | null
     annualIncome: string | null
-    city: string | null
-    state: string | null
-    country: string
+    workLocation: string | null
+    familyType: $Enums.FamilyType | null
+    familyStatus: $Enums.FamilyStatus | null
+    familyValues: $Enums.FamilyValues | null
+    fatherName: string | null
+    fatherOccupation: string | null
+    motherName: string | null
+    motherOccupation: string | null
+    numberOfBrothers: number | null
+    numberOfSisters: number | null
+    marriedSiblings: number | null
+    nativePlace: string | null
+    familyBackground: string | null
+    familyLocation: string | null
+    aboutFamily: string | null
+    ancestralOrigin: string | null
+    height: number | null
+    weight: string | null
+    bodyType: $Enums.BodyType | null
+    complexion: $Enums.Complexion | null
+    bloodGroup: string | null
+    physicalDisability: boolean | null
+    physicalDisabilityDetails: string | null
+    diet: $Enums.Diet | null
+    smoking: $Enums.SmokingHabit | null
+    drinking: $Enums.DrinkingHabit | null
+    fitnessLevel: string | null
+    hobbiesAndInterests: string | null
+    hobbies: string | null
+    interests: string | null
+    favouriteMusic: string | null
+    favouriteSports: string | null
+    favouriteReads: string | null
+    favouriteMovies: string | null
+    favouriteCuisine: string | null
+    countryId: number | null
+    stateId: number | null
+    cityId: number | null
+    currentAddress: string | null
+    citizenship: string | null
+    residencyStatus: string | null
     bio: string | null
     photos: string[]
     primaryPhoto: string | null
@@ -1496,6 +9735,16 @@ readonly fields: ProfileFieldRefs;
 export interface Prisma__ProfileClient<T, Null = never, ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs, GlobalOmitOptions = {}> extends Prisma.PrismaPromise<T> {
   readonly [Symbol.toStringTag]: "PrismaPromise"
   user<T extends Prisma.UserDefaultArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.UserDefaultArgs<ExtArgs>>): Prisma.Prisma__UserClient<runtime.Types.Result.GetResult<Prisma.$UserPayload<ExtArgs>, T, "findUniqueOrThrow", GlobalOmitOptions> | Null, Null, ExtArgs, GlobalOmitOptions>
+  religion<T extends Prisma.Profile$religionArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.Profile$religionArgs<ExtArgs>>): Prisma.Prisma__ReligionClient<runtime.Types.Result.GetResult<Prisma.$ReligionPayload<ExtArgs>, T, "findUniqueOrThrow", GlobalOmitOptions> | null, null, ExtArgs, GlobalOmitOptions>
+  caste<T extends Prisma.Profile$casteArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.Profile$casteArgs<ExtArgs>>): Prisma.Prisma__CasteClient<runtime.Types.Result.GetResult<Prisma.$CastePayload<ExtArgs>, T, "findUniqueOrThrow", GlobalOmitOptions> | null, null, ExtArgs, GlobalOmitOptions>
+  denomination<T extends Prisma.Profile$denominationArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.Profile$denominationArgs<ExtArgs>>): Prisma.Prisma__DenominationClient<runtime.Types.Result.GetResult<Prisma.$DenominationPayload<ExtArgs>, T, "findUniqueOrThrow", GlobalOmitOptions> | null, null, ExtArgs, GlobalOmitOptions>
+  motherTongue<T extends Prisma.Profile$motherTongueArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.Profile$motherTongueArgs<ExtArgs>>): Prisma.Prisma__LanguageClient<runtime.Types.Result.GetResult<Prisma.$LanguagePayload<ExtArgs>, T, "findUniqueOrThrow", GlobalOmitOptions> | null, null, ExtArgs, GlobalOmitOptions>
+  knownLanguages<T extends Prisma.Profile$knownLanguagesArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.Profile$knownLanguagesArgs<ExtArgs>>): Prisma.PrismaPromise<runtime.Types.Result.GetResult<Prisma.$ProfileLanguagePayload<ExtArgs>, T, "findMany", GlobalOmitOptions> | Null>
+  rasi<T extends Prisma.Profile$rasiArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.Profile$rasiArgs<ExtArgs>>): Prisma.Prisma__RasiClient<runtime.Types.Result.GetResult<Prisma.$RasiPayload<ExtArgs>, T, "findUniqueOrThrow", GlobalOmitOptions> | null, null, ExtArgs, GlobalOmitOptions>
+  nakshatra<T extends Prisma.Profile$nakshatraArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.Profile$nakshatraArgs<ExtArgs>>): Prisma.Prisma__NakshatraClient<runtime.Types.Result.GetResult<Prisma.$NakshatraPayload<ExtArgs>, T, "findUniqueOrThrow", GlobalOmitOptions> | null, null, ExtArgs, GlobalOmitOptions>
+  country<T extends Prisma.Profile$countryArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.Profile$countryArgs<ExtArgs>>): Prisma.Prisma__CountryClient<runtime.Types.Result.GetResult<Prisma.$CountryPayload<ExtArgs>, T, "findUniqueOrThrow", GlobalOmitOptions> | null, null, ExtArgs, GlobalOmitOptions>
+  state<T extends Prisma.Profile$stateArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.Profile$stateArgs<ExtArgs>>): Prisma.Prisma__StateClient<runtime.Types.Result.GetResult<Prisma.$StatePayload<ExtArgs>, T, "findUniqueOrThrow", GlobalOmitOptions> | null, null, ExtArgs, GlobalOmitOptions>
+  city<T extends Prisma.Profile$cityArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.Profile$cityArgs<ExtArgs>>): Prisma.Prisma__CityClient<runtime.Types.Result.GetResult<Prisma.$CityPayload<ExtArgs>, T, "findUniqueOrThrow", GlobalOmitOptions> | null, null, ExtArgs, GlobalOmitOptions>
   preference<T extends Prisma.Profile$preferenceArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.Profile$preferenceArgs<ExtArgs>>): Prisma.Prisma__PreferenceClient<runtime.Types.Result.GetResult<Prisma.$PreferencePayload<ExtArgs>, T, "findUniqueOrThrow", GlobalOmitOptions> | null, null, ExtArgs, GlobalOmitOptions>
   /**
    * Attaches callbacks for the resolution and/or rejection of the Promise.
@@ -1528,18 +9777,82 @@ export interface Prisma__ProfileClient<T, Null = never, ExtArgs extends runtime.
 export interface ProfileFieldRefs {
   readonly id: Prisma.FieldRef<"Profile", 'String'>
   readonly userId: Prisma.FieldRef<"Profile", 'String'>
-  readonly age: Prisma.FieldRef<"Profile", 'Int'>
+  readonly profileCreatedFor: Prisma.FieldRef<"Profile", 'ProfileCreatedFor'>
+  readonly firstName: Prisma.FieldRef<"Profile", 'String'>
+  readonly lastName: Prisma.FieldRef<"Profile", 'String'>
   readonly gender: Prisma.FieldRef<"Profile", 'Gender'>
-  readonly religion: Prisma.FieldRef<"Profile", 'Religion'>
-  readonly denomination: Prisma.FieldRef<"Profile", 'ChristianDenomination'>
-  readonly caste: Prisma.FieldRef<"Profile", 'String'>
-  readonly motherTongue: Prisma.FieldRef<"Profile", 'Language'>
+  readonly dateOfBirth: Prisma.FieldRef<"Profile", 'DateTime'>
+  readonly maritalStatus: Prisma.FieldRef<"Profile", 'MaritalStatus'>
+  readonly numberOfChildren: Prisma.FieldRef<"Profile", 'Int'>
+  readonly childrenLivingWithYou: Prisma.FieldRef<"Profile", 'Boolean'>
+  readonly religionId: Prisma.FieldRef<"Profile", 'Int'>
+  readonly casteId: Prisma.FieldRef<"Profile", 'Int'>
+  readonly communityName: Prisma.FieldRef<"Profile", 'String'>
+  readonly gothram: Prisma.FieldRef<"Profile", 'String'>
+  readonly denominationId: Prisma.FieldRef<"Profile", 'Int'>
+  readonly sect: Prisma.FieldRef<"Profile", 'String'>
+  readonly motherTongueId: Prisma.FieldRef<"Profile", 'Int'>
+  readonly communityPreference: Prisma.FieldRef<"Profile", 'String'>
+  readonly timeOfBirth: Prisma.FieldRef<"Profile", 'String'>
+  readonly placeOfBirth: Prisma.FieldRef<"Profile", 'String'>
+  readonly rasiId: Prisma.FieldRef<"Profile", 'Int'>
+  readonly nakshatraId: Prisma.FieldRef<"Profile", 'Int'>
+  readonly lagna: Prisma.FieldRef<"Profile", 'String'>
+  readonly dasaBhukti: Prisma.FieldRef<"Profile", 'String'>
+  readonly horoscopeChart: Prisma.FieldRef<"Profile", 'String'>
+  readonly chevvaiDosham: Prisma.FieldRef<"Profile", 'Boolean'>
+  readonly starCompatibility: Prisma.FieldRef<"Profile", 'String'>
   readonly education: Prisma.FieldRef<"Profile", 'String'>
+  readonly degree: Prisma.FieldRef<"Profile", 'String'>
+  readonly fieldOfStudy: Prisma.FieldRef<"Profile", 'String'>
+  readonly collegeUniversity: Prisma.FieldRef<"Profile", 'String'>
   readonly occupation: Prisma.FieldRef<"Profile", 'String'>
+  readonly jobTitle: Prisma.FieldRef<"Profile", 'String'>
+  readonly companyName: Prisma.FieldRef<"Profile", 'String'>
+  readonly industry: Prisma.FieldRef<"Profile", 'String'>
+  readonly employmentType: Prisma.FieldRef<"Profile", 'EmploymentType'>
   readonly annualIncome: Prisma.FieldRef<"Profile", 'String'>
-  readonly city: Prisma.FieldRef<"Profile", 'String'>
-  readonly state: Prisma.FieldRef<"Profile", 'String'>
-  readonly country: Prisma.FieldRef<"Profile", 'String'>
+  readonly workLocation: Prisma.FieldRef<"Profile", 'String'>
+  readonly familyType: Prisma.FieldRef<"Profile", 'FamilyType'>
+  readonly familyStatus: Prisma.FieldRef<"Profile", 'FamilyStatus'>
+  readonly familyValues: Prisma.FieldRef<"Profile", 'FamilyValues'>
+  readonly fatherName: Prisma.FieldRef<"Profile", 'String'>
+  readonly fatherOccupation: Prisma.FieldRef<"Profile", 'String'>
+  readonly motherName: Prisma.FieldRef<"Profile", 'String'>
+  readonly motherOccupation: Prisma.FieldRef<"Profile", 'String'>
+  readonly numberOfBrothers: Prisma.FieldRef<"Profile", 'Int'>
+  readonly numberOfSisters: Prisma.FieldRef<"Profile", 'Int'>
+  readonly marriedSiblings: Prisma.FieldRef<"Profile", 'Int'>
+  readonly nativePlace: Prisma.FieldRef<"Profile", 'String'>
+  readonly familyBackground: Prisma.FieldRef<"Profile", 'String'>
+  readonly familyLocation: Prisma.FieldRef<"Profile", 'String'>
+  readonly aboutFamily: Prisma.FieldRef<"Profile", 'String'>
+  readonly ancestralOrigin: Prisma.FieldRef<"Profile", 'String'>
+  readonly height: Prisma.FieldRef<"Profile", 'Int'>
+  readonly weight: Prisma.FieldRef<"Profile", 'String'>
+  readonly bodyType: Prisma.FieldRef<"Profile", 'BodyType'>
+  readonly complexion: Prisma.FieldRef<"Profile", 'Complexion'>
+  readonly bloodGroup: Prisma.FieldRef<"Profile", 'String'>
+  readonly physicalDisability: Prisma.FieldRef<"Profile", 'Boolean'>
+  readonly physicalDisabilityDetails: Prisma.FieldRef<"Profile", 'String'>
+  readonly diet: Prisma.FieldRef<"Profile", 'Diet'>
+  readonly smoking: Prisma.FieldRef<"Profile", 'SmokingHabit'>
+  readonly drinking: Prisma.FieldRef<"Profile", 'DrinkingHabit'>
+  readonly fitnessLevel: Prisma.FieldRef<"Profile", 'String'>
+  readonly hobbiesAndInterests: Prisma.FieldRef<"Profile", 'String'>
+  readonly hobbies: Prisma.FieldRef<"Profile", 'String'>
+  readonly interests: Prisma.FieldRef<"Profile", 'String'>
+  readonly favouriteMusic: Prisma.FieldRef<"Profile", 'String'>
+  readonly favouriteSports: Prisma.FieldRef<"Profile", 'String'>
+  readonly favouriteReads: Prisma.FieldRef<"Profile", 'String'>
+  readonly favouriteMovies: Prisma.FieldRef<"Profile", 'String'>
+  readonly favouriteCuisine: Prisma.FieldRef<"Profile", 'String'>
+  readonly countryId: Prisma.FieldRef<"Profile", 'Int'>
+  readonly stateId: Prisma.FieldRef<"Profile", 'Int'>
+  readonly cityId: Prisma.FieldRef<"Profile", 'Int'>
+  readonly currentAddress: Prisma.FieldRef<"Profile", 'String'>
+  readonly citizenship: Prisma.FieldRef<"Profile", 'String'>
+  readonly residencyStatus: Prisma.FieldRef<"Profile", 'String'>
   readonly bio: Prisma.FieldRef<"Profile", 'String'>
   readonly photos: Prisma.FieldRef<"Profile", 'String[]'>
   readonly primaryPhoto: Prisma.FieldRef<"Profile", 'String'>
@@ -1943,6 +10256,201 @@ export type ProfileDeleteManyArgs<ExtArgs extends runtime.Types.Extensions.Inter
    * Limit how many Profiles to delete.
    */
   limit?: number
+}
+
+/**
+ * Profile.religion
+ */
+export type Profile$religionArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
+  /**
+   * Select specific fields to fetch from the Religion
+   */
+  select?: Prisma.ReligionSelect<ExtArgs> | null
+  /**
+   * Omit specific fields from the Religion
+   */
+  omit?: Prisma.ReligionOmit<ExtArgs> | null
+  /**
+   * Choose, which related nodes to fetch as well
+   */
+  include?: Prisma.ReligionInclude<ExtArgs> | null
+  where?: Prisma.ReligionWhereInput
+}
+
+/**
+ * Profile.caste
+ */
+export type Profile$casteArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
+  /**
+   * Select specific fields to fetch from the Caste
+   */
+  select?: Prisma.CasteSelect<ExtArgs> | null
+  /**
+   * Omit specific fields from the Caste
+   */
+  omit?: Prisma.CasteOmit<ExtArgs> | null
+  /**
+   * Choose, which related nodes to fetch as well
+   */
+  include?: Prisma.CasteInclude<ExtArgs> | null
+  where?: Prisma.CasteWhereInput
+}
+
+/**
+ * Profile.denomination
+ */
+export type Profile$denominationArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
+  /**
+   * Select specific fields to fetch from the Denomination
+   */
+  select?: Prisma.DenominationSelect<ExtArgs> | null
+  /**
+   * Omit specific fields from the Denomination
+   */
+  omit?: Prisma.DenominationOmit<ExtArgs> | null
+  /**
+   * Choose, which related nodes to fetch as well
+   */
+  include?: Prisma.DenominationInclude<ExtArgs> | null
+  where?: Prisma.DenominationWhereInput
+}
+
+/**
+ * Profile.motherTongue
+ */
+export type Profile$motherTongueArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
+  /**
+   * Select specific fields to fetch from the Language
+   */
+  select?: Prisma.LanguageSelect<ExtArgs> | null
+  /**
+   * Omit specific fields from the Language
+   */
+  omit?: Prisma.LanguageOmit<ExtArgs> | null
+  /**
+   * Choose, which related nodes to fetch as well
+   */
+  include?: Prisma.LanguageInclude<ExtArgs> | null
+  where?: Prisma.LanguageWhereInput
+}
+
+/**
+ * Profile.knownLanguages
+ */
+export type Profile$knownLanguagesArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
+  /**
+   * Select specific fields to fetch from the ProfileLanguage
+   */
+  select?: Prisma.ProfileLanguageSelect<ExtArgs> | null
+  /**
+   * Omit specific fields from the ProfileLanguage
+   */
+  omit?: Prisma.ProfileLanguageOmit<ExtArgs> | null
+  /**
+   * Choose, which related nodes to fetch as well
+   */
+  include?: Prisma.ProfileLanguageInclude<ExtArgs> | null
+  where?: Prisma.ProfileLanguageWhereInput
+  orderBy?: Prisma.ProfileLanguageOrderByWithRelationInput | Prisma.ProfileLanguageOrderByWithRelationInput[]
+  cursor?: Prisma.ProfileLanguageWhereUniqueInput
+  take?: number
+  skip?: number
+  distinct?: Prisma.ProfileLanguageScalarFieldEnum | Prisma.ProfileLanguageScalarFieldEnum[]
+}
+
+/**
+ * Profile.rasi
+ */
+export type Profile$rasiArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
+  /**
+   * Select specific fields to fetch from the Rasi
+   */
+  select?: Prisma.RasiSelect<ExtArgs> | null
+  /**
+   * Omit specific fields from the Rasi
+   */
+  omit?: Prisma.RasiOmit<ExtArgs> | null
+  /**
+   * Choose, which related nodes to fetch as well
+   */
+  include?: Prisma.RasiInclude<ExtArgs> | null
+  where?: Prisma.RasiWhereInput
+}
+
+/**
+ * Profile.nakshatra
+ */
+export type Profile$nakshatraArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
+  /**
+   * Select specific fields to fetch from the Nakshatra
+   */
+  select?: Prisma.NakshatraSelect<ExtArgs> | null
+  /**
+   * Omit specific fields from the Nakshatra
+   */
+  omit?: Prisma.NakshatraOmit<ExtArgs> | null
+  /**
+   * Choose, which related nodes to fetch as well
+   */
+  include?: Prisma.NakshatraInclude<ExtArgs> | null
+  where?: Prisma.NakshatraWhereInput
+}
+
+/**
+ * Profile.country
+ */
+export type Profile$countryArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
+  /**
+   * Select specific fields to fetch from the Country
+   */
+  select?: Prisma.CountrySelect<ExtArgs> | null
+  /**
+   * Omit specific fields from the Country
+   */
+  omit?: Prisma.CountryOmit<ExtArgs> | null
+  /**
+   * Choose, which related nodes to fetch as well
+   */
+  include?: Prisma.CountryInclude<ExtArgs> | null
+  where?: Prisma.CountryWhereInput
+}
+
+/**
+ * Profile.state
+ */
+export type Profile$stateArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
+  /**
+   * Select specific fields to fetch from the State
+   */
+  select?: Prisma.StateSelect<ExtArgs> | null
+  /**
+   * Omit specific fields from the State
+   */
+  omit?: Prisma.StateOmit<ExtArgs> | null
+  /**
+   * Choose, which related nodes to fetch as well
+   */
+  include?: Prisma.StateInclude<ExtArgs> | null
+  where?: Prisma.StateWhereInput
+}
+
+/**
+ * Profile.city
+ */
+export type Profile$cityArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
+  /**
+   * Select specific fields to fetch from the City
+   */
+  select?: Prisma.CitySelect<ExtArgs> | null
+  /**
+   * Omit specific fields from the City
+   */
+  omit?: Prisma.CityOmit<ExtArgs> | null
+  /**
+   * Choose, which related nodes to fetch as well
+   */
+  include?: Prisma.CityInclude<ExtArgs> | null
+  where?: Prisma.CityWhereInput
 }
 
 /**

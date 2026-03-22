@@ -18,6 +18,51 @@ export { Prisma }
 export * as $Enums from './enums'
 export * from './enums';
 /**
+ * Model Religion
+ * 
+ */
+export type Religion = Prisma.ReligionModel
+/**
+ * Model Denomination
+ * 
+ */
+export type Denomination = Prisma.DenominationModel
+/**
+ * Model Language
+ * 
+ */
+export type Language = Prisma.LanguageModel
+/**
+ * Model Caste
+ * 
+ */
+export type Caste = Prisma.CasteModel
+/**
+ * Model Country
+ * 
+ */
+export type Country = Prisma.CountryModel
+/**
+ * Model State
+ * 
+ */
+export type State = Prisma.StateModel
+/**
+ * Model City
+ * 
+ */
+export type City = Prisma.CityModel
+/**
+ * Model Nakshatra
+ * 
+ */
+export type Nakshatra = Prisma.NakshatraModel
+/**
+ * Model Rasi
+ * 
+ */
+export type Rasi = Prisma.RasiModel
+/**
  * Model User
  * 
  */
@@ -27,6 +72,11 @@ export type User = Prisma.UserModel
  * 
  */
 export type Profile = Prisma.ProfileModel
+/**
+ * Model ProfileLanguage
+ * 
+ */
+export type ProfileLanguage = Prisma.ProfileLanguageModel
 /**
  * Model Preference
  * 

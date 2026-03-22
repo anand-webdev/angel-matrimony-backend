@@ -51,8 +51,18 @@ export const AnyNull = runtime.AnyNull
 
 
 export const ModelName = {
+  Religion: 'Religion',
+  Denomination: 'Denomination',
+  Language: 'Language',
+  Caste: 'Caste',
+  Country: 'Country',
+  State: 'State',
+  City: 'City',
+  Nakshatra: 'Nakshatra',
+  Rasi: 'Rasi',
   User: 'User',
   Profile: 'Profile',
+  ProfileLanguage: 'ProfileLanguage',
   Preference: 'Preference'
 } as const
 
@@ -72,6 +82,92 @@ export const TransactionIsolationLevel = runtime.makeStrictEnum({
 export type TransactionIsolationLevel = (typeof TransactionIsolationLevel)[keyof typeof TransactionIsolationLevel]
 
 
+export const ReligionScalarFieldEnum = {
+  id: 'id',
+  name: 'name',
+  slug: 'slug'
+} as const
+
+export type ReligionScalarFieldEnum = (typeof ReligionScalarFieldEnum)[keyof typeof ReligionScalarFieldEnum]
+
+
+export const DenominationScalarFieldEnum = {
+  id: 'id',
+  name: 'name',
+  slug: 'slug',
+  religionId: 'religionId'
+} as const
+
+export type DenominationScalarFieldEnum = (typeof DenominationScalarFieldEnum)[keyof typeof DenominationScalarFieldEnum]
+
+
+export const LanguageScalarFieldEnum = {
+  id: 'id',
+  name: 'name',
+  slug: 'slug'
+} as const
+
+export type LanguageScalarFieldEnum = (typeof LanguageScalarFieldEnum)[keyof typeof LanguageScalarFieldEnum]
+
+
+export const CasteScalarFieldEnum = {
+  id: 'id',
+  name: 'name',
+  slug: 'slug',
+  religionId: 'religionId'
+} as const
+
+export type CasteScalarFieldEnum = (typeof CasteScalarFieldEnum)[keyof typeof CasteScalarFieldEnum]
+
+
+export const CountryScalarFieldEnum = {
+  id: 'id',
+  name: 'name',
+  slug: 'slug',
+  code: 'code'
+} as const
+
+export type CountryScalarFieldEnum = (typeof CountryScalarFieldEnum)[keyof typeof CountryScalarFieldEnum]
+
+
+export const StateScalarFieldEnum = {
+  id: 'id',
+  name: 'name',
+  slug: 'slug',
+  countryId: 'countryId'
+} as const
+
+export type StateScalarFieldEnum = (typeof StateScalarFieldEnum)[keyof typeof StateScalarFieldEnum]
+
+
+export const CityScalarFieldEnum = {
+  id: 'id',
+  name: 'name',
+  slug: 'slug',
+  stateId: 'stateId'
+} as const
+
+export type CityScalarFieldEnum = (typeof CityScalarFieldEnum)[keyof typeof CityScalarFieldEnum]
+
+
+export const NakshatraScalarFieldEnum = {
+  id: 'id',
+  name: 'name',
+  slug: 'slug'
+} as const
+
+export type NakshatraScalarFieldEnum = (typeof NakshatraScalarFieldEnum)[keyof typeof NakshatraScalarFieldEnum]
+
+
+export const RasiScalarFieldEnum = {
+  id: 'id',
+  name: 'name',
+  slug: 'slug'
+} as const
+
+export type RasiScalarFieldEnum = (typeof RasiScalarFieldEnum)[keyof typeof RasiScalarFieldEnum]
+
+
 export const UserScalarFieldEnum = {
   id: 'id',
   email: 'email',
@@ -87,18 +183,82 @@ export type UserScalarFieldEnum = (typeof UserScalarFieldEnum)[keyof typeof User
 export const ProfileScalarFieldEnum = {
   id: 'id',
   userId: 'userId',
-  age: 'age',
+  profileCreatedFor: 'profileCreatedFor',
+  firstName: 'firstName',
+  lastName: 'lastName',
   gender: 'gender',
-  religion: 'religion',
-  denomination: 'denomination',
-  caste: 'caste',
-  motherTongue: 'motherTongue',
+  dateOfBirth: 'dateOfBirth',
+  maritalStatus: 'maritalStatus',
+  numberOfChildren: 'numberOfChildren',
+  childrenLivingWithYou: 'childrenLivingWithYou',
+  religionId: 'religionId',
+  casteId: 'casteId',
+  communityName: 'communityName',
+  gothram: 'gothram',
+  denominationId: 'denominationId',
+  sect: 'sect',
+  motherTongueId: 'motherTongueId',
+  communityPreference: 'communityPreference',
+  timeOfBirth: 'timeOfBirth',
+  placeOfBirth: 'placeOfBirth',
+  rasiId: 'rasiId',
+  nakshatraId: 'nakshatraId',
+  lagna: 'lagna',
+  dasaBhukti: 'dasaBhukti',
+  horoscopeChart: 'horoscopeChart',
+  chevvaiDosham: 'chevvaiDosham',
+  starCompatibility: 'starCompatibility',
   education: 'education',
+  degree: 'degree',
+  fieldOfStudy: 'fieldOfStudy',
+  collegeUniversity: 'collegeUniversity',
   occupation: 'occupation',
+  jobTitle: 'jobTitle',
+  companyName: 'companyName',
+  industry: 'industry',
+  employmentType: 'employmentType',
   annualIncome: 'annualIncome',
-  city: 'city',
-  state: 'state',
-  country: 'country',
+  workLocation: 'workLocation',
+  familyType: 'familyType',
+  familyStatus: 'familyStatus',
+  familyValues: 'familyValues',
+  fatherName: 'fatherName',
+  fatherOccupation: 'fatherOccupation',
+  motherName: 'motherName',
+  motherOccupation: 'motherOccupation',
+  numberOfBrothers: 'numberOfBrothers',
+  numberOfSisters: 'numberOfSisters',
+  marriedSiblings: 'marriedSiblings',
+  nativePlace: 'nativePlace',
+  familyBackground: 'familyBackground',
+  familyLocation: 'familyLocation',
+  aboutFamily: 'aboutFamily',
+  ancestralOrigin: 'ancestralOrigin',
+  height: 'height',
+  weight: 'weight',
+  bodyType: 'bodyType',
+  complexion: 'complexion',
+  bloodGroup: 'bloodGroup',
+  physicalDisability: 'physicalDisability',
+  physicalDisabilityDetails: 'physicalDisabilityDetails',
+  diet: 'diet',
+  smoking: 'smoking',
+  drinking: 'drinking',
+  fitnessLevel: 'fitnessLevel',
+  hobbiesAndInterests: 'hobbiesAndInterests',
+  hobbies: 'hobbies',
+  interests: 'interests',
+  favouriteMusic: 'favouriteMusic',
+  favouriteSports: 'favouriteSports',
+  favouriteReads: 'favouriteReads',
+  favouriteMovies: 'favouriteMovies',
+  favouriteCuisine: 'favouriteCuisine',
+  countryId: 'countryId',
+  stateId: 'stateId',
+  cityId: 'cityId',
+  currentAddress: 'currentAddress',
+  citizenship: 'citizenship',
+  residencyStatus: 'residencyStatus',
   bio: 'bio',
   photos: 'photos',
   primaryPhoto: 'primaryPhoto',
@@ -109,18 +269,31 @@ export const ProfileScalarFieldEnum = {
 export type ProfileScalarFieldEnum = (typeof ProfileScalarFieldEnum)[keyof typeof ProfileScalarFieldEnum]
 
 
+export const ProfileLanguageScalarFieldEnum = {
+  profileId: 'profileId',
+  languageId: 'languageId'
+} as const
+
+export type ProfileLanguageScalarFieldEnum = (typeof ProfileLanguageScalarFieldEnum)[keyof typeof ProfileLanguageScalarFieldEnum]
+
+
 export const PreferenceScalarFieldEnum = {
   id: 'id',
   profileId: 'profileId',
+  preferredGender: 'preferredGender',
   minAge: 'minAge',
   maxAge: 'maxAge',
-  preferredCity: 'preferredCity',
-  preferredState: 'preferredState',
-  preferredCountry: 'preferredCountry',
-  religion: 'religion',
-  subCaste: 'subCaste',
+  minHeight: 'minHeight',
+  maxHeight: 'maxHeight',
+  physicalStatus: 'physicalStatus',
+  annualIncome: 'annualIncome',
   education: 'education',
-  profession: 'profession',
+  occupation: 'occupation',
+  maritalStatuses: 'maritalStatuses',
+  eatingHabits: 'eatingHabits',
+  drinkingHabits: 'drinkingHabits',
+  smokingHabits: 'smokingHabits',
+  employmentTypes: 'employmentTypes',
   createdAt: 'createdAt',
   updatedAt: 'updatedAt'
 } as const

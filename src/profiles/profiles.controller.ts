@@ -7,6 +7,7 @@ import {
   Param,
   Post,
   Put,
+  Query,
   Request,
   UploadedFile,
   UseGuards,
@@ -55,6 +56,16 @@ export class ProfilesController {
   @Get()
   findAll() {
     return this.profilesService.findAll();
+  }
+
+  @Get('search')
+  search(
+    @Query('page') page?: string,
+    @Query('limit') limit?: string,
+  ) {
+    const p = Math.max(1, parseInt(page ?? '1', 10) || 1);
+    const l = Math.min(50, Math.max(1, parseInt(limit ?? '12', 10) || 12));
+    return this.profilesService.search(p, l);
   }
 
   @Get(':userId')

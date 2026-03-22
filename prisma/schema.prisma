@@ -8,88 +8,195 @@ generator client {
   output   = "../src/generated/prisma"
 }
 
+// ═══════════════════════════════════════════════════════════════════════════════
+// ENUMS — short, structurally stable, universally defined
+// ═══════════════════════════════════════════════════════════════════════════════
+
 enum Gender {
   MALE
   FEMALE
 }
 
-enum Religion {
-  HINDU
-  CHRISTIAN
+enum MaritalStatus {
+  NEVER_MARRIED
+  DIVORCED
+  WIDOWED
+  AWAITING_DIVORCE
 }
 
-enum ChristianDenomination {
-  BORN_AGAIN
-  BRETHREN
-  CHURCH_OF_SOUTH_INDIA
-  EVANGELIST
-  JACOBITE
-  KNANAYA
-  KNANAYA_CATHOLIC
-  KNANAYA_JACOBITE
-  LATIN_CATHOLIC
-  MALANKARA
-  MARTHOMA
-  PENTECOST
-  ROMAN_CATHOLIC
-  SYRIAN_CATHOLIC
-  SYRIAN_JACOBITE
-  SYRIAN_ORTHODOX
-  SYRO_MALABAR
-  CHURCH_OF_NORTH_INDIA
-  ONLY_JESUS
-  UNSPECIFIED
-  DO_NOT_WISH_TO_SPECIFY
-  OTHERS
+enum ProfileCreatedFor {
+  SELF
+  SON
+  DAUGHTER
+  SIBLING
+  FRIEND
 }
 
-enum Language {
-  // 22 Scheduled Languages (8th Schedule of the Constitution)
-  ASSAMESE
-  BENGALI
-  BODO
-  DOGRI
-  GUJARATI
-  HINDI
-  KANNADA
-  KASHMIRI
-  KONKANI
-  MAITHILI
-  MALAYALAM
-  MANIPURI
-  MARATHI
-  NEPALI
-  ODIA
-  PUNJABI
-  SANSKRIT
-  SANTALI
-  SINDHI
-  TAMIL
-  TELUGU
-  URDU
-  // Other widely spoken languages
-  AWADHI
-  BHOJPURI
-  CHHATTISGARHI
-  HARYANVI
-  RAJASTHANI
-  TULU
-  KODAVA
-  BADAGA
-  BEARY
-  LAMBADI
-  SOURASHTRA
-  BHILI
-  GONDI
-  KURUKH
-  MUNDARI
-  KHASI
-  MIZO
-  IRULA
-  TODA
-  KOTA
-  OTHERS
+enum BodyType {
+  SLIM
+  AVERAGE
+  ATHLETIC
+  HEAVY
 }
+
+enum Complexion {
+  VERY_FAIR
+  FAIR
+  WHEATISH
+  DARK
+}
+
+enum Diet {
+  VEGETARIAN
+  NON_VEGETARIAN
+  EGGETARIAN
+}
+
+enum SmokingHabit {
+  YES
+  NO
+  OCCASIONALLY
+}
+
+enum DrinkingHabit {
+  YES
+  NO
+  OCCASIONALLY
+}
+
+enum FamilyType {
+  JOINT
+  NUCLEAR
+}
+
+enum FamilyStatus {
+  MIDDLE_CLASS
+  UPPER_MIDDLE_CLASS
+  RICH
+}
+
+enum FamilyValues {
+  TRADITIONAL
+  MODERATE
+  LIBERAL
+}
+
+enum EmploymentType {
+  PRIVATE
+  GOVERNMENT
+  BUSINESS
+  SELF_EMPLOYED
+  NOT_WORKING
+}
+
+// ═══════════════════════════════════════════════════════════════════════════════
+// LOOKUP MODELS — long, growing, or culturally-specific data
+// ═══════════════════════════════════════════════════════════════════════════════
+
+model Religion {
+  id   Int    @id @default(autoincrement())
+  name String @unique
+  slug String @unique
+
+  profiles                Profile[]
+  castes                  Caste[]
+  denominations           Denomination[]
+  preferredByPreferences  Preference[]
+}
+
+model Denomination {
+  id         Int      @id @default(autoincrement())
+  name       String   @unique
+  slug       String   @unique
+  religionId Int
+  religion   Religion @relation(fields: [religionId], references: [id])
+
+  profiles                Profile[]
+  preferredByPreferences  Preference[]
+}
+
+model Language {
+  id   Int    @id @default(autoincrement())
+  name String @unique
+  slug String @unique
+
+  profilesMotherTongue    Profile[]        @relation("MotherTongue")
+  profilesKnown           ProfileLanguage[]
+  preferredByPreferences  Preference[]
+}
+
+model Caste {
+  id         Int      @id @default(autoincrement())
+  name       String
+  slug       String   @unique
+  religionId Int
+  religion   Religion @relation(fields: [religionId], references: [id])
+
+  profiles                Profile[]
+  preferredByPreferences  Preference[]
+
+  @@unique([name, religionId])
+}
+
+model Country {
+  id   Int    @id @default(autoincrement())
+  name String @unique
+  slug String @unique
+  code String @unique // ISO 3166-1 alpha-2
+
+  states                  State[]
+  profiles                Profile[]
+  preferredByPreferences  Preference[]
+}
+
+model State {
+  id        Int     @id @default(autoincrement())
+  name      String
+  slug      String  @unique
+  countryId Int
+  country   Country @relation(fields: [countryId], references: [id])
+
+  cities                  City[]
+  profiles                Profile[]
+  preferredByPreferences  Preference[]
+
+  @@unique([name, countryId])
+}
+
+model City {
+  id      Int    @id @default(autoincrement())
+  name    String
+  slug    String @unique
+  stateId Int
+  state   State  @relation(fields: [stateId], references: [id])
+
+  profiles                Profile[]
+  preferredByPreferences  Preference[]
+
+  @@unique([name, stateId])
+}
+
+model Nakshatra {
+  id   Int    @id @default(autoincrement())
+  name String @unique
+  slug String @unique
+
+  profiles                Profile[]
+  preferredByPreferences  Preference[]
+}
+
+model Rasi {
+  id   Int    @id @default(autoincrement())
+  name String @unique
+  slug String @unique
+
+  profiles                Profile[]
+  preferredByPreferences  Preference[]
+}
+
+// ═══════════════════════════════════════════════════════════════════════════════
+// CORE MODELS
+// ═══════════════════════════════════════════════════════════════════════════════
 
 model User {
   id        String   @id @default(cuid())
@@ -99,52 +206,182 @@ model User {
   createdAt DateTime @default(now())
   updatedAt DateTime @updatedAt
 
-  profile   Profile?
+  profile Profile?
 }
 
 model Profile {
-  id           String                 @id @default(cuid())
-  userId       String                 @unique
-  user         User                   @relation(fields: [userId], references: [id], onDelete: Cascade)
-  age          Int?
-  gender       Gender?
-  religion     Religion?
-  denomination ChristianDenomination?
-  caste        String?
-  motherTongue Language?
-  education    String?
-  occupation   String?
-  annualIncome String?
-  city         String?
-  state        String?
-  country      String                 @default("India")
+  id     String @id @default(cuid())
+  userId String @unique
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  // ─── A. Basic Information ──────────────────────────────────────────
+  profileCreatedFor     ProfileCreatedFor?
+  firstName             String?
+  lastName              String?
+  gender                Gender?
+  dateOfBirth           DateTime?
+  maritalStatus         MaritalStatus?
+  numberOfChildren      Int?
+  childrenLivingWithYou Boolean?
+
+  // ─── B. Religion & Community ───────────────────────────────────────
+  religionId      Int?
+  religion        Religion?      @relation(fields: [religionId], references: [id])
+  casteId         Int?
+  caste           Caste?         @relation(fields: [casteId], references: [id])
+  communityName   String?
+  gothram         String?
+  denominationId  Int?
+  denomination    Denomination?  @relation(fields: [denominationId], references: [id])
+  sect            String?
+  motherTongueId  Int?
+  motherTongue    Language?      @relation("MotherTongue", fields: [motherTongueId], references: [id])
+  knownLanguages  ProfileLanguage[]
+  communityPreference String?
+
+  // ─── C. Horoscope / Astrology ──────────────────────────────────────
+  timeOfBirth       String?
+  placeOfBirth      String?
+  rasiId            Int?
+  rasi              Rasi?      @relation(fields: [rasiId], references: [id])
+  nakshatraId       Int?
+  nakshatra         Nakshatra? @relation(fields: [nakshatraId], references: [id])
+  lagna             String?
+  dasaBhukti        String?
+  horoscopeChart    String?
+  chevvaiDosham     Boolean?
+  starCompatibility String?
+
+  // ─── D. Education & Career ─────────────────────────────────────────
+  education         String?
+  degree            String?
+  fieldOfStudy      String?
+  collegeUniversity String?
+  occupation        String?
+  jobTitle          String?
+  companyName       String?
+  industry          String?
+  employmentType    EmploymentType?
+  annualIncome      String?
+  workLocation      String?
+
+  // ─── E. Family Details ─────────────────────────────────────────────
+  familyType       FamilyType?
+  familyStatus     FamilyStatus?
+  familyValues     FamilyValues?
+  fatherName       String?
+  fatherOccupation String?
+  motherName       String?
+  motherOccupation String?
+  numberOfBrothers Int?
+  numberOfSisters  Int?
+  marriedSiblings  Int?
+  nativePlace      String?
+  familyBackground String?
+  familyLocation   String?
+  aboutFamily      String?
+  ancestralOrigin  String?
+
+  // ─── F. Physical Attributes ────────────────────────────────────────
+  height                    Int? // stored as total centimeters for mathematical querying
+  weight                    String?
+  bodyType                  BodyType?
+  complexion                Complexion?
+  bloodGroup                String?
+  physicalDisability        Boolean?
+  physicalDisabilityDetails String?
+
+  // ─── G. Lifestyle & Habits ─────────────────────────────────────────
+  diet                Diet?
+  smoking             SmokingHabit?
+  drinking            DrinkingHabit?
+  fitnessLevel        String?
+  hobbiesAndInterests String?
+
+  // ─── I. Hobbies & Interests ────────────────────────────────────────
+  hobbies        String?
+  interests      String?
+  favouriteMusic String?
+  favouriteSports String?
+  favouriteReads  String?
+  favouriteMovies String?
+  favouriteCuisine String?
+
+  // ─── H. Location Details ───────────────────────────────────────────
+  countryId      Int?
+  country        Country? @relation(fields: [countryId], references: [id])
+  stateId        Int?
+  state          State?   @relation(fields: [stateId], references: [id])
+  cityId         Int?
+  city           City?    @relation(fields: [cityId], references: [id])
+  currentAddress String?
+  citizenship    String?
+  residencyStatus String?
+
+  // ─── Profile Meta ──────────────────────────────────────────────────
   bio          String?
   photos       String[]
   primaryPhoto String?
-  createdAt    DateTime               @default(now())
-  updatedAt    DateTime               @updatedAt
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
 
-  preference   Preference?
+  preference Preference?
+
+  @@index([religionId])
+  @@index([casteId])
+  @@index([motherTongueId])
+  @@index([countryId, stateId, cityId])
+  @@index([gender])
 }
 
+// ─── Profile ↔ Language join table ───────────────────────────────────────────
+model ProfileLanguage {
+  profileId  String
+  profile    Profile @relation(fields: [profileId], references: [id], onDelete: Cascade)
+  languageId Int
+  language   Language @relation(fields: [languageId], references: [id])
+
+  @@id([profileId, languageId])
+}
+
+// ═══════════════════════════════════════════════════════════════════════════════
+// PREFERENCE MODEL — what the user WANTS in a partner
+// ═══════════════════════════════════════════════════════════════════════════════
+
 model Preference {
-  id               String   @id @default(uuid())
-  profileId        String   @unique
-  profile          Profile  @relation(fields: [profileId], references: [id], onDelete: Cascade)
+  id        String  @id @default(uuid())
+  profileId String  @unique
+  profile   Profile @relation(fields: [profileId], references: [id], onDelete: Cascade)
 
-  minAge           Int
-  maxAge           Int
+  // ─── Scalar Preferences ────────────────────────────────────────────
+  preferredGender Gender?
+  minAge          Int
+  maxAge          Int
+  minHeight       Int? // stored as total centimeters for mathematical querying
+  maxHeight       Int? // stored as total centimeters for mathematical querying
+  physicalStatus  String?
+  annualIncome    String?
+  education       String?
+  occupation      String?
 
-  preferredCity    String?
-  preferredState   String?
-  preferredCountry String?
+  // ─── Enum Array Preferences (PostgreSQL native arrays) ─────────────
+  maritalStatuses MaritalStatus[]
+  eatingHabits    Diet[]
+  drinkingHabits  DrinkingHabit[]
+  smokingHabits   SmokingHabit[]
+  employmentTypes EmploymentType[]
 
-  religion         String?
-  subCaste         String?
+  // ─── Lookup-based Preferences (implicit many-to-many) ──────────────
+  religions     Religion[]
+  denominations Denomination[]
+  languages     Language[]
+  castes        Caste[]
+  nakshatras    Nakshatra[]
+  rasis         Rasi[]
+  countries     Country[]
+  states        State[]
+  cities        City[]
 
-  education        String?
-  profession       String?
-
-  createdAt        DateTime @default(now())
-  updatedAt        DateTime @updatedAt
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
 }

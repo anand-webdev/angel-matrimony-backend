@@ -6,10 +6,10 @@ export declare class AuthService {
     private readonly jwt;
     constructor(prisma: PrismaService, jwt: JwtService);
     validateUser(email: string, password: string): Promise<{
+        id: string;
+        name: string;
         email: string;
         password: string;
-        name: string;
-        id: string;
         createdAt: Date;
         updatedAt: Date;
     }>;

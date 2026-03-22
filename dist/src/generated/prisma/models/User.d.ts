@@ -237,9 +237,6 @@ export type UserScalarRelationFilter = {
     is?: Prisma.UserWhereInput;
     isNot?: Prisma.UserWhereInput;
 };
-export type StringFieldUpdateOperationsInput = {
-    set?: string;
-};
 export type DateTimeFieldUpdateOperationsInput = {
     set?: Date | string;
 };

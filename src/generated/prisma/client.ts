@@ -29,8 +29,8 @@ export * from "./enums"
  * const prisma = new PrismaClient({
  *   adapter: new PrismaPg({ connectionString: process.env.DATABASE_URL })
  * })
- * // Fetch zero or more Users
- * const users = await prisma.user.findMany()
+ * // Fetch zero or more Religions
+ * const religions = await prisma.religion.findMany()
  * ```
  * 
  * Read more in our [docs](https://pris.ly/d/client).
@@ -39,6 +39,51 @@ export const PrismaClient = $Class.getPrismaClientClass()
 export type PrismaClient<LogOpts extends Prisma.LogLevel = never, OmitOpts extends Prisma.PrismaClientOptions["omit"] = Prisma.PrismaClientOptions["omit"], ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = $Class.PrismaClient<LogOpts, OmitOpts, ExtArgs>
 export { Prisma }
 
+/**
+ * Model Religion
+ * 
+ */
+export type Religion = Prisma.ReligionModel
+/**
+ * Model Denomination
+ * 
+ */
+export type Denomination = Prisma.DenominationModel
+/**
+ * Model Language
+ * 
+ */
+export type Language = Prisma.LanguageModel
+/**
+ * Model Caste
+ * 
+ */
+export type Caste = Prisma.CasteModel
+/**
+ * Model Country
+ * 
+ */
+export type Country = Prisma.CountryModel
+/**
+ * Model State
+ * 
+ */
+export type State = Prisma.StateModel
+/**
+ * Model City
+ * 
+ */
+export type City = Prisma.CityModel
+/**
+ * Model Nakshatra
+ * 
+ */
+export type Nakshatra = Prisma.NakshatraModel
+/**
+ * Model Rasi
+ * 
+ */
+export type Rasi = Prisma.RasiModel
 /**
  * Model User
  * 
@@ -49,6 +94,11 @@ export type User = Prisma.UserModel
  * 
  */
 export type Profile = Prisma.ProfileModel
+/**
+ * Model ProfileLanguage
+ * 
+ */
+export type ProfileLanguage = Prisma.ProfileLanguageModel
 /**
  * Model Preference
  * 

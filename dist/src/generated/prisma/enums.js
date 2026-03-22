@@ -1,81 +1,69 @@
 "use strict";
 Object.defineProperty(exports, "__esModule", { value: true });
-exports.Language = exports.ChristianDenomination = exports.Religion = exports.Gender = void 0;
+exports.EmploymentType = exports.FamilyValues = exports.FamilyStatus = exports.FamilyType = exports.DrinkingHabit = exports.SmokingHabit = exports.Diet = exports.Complexion = exports.BodyType = exports.ProfileCreatedFor = exports.MaritalStatus = exports.Gender = void 0;
 exports.Gender = {
     MALE: 'MALE',
     FEMALE: 'FEMALE'
 };
-exports.Religion = {
-    HINDU: 'HINDU',
-    CHRISTIAN: 'CHRISTIAN'
+exports.MaritalStatus = {
+    NEVER_MARRIED: 'NEVER_MARRIED',
+    DIVORCED: 'DIVORCED',
+    WIDOWED: 'WIDOWED',
+    AWAITING_DIVORCE: 'AWAITING_DIVORCE'
 };
-exports.ChristianDenomination = {
-    BORN_AGAIN: 'BORN_AGAIN',
-    BRETHREN: 'BRETHREN',
-    CHURCH_OF_SOUTH_INDIA: 'CHURCH_OF_SOUTH_INDIA',
-    EVANGELIST: 'EVANGELIST',
-    JACOBITE: 'JACOBITE',
-    KNANAYA: 'KNANAYA',
-    KNANAYA_CATHOLIC: 'KNANAYA_CATHOLIC',
-    KNANAYA_JACOBITE: 'KNANAYA_JACOBITE',
-    LATIN_CATHOLIC: 'LATIN_CATHOLIC',
-    MALANKARA: 'MALANKARA',
-    MARTHOMA: 'MARTHOMA',
-    PENTECOST: 'PENTECOST',
-    ROMAN_CATHOLIC: 'ROMAN_CATHOLIC',
-    SYRIAN_CATHOLIC: 'SYRIAN_CATHOLIC',
-    SYRIAN_JACOBITE: 'SYRIAN_JACOBITE',
-    SYRIAN_ORTHODOX: 'SYRIAN_ORTHODOX',
-    SYRO_MALABAR: 'SYRO_MALABAR',
-    CHURCH_OF_NORTH_INDIA: 'CHURCH_OF_NORTH_INDIA',
-    ONLY_JESUS: 'ONLY_JESUS',
-    UNSPECIFIED: 'UNSPECIFIED',
-    DO_NOT_WISH_TO_SPECIFY: 'DO_NOT_WISH_TO_SPECIFY',
-    OTHERS: 'OTHERS'
+exports.ProfileCreatedFor = {
+    SELF: 'SELF',
+    SON: 'SON',
+    DAUGHTER: 'DAUGHTER',
+    SIBLING: 'SIBLING',
+    FRIEND: 'FRIEND'
 };
-exports.Language = {
-    ASSAMESE: 'ASSAMESE',
-    BENGALI: 'BENGALI',
-    BODO: 'BODO',
-    DOGRI: 'DOGRI',
-    GUJARATI: 'GUJARATI',
-    HINDI: 'HINDI',
-    KANNADA: 'KANNADA',
-    KASHMIRI: 'KASHMIRI',
-    KONKANI: 'KONKANI',
-    MAITHILI: 'MAITHILI',
-    MALAYALAM: 'MALAYALAM',
-    MANIPURI: 'MANIPURI',
-    MARATHI: 'MARATHI',
-    NEPALI: 'NEPALI',
-    ODIA: 'ODIA',
-    PUNJABI: 'PUNJABI',
-    SANSKRIT: 'SANSKRIT',
-    SANTALI: 'SANTALI',
-    SINDHI: 'SINDHI',
-    TAMIL: 'TAMIL',
-    TELUGU: 'TELUGU',
-    URDU: 'URDU',
-    AWADHI: 'AWADHI',
-    BHOJPURI: 'BHOJPURI',
-    CHHATTISGARHI: 'CHHATTISGARHI',
-    HARYANVI: 'HARYANVI',
-    RAJASTHANI: 'RAJASTHANI',
-    TULU: 'TULU',
-    KODAVA: 'KODAVA',
-    BADAGA: 'BADAGA',
-    BEARY: 'BEARY',
-    LAMBADI: 'LAMBADI',
-    SOURASHTRA: 'SOURASHTRA',
-    BHILI: 'BHILI',
-    GONDI: 'GONDI',
-    KURUKH: 'KURUKH',
-    MUNDARI: 'MUNDARI',
-    KHASI: 'KHASI',
-    MIZO: 'MIZO',
-    IRULA: 'IRULA',
-    TODA: 'TODA',
-    KOTA: 'KOTA',
-    OTHERS: 'OTHERS'
+exports.BodyType = {
+    SLIM: 'SLIM',
+    AVERAGE: 'AVERAGE',
+    ATHLETIC: 'ATHLETIC',
+    HEAVY: 'HEAVY'
+};
+exports.Complexion = {
+    VERY_FAIR: 'VERY_FAIR',
+    FAIR: 'FAIR',
+    WHEATISH: 'WHEATISH',
+    DARK: 'DARK'
+};
+exports.Diet = {
+    VEGETARIAN: 'VEGETARIAN',
+    NON_VEGETARIAN: 'NON_VEGETARIAN',
+    EGGETARIAN: 'EGGETARIAN'
+};
+exports.SmokingHabit = {
+    YES: 'YES',
+    NO: 'NO',
+    OCCASIONALLY: 'OCCASIONALLY'
+};
+exports.DrinkingHabit = {
+    YES: 'YES',
+    NO: 'NO',
+    OCCASIONALLY: 'OCCASIONALLY'
+};
+exports.FamilyType = {
+    JOINT: 'JOINT',
+    NUCLEAR: 'NUCLEAR'
+};
+exports.FamilyStatus = {
+    MIDDLE_CLASS: 'MIDDLE_CLASS',
+    UPPER_MIDDLE_CLASS: 'UPPER_MIDDLE_CLASS',
+    RICH: 'RICH'
+};
+exports.FamilyValues = {
+    TRADITIONAL: 'TRADITIONAL',
+    MODERATE: 'MODERATE',
+    LIBERAL: 'LIBERAL'
+};
+exports.EmploymentType = {
+    PRIVATE: 'PRIVATE',
+    GOVERNMENT: 'GOVERNMENT',
+    BUSINESS: 'BUSINESS',
+    SELF_EMPLOYED: 'SELF_EMPLOYED',
+    NOT_WORKING: 'NOT_WORKING'
 };
 //# sourceMappingURL=enums.js.map

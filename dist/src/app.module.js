@@ -14,6 +14,7 @@ const auth_module_1 = require("./auth/auth.module");
 const users_module_1 = require("./users/users.module");
 const profiles_module_1 = require("./profiles/profiles.module");
 const preferences_module_1 = require("./preferences/preferences.module");
+const lookups_module_1 = require("./lookups/lookups.module");
 let AppModule = class AppModule {
 };
 exports.AppModule = AppModule;
@@ -26,6 +27,7 @@ exports.AppModule = AppModule = __decorate([
             users_module_1.UsersModule,
             profiles_module_1.ProfilesModule,
             preferences_module_1.PreferencesModule,
+            lookups_module_1.LookupsModule,
         ],
     })
 ], AppModule);

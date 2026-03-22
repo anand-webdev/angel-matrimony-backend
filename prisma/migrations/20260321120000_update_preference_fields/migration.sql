@@ -1,0 +1,15 @@
+-- AlterTable
+ALTER TABLE "Preference" DROP COLUMN "education",
+DROP COLUMN "preferredCity",
+DROP COLUMN "preferredCountry",
+DROP COLUMN "preferredState",
+DROP COLUMN "profession",
+DROP COLUMN "subCaste",
+ADD COLUMN     "drinkingHabits" TEXT,
+ADD COLUMN     "eatingHabits" TEXT,
+ADD COLUMN     "maritalStatus" TEXT,
+ADD COLUMN     "maxHeight" TEXT,
+ADD COLUMN     "minHeight" TEXT,
+ADD COLUMN     "motherTongue" TEXT,
+ADD COLUMN     "physicalStatus" TEXT,
+ADD COLUMN     "smokingHabits" TEXT;

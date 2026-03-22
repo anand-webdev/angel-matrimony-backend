@@ -8,7 +8,17 @@
  *
  * 🟢 You can import this file directly.
  */
+export type * from './models/Religion'
+export type * from './models/Denomination'
+export type * from './models/Language'
+export type * from './models/Caste'
+export type * from './models/Country'
+export type * from './models/State'
+export type * from './models/City'
+export type * from './models/Nakshatra'
+export type * from './models/Rasi'
 export type * from './models/User'
 export type * from './models/Profile'
+export type * from './models/ProfileLanguage'
 export type * from './models/Preference'
 export type * from './commonInputTypes'

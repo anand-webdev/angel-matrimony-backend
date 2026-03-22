@@ -50,6 +50,11 @@ let ProfilesController = class ProfilesController {
     findAll() {
         return this.profilesService.findAll();
     }
+    search(page, limit) {
+        const p = Math.max(1, parseInt(page ?? '1', 10) || 1);
+        const l = Math.min(50, Math.max(1, parseInt(limit ?? '12', 10) || 12));
+        return this.profilesService.search(p, l);
+    }
     findOne(userId) {
         return this.profilesService.findByUserId(userId);
     }
@@ -87,6 +92,14 @@ __decorate([
     __metadata("design:paramtypes", []),
     __metadata("design:returntype", void 0)
 ], ProfilesController.prototype, "findAll", null);
+__decorate([
+    (0, common_1.Get)('search'),
+    __param(0, (0, common_1.Query)('page')),
+    __param(1, (0, common_1.Query)('limit')),
+    __metadata("design:type", Function),
+    __metadata("design:paramtypes", [String, String]),
+    __metadata("design:returntype", void 0)
+], ProfilesController.prototype, "search", null);
 __decorate([
     (0, common_1.Get)(':userId'),
     __param(0, (0, common_1.Param)('userId')),

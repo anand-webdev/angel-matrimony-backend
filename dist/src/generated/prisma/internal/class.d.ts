@@ -28,10 +28,40 @@ export interface PrismaClient<in LogOpts extends Prisma.LogLevel = never, in out
     $extends: runtime.Types.Extensions.ExtendsHook<"extends", Prisma.TypeMapCb<OmitOpts>, ExtArgs, runtime.Types.Utils.Call<Prisma.TypeMapCb<OmitOpts>, {
         extArgs: ExtArgs;
     }>>;
+    get religion(): Prisma.ReligionDelegate<ExtArgs, {
+        omit: OmitOpts;
+    }>;
+    get denomination(): Prisma.DenominationDelegate<ExtArgs, {
+        omit: OmitOpts;
+    }>;
+    get language(): Prisma.LanguageDelegate<ExtArgs, {
+        omit: OmitOpts;
+    }>;
+    get caste(): Prisma.CasteDelegate<ExtArgs, {
+        omit: OmitOpts;
+    }>;
+    get country(): Prisma.CountryDelegate<ExtArgs, {
+        omit: OmitOpts;
+    }>;
+    get state(): Prisma.StateDelegate<ExtArgs, {
+        omit: OmitOpts;
+    }>;
+    get city(): Prisma.CityDelegate<ExtArgs, {
+        omit: OmitOpts;
+    }>;
+    get nakshatra(): Prisma.NakshatraDelegate<ExtArgs, {
+        omit: OmitOpts;
+    }>;
+    get rasi(): Prisma.RasiDelegate<ExtArgs, {
+        omit: OmitOpts;
+    }>;
     get user(): Prisma.UserDelegate<ExtArgs, {
         omit: OmitOpts;
     }>;
     get profile(): Prisma.ProfileDelegate<ExtArgs, {
+        omit: OmitOpts;
+    }>;
+    get profileLanguage(): Prisma.ProfileLanguageDelegate<ExtArgs, {
         omit: OmitOpts;
     }>;
     get preference(): Prisma.PreferenceDelegate<ExtArgs, {
